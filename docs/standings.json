@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T06:31:30.481555+00:00",
+ "generated_at": "2026-11-29T06:42:05.465327+00:00",
  "sports": {
   "Football": [
    {
@@ -234,6 +234,15 @@
       "points": 22
      },
      {
+      "team": "FH",
+      "played": 12,
+      "won": 9,
+      "drawn": 1,
+      "lost": 2,
+      "diff": 46,
+      "points": 19
+     },
+     {
       "team": "KA",
       "played": 12,
       "won": 9,
@@ -241,15 +250,6 @@
       "lost": 3,
       "diff": 39,
       "points": 18
-     },
-     {
-      "team": "FH",
-      "played": 11,
-      "won": 8,
-      "drawn": 1,
-      "lost": 2,
-      "diff": 41,
-      "points": 17
      },
      {
       "team": "Valur",
@@ -298,11 +298,11 @@
      },
      {
       "team": "Stjarnan",
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 2,
-      "lost": 6,
-      "diff": -15,
+      "lost": 7,
+      "diff": -20,
       "points": 8
      },
      {
