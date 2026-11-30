@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-11-29T06:42:05.683339+00:00",
- "count": 195,
+ "generated_at": "2026-11-30T07:05:23.898471+00:00",
+ "count": 197,
  "results": [
+  {
+   "id": "hsi-111956",
+   "category": "Handball",
+   "sport": true,
+   "home": "Hörður",
+   "away": "Hvíti Riddarinn",
+   "score_home": 26,
+   "score_away": 25,
+   "title": "Hörður – Hvíti Riddarinn",
+   "subtitle": "Grill 66 deild karla",
+   "start": "2026-11-29T17:00:00+00:00",
+   "venue": "Ísafjörður",
+   "region": "West & Westfjords",
+   "national": false,
+   "url": "https://www.hsi.is/match/111956"
+  },
+  {
+   "id": "kki-6156229",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Breiðablik",
+   "away": "Þór Ak.",
+   "score_home": 73,
+   "score_away": 106,
+   "title": "Breiðablik – Þór Ak.",
+   "subtitle": "1. deild kvenna",
+   "start": "2026-11-29T16:30:00+00:00",
+   "venue": "",
+   "region": "Reykjavík area",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156229"
+  },
   {
    "id": "kki-6156287",
    "category": "Basketball",
