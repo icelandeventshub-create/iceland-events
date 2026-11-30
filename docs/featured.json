@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-23T08:10:45Z",
+  "updated": "2026-11-30T08:21:07Z",
   "heading": "This week's picks",
   "base": "https://icelandeventshub-create.github.io/iceland-events/",
   "items": [
     {
       "link": "https://tix.is/en/event/3075/improv-island",
       "title": "Improv Ísland",
-      "start": "2026-11-25T20:00:00.000Z",
+      "start": "2026-12-02T20:00:00.000Z",
       "date": "",
       "venue": "Þjóðleikhúsið",
       "why": "These shows are weekly and always very entertaining. A super talented group with a guest star. Definitely recommend checking it out!",
       "button": "",
-      "image": "featured/246f1d92a72454b5.jpg"
+      "image": "featured/0a24d907efa736cc.jpg"
     },
     {
       "link": "https://tix.is/en/event/21671/ragga-gisla-af-fingrum-fram+",
@@ -36,7 +36,7 @@
     {
       "link": "https://tix.is/en/event/21580/vitringarnir-3-2026",
       "title": "Vitringarnir 3",
-      "start": "2026-11-27T20:00:00.000Z",
+      "start": "2026-12-04T19:00:00.000Z",
       "date": "",
       "venue": "Harpa",
       "why": "Super funny, entertaining, and everyone is very talented",
@@ -46,17 +46,17 @@
     {
       "link": "https://tix.is/en/event/22189/pudursykur",
       "title": "Púðursykur",
-      "start": "2026-11-27T19:00:00.000Z",
+      "start": "2026-12-04T19:00:00.000Z",
       "date": "",
       "venue": "Sykursalurinn",
       "why": "Killer lineup of Iceland's best comedians that will guarantee a good time.",
       "button": "",
-      "image": "featured/28e53a1b33400a6e.jpg"
+      "image": "featured/20794ffb589852ed.jpg"
     },
     {
       "link": "https://tix.is/en/event/22194/birna-bjargar-jolunum",
       "title": "Birna bjargar jólunum",
-      "start": "2026-11-27T20:00:00.000Z",
+      "start": "2026-12-03T20:00:00.000Z",
       "date": "",
       "venue": "Tjarnarbíó",
       "why": "Birna is one of the best in the game, she is always super entertaining and we cannot recommend this enough!",
@@ -66,17 +66,17 @@
     {
       "link": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn",
       "title": "Moulin Rouge! Söngleikurinn",
-      "start": "2026-11-27T20:00:00.000Z",
+      "start": "2026-12-04T20:00:00.000Z",
       "date": "",
       "venue": "Reykjavík City Theatre",
       "why": "There is a reason why this show is always sold out. The actors are phenomenal, the music and story are beautiful. You won't want to miss out on this!",
       "button": "",
-      "image": "featured/e5836a2044496820.jpg"
+      "image": "featured/9c747d5e11db0972.jpg"
     },
     {
       "link": "https://www.harpa.is/en/events/22700",
       "title": "Jólasöngvar í Hörpuhorni",
-      "start": "2026-11-29T11:00:00+00:00",
+      "start": "2026-11-29T12:00:00+00:00",
       "date": "",
       "venue": "Hörpuhorn, Harpa, Reykjavík",
       "why": "Christmas caroling season is starting :)",
