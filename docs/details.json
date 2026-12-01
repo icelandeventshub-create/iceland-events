@@ -19,21 +19,6 @@
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1756739867.png?v=1794141273",
   "checked": "2026-11-08"
  },
- "https://www.visitakureyri.is/en/whats-on/hvada-thydingu-hefur-fullveldisdagurinn-i-hugum-islendinga-og-hvernig-umgongumst-vid-hugtakid-fullveldi": {
-  "about": "Open House sessions are always held on Mondays at 2:00 PM in room N102, Sólborg,",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1792680336.png?v=1794141273",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/broderiklubburinn-a-lindasafni-69/": {
-  "about": "Bróderíklúbburinn á Lindasafni hefur göngu sína á ný. Klúbburinn er á mánudögum milli klukkan 15 og 17 og hægt er koma við þegar hentar eða dvelja allan",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/Broderiklubburinn-Lindasafni.png",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/langleggur-og-skjoda-a-adalsafni/": {
-  "about": "Langleggur og Skjóða eru systkini jólasveinanna og kunna margar skemmtilegar sögur úr Grýluhelli. Þau hafa heldur betur slegið í gegn síðustu ár og heimsækja",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2025/12/Langleggur-og-Skjoda-COVER-mynd.avif",
-  "checked": "2026-11-08"
- },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolasveinarnir-i-dimmuborgum-1": {
   "about": "Komdu og heimsæktu Jólsveinana í Dimmuborgum.",
   "image": "https://www.northiceland.is/static/calendar/images/lg/yule-lads-3581.png?v=1794137081",
@@ -62,11 +47,6 @@
  "https://hafnarfjordur.is/vidburdur/sidan-bokaklubbur-fyrir-16-25-ara/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/03/Sidan.jpg",
-  "checked": "2026-11-08"
- },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-7": {
-  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
-  "image": "",
   "checked": "2026-11-08"
  },
  "https://www.gardabaer.is/vidburdir/tolvu-og-taekniadstod": {
@@ -849,14 +829,6 @@
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/Copy-estelle-of-COVER_ADVENT_2025-1920-x-1080-px-scaled.png",
   "checked": "2026-11-20"
  },
- "https://www.facebook.com/herdubio": {
-  "failed": true,
-  "checked": "2026-11-28"
- },
- "https://www.facebook.com/AskurTaproom": {
-  "failed": true,
-  "checked": "2026-11-28"
- },
  "https://mos.is/mannlif/vidburdir/undir-tred-jolasyning/": {
   "about": "Listasalur Í desember breytist Listasalur Mosfellsbæjar í glitrandi jólalistasafn þegar Jólalistamarkaður Mosfellsbæjar opnar dyr sínar. Þar sýna og…",
   "image": "https://mos.is/wp-content/uploads/2026/11/2026_listasalur_undir_tred_banner.jpg",
@@ -866,10 +838,6 @@
   "about": "Komdu í heimsókn á sýninguna okkar í tilefni útgáfu bókarinnar Jólaboð, Einar Áskell og komdu þér í jólaskap. Bókin kom út í haust í Finnlandi, Þýskalandi o ...",
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/Copy-estelle-of-COVER_ADVENT_2025-1920-x-1080-px-4-scaled.png",
   "checked": "2026-11-21"
- },
- "https://www.facebook.com/events/1119933070940972/": {
-  "failed": true,
-  "checked": "2026-11-28"
  },
  "https://www.west.is/is/thjonusta/vidburdir/toska-frikar-ut-jolatonleikar": {
   "about": "TOSKA fríkar út - jólatónleikar Fimmtudaginn 3. desember fríkar Tónlistarskólinn á Akranesi út. Komið er að stórtónleikum skólans þar sem 130 nemendur og 28 kennarar koma fram saman. Tónleikarnir eru tvennir, kl 17:00 og 20:00 Miðasala er á midix.is og á skrifstofu skólans ...",
@@ -936,11 +904,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/20240202_182030-scaled.jpg",
   "checked": "2026-11-23"
  },
- "https://menning.kopavogur.is/event/vetrarutskriftarvidburdir-tonlistardeildar-i-salnum/": {
-  "about": "Vetrarútskriftarhátíð tónlistardeildar fer fram 30.nóvember í Salnum í Kópavogi. Hér má finna útskrifarnemendur og frekari upplýsingar um viðburðina.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/LHI-Utskriftartonleikar-30.11.2026-1920x1005-1.jpg",
-  "checked": "2026-11-24"
- },
  "https://hafnarfjordur.is/vidburdur/mokkur-i-rokkri/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Mokkur-i-rokkri.jpg",
@@ -948,7 +911,7 @@
  },
  "https://www.facebook.com/events/1643595837299274/": {
   "failed": true,
-  "checked": "2026-11-24"
+  "checked": "2026-12-01"
  },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/adventugledi-a-hofsosi-2026": {
   "about": "Haldin verður Aðventugleði með markaði, kaffisölu, prjónamessu og opnu húsi hjá Gró (Ísponica) og óvæntum uppákomum og jólastemmning í bænum.",
@@ -1195,11 +1158,6 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/048b5cfe6641e27dd75a9e198bf92097ddb9556f-2084x1251.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-27"
  },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/ljosin-tendrud": {
-  "about": "Þriðjudaginn 1.desember verða ljósin kveikt á jólatrénu á Stakkagerðistúni.",
-  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/35900/IMG_3573.jpg?v=1791200659",
-  "checked": "2026-11-28"
- },
  "https://www.mulathing.is/is/mannlif/vidburdir/naoko-takahashi-in-the-middle-of-the-wind-1": {
   "about": "NaoKo TakaHashií miðjum vindinum Opnun: 3. desember kl. 17:00–20:00Gallerí Lokað, efri hæð, Gamla netagerðin, SeyðisfjörðurOpið kl. 10:00–16:00, þriðjudaga til sunnudaga Ímyndaðu þér sand sem berst með vindinum frá Afríku alla leið til Evrópu. Ímyndaðu þér landamæri þar sem engir veggir stöðva lof...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/in-the-middle-of-the-wind1972.jpg?v=1795844429",
@@ -1290,16 +1248,6 @@
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788953299.png?v=1795928581",
   "checked": "2026-11-29"
  },
- "https://hafnarfjordur.is/vidburdur/manudagsfondur-a-bokasafni-hafnarfjardar-3/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/01/manudagsfondur.jpg",
-  "checked": "2026-11-29"
- },
- "https://mos.is/mannlif/vidburdir/gdrn-og-magnus-johann-i-hlegardi/": {
-  "about": "Tvíeykið knáa GDRN og Magnús Jóhann hafa komið víða við í íslensku tónlistarlífi undanfarin ár. Hljómplötur þeirra, Tíu íslensk sönglög (2022) og Nokkur…",
-  "image": "https://mos.is/wp-content/uploads/2026/11/2026_hlegardur_gdrn_og_magnus_johann.jpg",
-  "checked": "2026-11-29"
- },
  "https://hafnarfjordur.is/vidburdur/skyndihjalp-ungbarna-fraedsla/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/10/skyndihjalp-ungbarna-litil.jpg",
@@ -1364,24 +1312,129 @@
   "image": "https://www.westfjords.is/static/calendar/images/lg/isafjordur-submit_1789380184.jpg?v=1796019263",
   "checked": "2026-11-30"
  },
- "https://hafnarfjordur.is/vidburdur/opni-leikskoli-memmm-a-bokasafni-hafnarfjardar-3/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Memm-opni-leikskolinn-litil.jpg",
-  "checked": "2026-11-30"
- },
  "https://menning.kopavogur.is/event/jolanott-scrooge/": {
   "about": "Töfrandi jólaævintýri fyrir alla fjölskylduna",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Jolanott-Scrooge-1920x1080-minni-1024x576.jpg",
-  "checked": "2026-11-30"
- },
- "https://hafnarfjordur.is/vidburdur/opni-leikskoli-memmm-a-bokasafni-hafnarfjardar-2/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Memm-opni-leikskolinn-litil.jpg",
   "checked": "2026-11-30"
  },
  "https://hafnarfjordur.is/vidburdur/planeta-skynjunarleikstund-3/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-11-30"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/weaving-cosmologies-dreymendur-og-draumgjafar": {
+  "about": "Haustsýning Skaftfells Weaving Cosmologies - dreymendur og draumgjafar opnar í sýningarsal Skaftfells laugardaginn 3. október kl 16.00. Weaving cosmologies – dreymendur og draumgjafar er sýning sem opnar bæði í Skaftfelli og Þulu. Sýningarstjóri er Þórhildur Tinna Sigurðardóttir. Listafólk sýningarinnar er Gerður…",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/weaving-cosmologies1884.jpg?v=1796110957",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/sogustund-i-daliu": {
+  "about": "2. desember kl. 20:00 verður sögustund í Dalíu. Þjóðfræðingarnir Dagrún Ósk Jónsdóttir og Jón Jónsson koma og fræða okkur um gömlu íslensku jólafólin og kynna bók sína um viðfangsefnið. Þá mun Skúli Gautason kynna bók sína um ferð Sniglabandsins til Sovétríkjanna. Boðið verður upp á kaffi og smák...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796046157.png?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/gaedastund-i-safnahusi-borgarfjardar-sogustund-med-sveinka": {
+  "about": "Safnahús Borgarfjarðar býður upp á ýmsar gæðastundir í aðdraganda jólanna – vonandi eitthvað fyrir alla. Nú er komið að þriðju gæðastundinni því fimmtudaginn 3. desember kl. 16:00 verður sögustund með sveinka:einn af íslensku jólasveinunum kíkir í heimsókn með spjall og fróðleik. Þetta verður eitt...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796045858.webp?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/kosikvold-i-hyrnutorgi": {
+  "about": "KÓSÍKVÖLD Í HYRNUTORGI Verið öll velkomin á notalega aðventustund í Hyrnutorgi fimmtudaginn 03. desember frá kl 19-22.30 Tilboð - Kynningar Heitt súkkulaði - Smákökur Orri Sveinn flytur notalega jólatónlist Njótum aðventunnar saman og styðjum við verslun í heimabyggð ...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796047771.jpg?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://menning.kopavogur.is/event/morgunstund-i-myndlaesi-13/": {
+  "about": "Morgunstund í myndlæsi4. desember10:00 - 11:00",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/504431172_1326820058867460_6907567816399559889_n-683x1024.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/asgeir-trausti-ferdast-um-landid-a-adventunni": {
+  "about": "Ásgeir Trausti ætlar að leggja land undir fót í desember og halda einlæga og hátíðlega tónleika víðsvegar um landið. Hann byrjar fyrir norðan á Akureyri og Húsavík, færir sig svo til Blönduósar, kemur við á Selfossi og í Garði og endar svo ferðlagið í sínu heimahverfi í Langholtskirkju. Takmarkaður miðafjöldi!",
+  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1792505168.png?v=1796111665",
+  "checked": "2026-12-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/undirbuningur-jolanna-i-nonnahusi": {
+  "about": "Festivities at one of Akureyri's historic houses - Nonni's house.þ",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796033557.jpg?v=1796108745",
+  "checked": "2026-12-01"
+ },
+ "https://mos.is/mannlif/vidburdir/adventulestur-a-gljufrasteini/": {
+  "about": "Gljúfrasteinn Á aðventunni lesa höfundar upp úr verkum sínum í stofunni á Gljúfrasteini. Upplestrar fara fram þrjá sunnudaga fyrir jól enda er fátt…",
+  "image": "https://mos.is/wp-content/uploads/2025/07/Mosfellsbaer_17-scaled.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://hafnarfjordur.is/vidburdur/manudagsfondur-a-bokasafni-hafnarfjardar-2/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/01/manudagsfondur.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/30-ara-afmaeli-skyjaborgar": {
+  "about": "Opið hús verður í Skýjaborg 8. desember nk. kl. 14:00 í tilefni af 30 ára afmæli Skýjaborgar. Léttar veitingar í boði. Öll velkomin.",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796045994.jpg?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/bokaspjall-med-hermanni-stefanssyni": {
+  "about": "Það er búið að vera svo gaman hjá okkur á bókaspjallskvöldunum að við ákváðum að hafa eitt kvöld í viðbót. Nú skáldsaga (eða er hún sannsöguleg?) eftir Hermann Stefánsson sem nefnist Sauðburður. Frásögn úr sveit sem hefur fengið góðar umsagnir. Um bókina segir:Sauðburður er skáldverk eftir Hermann S...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796047093.jpg?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://idno.is/vidburdur/jolaseidur-i-idno": {
+  "about": "Verið öll hjartanlega velkomin á hinn árlega Jólaseið. Fögnum ljósinu, fögnum myrkrinu, fögnum í Hátíðarsal Iðnó miðvikudagskvöldið 9. desember. Aðgangur",
+  "image": "https://idno.is/__l5e/assets-v1/aea661dd-23d0-4f5d-9306-83f97197cbf7/jolaseidur-plakat.png",
+  "checked": "2026-12-01"
+ },
+ "https://menning.kopavogur.is/event/temu-jol/": {
+  "about": "Jólatónleikar með þremur af ódýrustu skemmtikröftum Íslands.",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/FaceEvent.avif",
+  "checked": "2026-12-01"
+ },
+ "https://hafnarfjordur.is/vidburdur/jolatonleikar-kvennakors-hafnarfjardar-3/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Jolatonleikar-med-gylltum-jolaskreytingum.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolatonleikar-skagfirska-kammerkorsins-4": {
+  "about": "Jólatónleikar Skagfirska kammerkórsins í Blönduóskirkju",
+  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796046457.png?v=1796108254",
+  "checked": "2026-12-01"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolatonleikar-skagfirska-kammerkorsins-5": {
+  "about": "Jólatónleikar Skagfirska kammerkórsins í Hóladómkirkju",
+  "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1796108254",
+  "checked": "2026-12-01"
+ },
+ "https://hafnarfjordur.is/vidburdur/manudagsfondur-a-bokasafni-hafnarfjardar/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/01/manudagsfondur.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolatonleikar-1": {
+  "about": "Lára Sigurðardóttir og hljómsveitin Húsið í Sléttuhlíð syngja og leika lágstemmda tónlist fyrir gesti. Lára Sigurðardóttir er ung og upprennandi söngkona sem heillað hefur alla sem á hana hafa hlýtt með söng sínum. Tónlistin sem boðið er uppá er úr ýmsum áttum, gömul og ný, íslensk og erlend með jólalögum í bland.",
+  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1795808568.jpg?v=1796108254",
+  "checked": "2026-12-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749": {
+  "about": "",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037382.png?v=1796108745",
+  "checked": "2026-12-01"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/bokaklubbur-barnanna": {
+  "about": "Safnahús Borgarfjarðar býður upp á ýmsar gæðastundir í aðdraganda jólanna – vonandi eitthvað fyrir alla. Nú er komið að því að kíkja í bókaklúbb barnanna, sem verður þriðjudaginn 8. desember kl. 15:00 – 16:00:Hvaða bækur eru mest spennandi að mati barna í Borgarbyggð fyrir þessi jól ? Verið öll hj...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796045642.webp?v=1796106107",
+  "checked": "2026-12-01"
+ },
+ "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
+  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
+  "checked": "2026-12-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1750": {
+  "about": "",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037518.png?v=1796108745",
+  "checked": "2026-12-01"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-9": {
+  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
+  "image": "",
+  "checked": "2026-12-01"
  }
 }

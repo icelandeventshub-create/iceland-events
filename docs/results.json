@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-11-30T07:05:23.898471+00:00",
- "count": 197,
+ "generated_at": "2026-12-01T08:05:28.759135+00:00",
+ "count": 198,
  "results": [
+  {
+   "id": "kki-6156219",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Þór Þ.",
+   "away": "ÍR",
+   "score_home": 96,
+   "score_away": 89,
+   "title": "Þór Þ. – ÍR",
+   "subtitle": "1. deild kvenna",
+   "start": "2026-11-30T19:15:00+00:00",
+   "venue": "",
+   "region": "South",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156219"
+  },
   {
    "id": "hsi-111956",
    "category": "Handball",
