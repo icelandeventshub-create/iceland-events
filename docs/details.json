@@ -1,9 +1,4 @@
 {
- "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/listamadur-manadarins-november": {
-  "about": "",
-  "image": "https://www.akranes.is/static/calendar/images/lg/4c1ece2c-29a0-49c9-908f-602e405fc9792625.jpg?v=1794139006",
-  "checked": "2026-11-08"
- },
  "https://www.gardabaer.is/vidburdir/foreldramorgunn-skynjunarleikur-med-planetunni": {
   "about": "Pláneta býður litlum krílum að stinga sér til leiks í grípandi skynjunarupplifun!",
   "image": "https://www.gardabaer.is/media/file/foreldramorgunn-skynjunarleikur-med-planetunni.jpg",
@@ -27,26 +22,6 @@
  "https://menning.kopavogur.is/event/skiptimarkadur-jolasveinanna/": {
   "about": "Skiptimarkaður jólasveinanna verður aftur á 2. hæð aðalsafns.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/12/Skiptimarkadur-jolaveinsins_adalsafn.avif",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-143/": {
-  "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/bokamerkjasmidja/": {
-  "about": "Komdu og föndraðu skemmtileg origami-bókamerki.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2024/02/bokamerki_origami.avif",
-  "checked": "2026-11-08"
- },
- "https://hafnarfjordur.is/vidburdur/kit-cosplay-sauma-og-honnunarsmidja-a-bokasafni-hafnarfjardar-3/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Kit-cosplay-smidja-litil.jpg",
-  "checked": "2026-11-08"
- },
- "https://hafnarfjordur.is/vidburdur/sidan-bokaklubbur-fyrir-16-25-ara/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/03/Sidan.jpg",
   "checked": "2026-11-08"
  },
  "https://www.gardabaer.is/vidburdir/tolvu-og-taekniadstod": {
@@ -724,11 +699,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/Jolasirkus-Pilkington-Props-1024x768.jpg",
   "checked": "2026-11-18"
  },
- "https://hafnarfjordur.is/vidburdur/opid-hus-kynntu-ther-tillogu-ad-breyttu-deiliskipulagi-i-nordurbaenum/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/913463023_1466557775355915_4262869226768287397_n.jpg",
-  "checked": "2026-11-19"
- },
  "https://gamlabio.is/vidburdir/sammy-obeid-2026": {
   "about": "Uppistandarinn Sammy Obeid (Netflix, Conan) með Wit Supremacy Tour í Gamla bíói — eitt kvöld, á ensku.",
   "image": "https://gamlabio.is/images/events/sammy-obeid.jpg",
@@ -894,11 +864,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/GunniogFelix.jpg",
   "checked": "2026-11-22"
  },
- "https://www.harpa.is/en/events/22698": {
-  "about": "Fóstbræður present a short festive concert at Hörpuhorn in Harpa to celebrate Icelandic Sovereignty Day on 1 December. The programme features Icelandic songs from different periods, performed by the Fóstbræður Male Choir and Gamlir Fóstbræður (Former Members of Fóstbræður), conducted by Árni Harðarson. Admission is…",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/ca0cc454a0f3d0204e2ef2af329533a4bf4df3fb-1600x1222.jpg?w=1200&q=80&fm=jpg&fit=max",
-  "checked": "2026-11-23"
- },
  "https://hafnarfjordur.is/vidburdur/jolin-i-sivertsenshusi/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/20240202_182030-scaled.jpg",
@@ -1013,11 +978,6 @@
   "image": "https://www.east.is/static/calendar/images/lg/submit_1795608491.png?v=1795668178",
   "checked": "2026-11-26"
  },
- "https://www.east.is/is/upplifun/vidburdir-a-austurlandi/tonlistarskoli-egilsstada-jolatonleikar": {
-  "about": "Tónlistaskólinn á Egilsstöðum býður ykkur innilega velkomin á Jólatónleika í Egilsstaðakirkju Miðvikudaginn 2.desember klukkan 18:00 og 20:00 Aðgangur ókeypis og öll velkomin",
-  "image": "https://www.east.is/static/calendar/images/lg/submit_1795608875.png?v=1795668178",
-  "checked": "2026-11-26"
- },
  "https://www.visitakureyri.is/en/whats-on/kyrrd-i-listasafninu-2": {
   "about": "Meditation with Harpa Barkardóttir",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1795542821.jpg?v=1795669115",
@@ -1112,16 +1072,6 @@
   "about": "In Rome around 1700, secular music flourished in subtle ways despite Pope Innocent XII’s ban on theater and opera performances for the benefit of sacred music, which reigned supreme. Founded in 1690, the Accademia dell’Arcadia brought together defiant writers and musicians who presented operas, chamber music…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/95b33cd3bf784aef1131e367f7e423fef24b51bd-1920x1080.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-26"
- },
- "https://hafnarfjordur.is/vidburdur/hadegistonleikar-kristin-einarsdottir-mantyla/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Hafnarborg-2026-hadegistonleikar-desember-feature-nytt.jpg",
-  "checked": "2026-11-27"
- },
- "https://www.isafjardarbaer.is/is/vidburdir/jolatonleikar-kvennakors-isafjardar-og-karlakorsins-ernis": {
-  "about": "Sameiginlegir jólatónleikar orðnir að hefð. Sameiginlegir jólatónleikar Kvennakórs Ísafjarðar og Karlakórsins Ernis eru orðnir að árlegri hefð. Kórarnir endurtaka leikinn í desember og bjóða Vestfirðingum að njóta fjölbreyttrar jólatónlistar og staldra aðeins við í annríki aðventunnar. Tónleikarnir verða haldnir í…",
-  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/saekja2460.jpg?v=1795755421",
-  "checked": "2026-11-27"
  },
  "https://www.isafjardarbaer.is/is/vidburdir/bound-to-the-evil-eye": {
   "about": "Tommaso Moretti is an Italian visual artist based in Rome. By combining printmaking, illustration, ceramics and other mixed media, he explores the boundaries between disenchantment and re-enchantment of the perceived world, material and immaterial. The installation that will be presented exposes...",
@@ -1312,11 +1262,6 @@
   "image": "https://www.westfjords.is/static/calendar/images/lg/isafjordur-submit_1789380184.jpg?v=1796019263",
   "checked": "2026-11-30"
  },
- "https://menning.kopavogur.is/event/jolanott-scrooge/": {
-  "about": "Töfrandi jólaævintýri fyrir alla fjölskylduna",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Jolanott-Scrooge-1920x1080-minni-1024x576.jpg",
-  "checked": "2026-11-30"
- },
  "https://hafnarfjordur.is/vidburdur/planeta-skynjunarleikstund-3/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
@@ -1325,11 +1270,6 @@
  "https://www.mulathing.is/is/mannlif/vidburdir/weaving-cosmologies-dreymendur-og-draumgjafar": {
   "about": "Haustsýning Skaftfells Weaving Cosmologies - dreymendur og draumgjafar opnar í sýningarsal Skaftfells laugardaginn 3. október kl 16.00. Weaving cosmologies – dreymendur og draumgjafar er sýning sem opnar bæði í Skaftfelli og Þulu. Sýningarstjóri er Þórhildur Tinna Sigurðardóttir. Listafólk sýningarinnar er Gerður…",
   "image": "https://www.mulathing.is/static/calendar/images/lg/weaving-cosmologies1884.jpg?v=1796110957",
-  "checked": "2026-12-01"
- },
- "https://www.west.is/is/thjonusta/vidburdir/sogustund-i-daliu": {
-  "about": "2. desember kl. 20:00 verður sögustund í Dalíu. Þjóðfræðingarnir Dagrún Ósk Jónsdóttir og Jón Jónsson koma og fræða okkur um gömlu íslensku jólafólin og kynna bók sína um viðfangsefnið. Þá mun Skúli Gautason kynna bók sína um ferð Sniglabandsins til Sovétríkjanna. Boðið verður upp á kaffi og smák...",
-  "image": "https://www.west.is/static/calendar/images/lg/submit_1796046157.png?v=1796106107",
   "checked": "2026-12-01"
  },
  "https://www.west.is/is/thjonusta/vidburdir/gaedastund-i-safnahusi-borgarfjardar-sogustund-med-sveinka": {
@@ -1345,11 +1285,6 @@
  "https://menning.kopavogur.is/event/morgunstund-i-myndlaesi-13/": {
   "about": "Morgunstund í myndlæsi4. desember10:00 - 11:00",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/504431172_1326820058867460_6907567816399559889_n-683x1024.jpg",
-  "checked": "2026-12-01"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/asgeir-trausti-ferdast-um-landid-a-adventunni": {
-  "about": "Ásgeir Trausti ætlar að leggja land undir fót í desember og halda einlæga og hátíðlega tónleika víðsvegar um landið. Hann byrjar fyrir norðan á Akureyri og Húsavík, færir sig svo til Blönduósar, kemur við á Selfossi og í Garði og endar svo ferðlagið í sínu heimahverfi í Langholtskirkju. Takmarkaður miðafjöldi!",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1792505168.png?v=1796111665",
   "checked": "2026-12-01"
  },
  "https://www.visitakureyri.is/en/whats-on/undirbuningur-jolanna-i-nonnahusi": {
@@ -1385,11 +1320,6 @@
  "https://menning.kopavogur.is/event/temu-jol/": {
   "about": "Jólatónleikar með þremur af ódýrustu skemmtikröftum Íslands.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/FaceEvent.avif",
-  "checked": "2026-12-01"
- },
- "https://hafnarfjordur.is/vidburdur/jolatonleikar-kvennakors-hafnarfjardar-3/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Jolatonleikar-med-gylltum-jolaskreytingum.jpg",
   "checked": "2026-12-01"
  },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolatonleikar-skagfirska-kammerkorsins-4": {
@@ -1436,5 +1366,50 @@
   "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
   "image": "",
   "checked": "2026-12-01"
+ },
+ "https://hafnarfjordur.is/vidburdur/siddegistonar-joladjass-med-sigrunu-erlu-gretarsdottur/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Hafnarborg-2026-Siddegistonar-desember-feature.jpg",
+  "checked": "2026-12-02"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/joladagurinn-a-borgarfirdi-3": {
+  "about": "Markaður inni í Fjarðarborg í ár, lifandi tónlist og jólastemning um þorpið! Fyrirtæki taka á móti gestum og gangandi, jólastemning í Lindarbakka og dansað í kringum jólatré!",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/joladagurinn-borgarfirdi1978.jpg?v=1796197399",
+  "checked": "2026-12-02"
+ },
+ "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/kvennakorinn-ymur-i-hatidarskapi": {
+  "about": "Kvennakórinn Ymur heldur, ásamt gestum, jólatónleika í Tónbergi, sal Tónlistarskólans á Akranesi þriðjudagskvöldið 8. desember kl. 20:00 Forsala aðgöngumiða fer fram í Pennanum Eymundsson á Akranesi",
+  "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796081793.jpg?v=1796191930",
+  "checked": "2026-12-02"
+ },
+ "https://menning.kopavogur.is/event/fyrirmynd-eftirmynd-hugmyndir-og-hofundareinkenni-i-leturteikningum-valgerdar-briem/": {
+  "about": "Á sjöunda áratugnum teiknaði myndlistarkonan og kennarinn Valgerður Briem (f. 1914 d. 2002) fjölda leturteikninga fyrir textíl sem varðveittar eru á",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/DSC00764-2-1024x773.jpg",
+  "checked": "2026-12-02"
+ },
+ "https://www.gardabaer.is/vidburdir/hagyrdingakvold-i-gardaholti": {
+  "about": "Sögufélag Garðabæjar stendur fyrir hagyrðingakvöldi á Garðaholti í lok afmælisárs Garðabæjar.",
+  "image": "https://www.gardabaer.is/media/file/hag.jpg",
+  "checked": "2026-12-02"
+ },
+ "https://idno.is/vidburdur/123584/jolablus": {
+  "about": "Blússveit Þollýjar með gítarleikarana Friðrik Karlsson í Mezzoforte og Tryggva Hubner í broddi fylkingar býður til glæsilegrar Jólablúsveislu í Iðnó. Kröft",
+  "image": "https://cdn.tixly.com/is/tix/EventImages/Poster_22458.jpg",
+  "checked": "2026-12-02"
+ },
+ "https://mos.is/mannlif/vidburdir/gdrn-og-magnus-johann-i-hlegardi/": {
+  "about": "Tvíeykið knáa GDRN og Magnús Jóhann hafa komið víða við í íslensku tónlistarlífi undanfarin ár. Hljómplötur þeirra, Tíu íslensk sönglög (2022) og Nokkur…",
+  "image": "https://mos.is/wp-content/uploads/2026/11/2026_hlegardur_gdrn_og_magnus_johann.jpg",
+  "checked": "2026-12-02"
+ },
+ "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-76/": {
+  "about": "Bókmenntaklúbburinn Hananú! hittist í Huldustofu á 3. hæð aðalsafns.",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bokahillur_bokmenntir.avif",
+  "checked": "2026-12-02"
+ },
+ "https://menning.kopavogur.is/event/skynjunarsogustund-13/": {
+  "about": "Opnar skynjunarsögustundir fara fram seinasta miðvikudag mánaðar kl. 16 í barnadeild aðalsafns.",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2025/08/Sogustund-Systa-731x1024.avif",
+  "checked": "2026-12-02"
  }
 }
