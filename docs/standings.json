@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:10:13.645594+00:00",
+ "generated_at": "2026-12-03T07:54:35.668315+00:00",
  "sports": {
   "Football": [
    {
@@ -558,12 +558,21 @@
     "rows": [
      {
       "team": "Grindavík",
-      "played": 7,
-      "won": 7,
+      "played": 8,
+      "won": 8,
       "drawn": 0,
       "lost": 0,
-      "diff": 133,
-      "points": 14
+      "diff": 140,
+      "points": 16
+     },
+     {
+      "team": "Haukar",
+      "played": 8,
+      "won": 6,
+      "drawn": 0,
+      "lost": 2,
+      "diff": 83,
+      "points": 12
      },
      {
       "team": "KR",
@@ -575,21 +584,12 @@
       "points": 12
      },
      {
-      "team": "Haukar",
-      "played": 7,
-      "won": 5,
-      "drawn": 0,
-      "lost": 2,
-      "diff": 70,
-      "points": 10
-     },
-     {
       "team": "Valur",
-      "played": 7,
+      "played": 8,
       "won": 5,
       "drawn": 0,
-      "lost": 2,
-      "diff": 70,
+      "lost": 3,
+      "diff": 63,
       "points": 10
      },
      {
@@ -612,11 +612,11 @@
      },
      {
       "team": "Tindastóll",
-      "played": 7,
+      "played": 8,
       "won": 3,
       "drawn": 0,
-      "lost": 4,
-      "diff": -9,
+      "lost": 5,
+      "diff": -22,
       "points": 6
      },
      {
@@ -657,22 +657,22 @@
     "note": null,
     "rows": [
      {
-      "team": "Hamar",
-      "played": 8,
-      "won": 7,
-      "drawn": 0,
-      "lost": 1,
-      "diff": 13,
-      "points": 19
-     },
-     {
       "team": "Þróttur Reykjavík",
-      "played": 8,
-      "won": 5,
+      "played": 9,
+      "won": 6,
       "drawn": 0,
       "lost": 3,
-      "diff": 9,
-      "points": 17
+      "diff": 11,
+      "points": 20
+     },
+     {
+      "team": "Hamar",
+      "played": 9,
+      "won": 7,
+      "drawn": 0,
+      "lost": 2,
+      "diff": 11,
+      "points": 19
      },
      {
       "team": "Þróttur Fjarðabyggð",
@@ -703,20 +703,20 @@
      },
      {
       "team": "Afturelding",
-      "played": 6,
-      "won": 1,
+      "played": 7,
+      "won": 2,
       "drawn": 0,
       "lost": 5,
-      "diff": -9,
-      "points": 4
+      "diff": -6,
+      "points": 7
      },
      {
       "team": "HK",
-      "played": 8,
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
-      "diff": -21,
+      "lost": 9,
+      "diff": -24,
       "points": 0
      }
     ]
@@ -729,29 +729,29 @@
     "rows": [
      {
       "team": "HK",
-      "played": 8,
-      "won": 8,
+      "played": 9,
+      "won": 9,
       "drawn": 0,
       "lost": 0,
-      "diff": 17,
-      "points": 22
+      "diff": 19,
+      "points": 25
      },
      {
       "team": "KA",
-      "played": 6,
-      "won": 5,
+      "played": 7,
+      "won": 6,
       "drawn": 0,
       "lost": 1,
-      "diff": 13,
-      "points": 16
+      "diff": 16,
+      "points": 19
      },
      {
       "team": "Afturelding",
-      "played": 6,
+      "played": 7,
       "won": 4,
       "drawn": 0,
-      "lost": 2,
-      "diff": 5,
+      "lost": 3,
+      "diff": 3,
       "points": 11
      },
      {
@@ -774,11 +774,11 @@
      },
      {
       "team": "Völsungur",
-      "played": 7,
+      "played": 8,
       "won": 2,
       "drawn": 0,
-      "lost": 5,
-      "diff": -12,
+      "lost": 6,
+      "diff": -15,
       "points": 5
      },
      {
