@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:33:56.069767+00:00",
+ "generated_at": "2026-12-05T14:58:58.027944+00:00",
  "sports": {
   "Football": [
    {
@@ -253,12 +253,12 @@
      },
      {
       "team": "Valur",
-      "played": 11,
-      "won": 8,
+      "played": 12,
+      "won": 9,
       "drawn": 0,
       "lost": 3,
-      "diff": 30,
-      "points": 16
+      "diff": 37,
+      "points": 18
      },
      {
       "team": "Afturelding",
@@ -271,21 +271,21 @@
      },
      {
       "team": "Fram",
-      "played": 12,
+      "played": 13,
       "won": 6,
       "drawn": 0,
-      "lost": 6,
-      "diff": -19,
+      "lost": 7,
+      "diff": -26,
       "points": 12
      },
      {
       "team": "ÍBV",
-      "played": 11,
-      "won": 5,
+      "played": 12,
+      "won": 6,
       "drawn": 0,
       "lost": 6,
-      "diff": -27,
-      "points": 10
+      "diff": -24,
+      "points": 12
      },
      {
       "team": "Víkingur",
@@ -297,6 +297,15 @@
       "points": 9
      },
      {
+      "team": "Þór",
+      "played": 13,
+      "won": 4,
+      "drawn": 0,
+      "lost": 9,
+      "diff": -35,
+      "points": 8
+     },
+     {
       "team": "Stjarnan",
       "played": 13,
       "won": 3,
@@ -306,30 +315,21 @@
       "points": 8
      },
      {
-      "team": "Þór",
+      "team": "HK",
       "played": 12,
       "won": 3,
       "drawn": 0,
       "lost": 9,
-      "diff": -38,
-      "points": 6
-     },
-     {
-      "team": "HK",
-      "played": 11,
-      "won": 3,
-      "drawn": 0,
-      "lost": 8,
-      "diff": -44,
+      "diff": -47,
       "points": 6
      },
      {
       "team": "Selfoss",
-      "played": 12,
+      "played": 13,
       "won": 0,
       "drawn": 1,
-      "lost": 11,
-      "diff": -69,
+      "lost": 12,
+      "diff": -72,
       "points": 1
      }
     ]
@@ -442,12 +442,12 @@
     "rows": [
      {
       "team": "KR",
-      "played": 7,
-      "won": 7,
+      "played": 8,
+      "won": 8,
       "drawn": 0,
       "lost": 0,
-      "diff": 101,
-      "points": 14
+      "diff": 127,
+      "points": 16
      },
      {
       "team": "Álftanes",
@@ -460,12 +460,12 @@
      },
      {
       "team": "Valur",
-      "played": 7,
-      "won": 5,
+      "played": 8,
+      "won": 6,
       "drawn": 0,
       "lost": 2,
-      "diff": 30,
-      "points": 10
+      "diff": 31,
+      "points": 12
      },
      {
       "team": "Stjarnan",
@@ -477,21 +477,21 @@
       "points": 10
      },
      {
-      "team": "Keflavík",
-      "played": 7,
-      "won": 5,
-      "drawn": 0,
-      "lost": 2,
-      "diff": 31,
-      "points": 10
-     },
-     {
       "team": "Grindavík",
       "played": 8,
       "won": 5,
       "drawn": 0,
       "lost": 3,
       "diff": 14,
+      "points": 10
+     },
+     {
+      "team": "Keflavík",
+      "played": 8,
+      "won": 5,
+      "drawn": 0,
+      "lost": 3,
+      "diff": 5,
       "points": 10
      },
      {
@@ -514,11 +514,11 @@
      },
      {
       "team": "ÍR",
-      "played": 7,
+      "played": 8,
       "won": 1,
       "drawn": 0,
-      "lost": 6,
-      "diff": -72,
+      "lost": 7,
+      "diff": -73,
       "points": 2
      },
      {
