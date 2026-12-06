@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:58:58.027944+00:00",
+ "generated_at": "2026-12-06T14:41:19.180401+00:00",
  "sports": {
   "Football": [
    {
@@ -234,6 +234,15 @@
       "points": 24
      },
      {
+      "team": "FH",
+      "played": 13,
+      "won": 10,
+      "drawn": 1,
+      "lost": 2,
+      "diff": 54,
+      "points": 21
+     },
+     {
       "team": "KA",
       "played": 13,
       "won": 10,
@@ -241,15 +250,6 @@
       "lost": 3,
       "diff": 45,
       "points": 20
-     },
-     {
-      "team": "FH",
-      "played": 12,
-      "won": 9,
-      "drawn": 1,
-      "lost": 2,
-      "diff": 46,
-      "points": 19
      },
      {
       "team": "Valur",
@@ -262,11 +262,11 @@
      },
      {
       "team": "Afturelding",
-      "played": 12,
+      "played": 13,
       "won": 6,
       "drawn": 1,
-      "lost": 5,
-      "diff": 29,
+      "lost": 6,
+      "diff": 21,
       "points": 13
      },
      {
@@ -684,22 +684,22 @@
       "points": 14
      },
      {
-      "team": "Vestri",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "diff": 0,
-      "points": 13
-     },
-     {
       "team": "KA",
-      "played": 7,
-      "won": 3,
+      "played": 8,
+      "won": 4,
       "drawn": 0,
       "lost": 4,
-      "diff": 1,
-      "points": 11
+      "diff": 4,
+      "points": 14
+     },
+     {
+      "team": "Vestri",
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "diff": -3,
+      "points": 13
      },
      {
       "team": "Afturelding",
@@ -746,21 +746,21 @@
       "points": 19
      },
      {
+      "team": "Þróttur Reykjavík/Blakfélag Hafnarfjarðar",
+      "played": 9,
+      "won": 4,
+      "drawn": 0,
+      "lost": 5,
+      "diff": 1,
+      "points": 14
+     },
+     {
       "team": "Afturelding",
       "played": 7,
       "won": 4,
       "drawn": 0,
       "lost": 3,
       "diff": 3,
-      "points": 11
-     },
-     {
-      "team": "Þróttur Reykjavík/Blakfélag Hafnarfjarðar",
-      "played": 8,
-      "won": 3,
-      "drawn": 0,
-      "lost": 5,
-      "diff": -2,
       "points": 11
      },
      {
@@ -783,11 +783,11 @@
      },
      {
       "team": "HK Ýmir",
-      "played": 8,
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
-      "diff": -21,
+      "lost": 9,
+      "diff": -24,
       "points": 1
      }
     ]
