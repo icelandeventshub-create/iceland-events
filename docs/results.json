@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-06T14:41:19.354262+00:00",
+ "generated_at": "2026-12-07T17:23:15.197291+00:00",
  "count": 252,
  "results": [
+  {
+   "id": "kki-6154225",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Tindastóll",
+   "away": "Njarðvík",
+   "score_home": 93,
+   "score_away": 88,
+   "title": "Tindastóll – Njarðvík",
+   "subtitle": "Bónus deild kvenna",
+   "start": "2026-12-06T16:00:00+00:00",
+   "venue": "",
+   "region": "North",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=189&season_id=132567&game_id=6154225"
+  },
   {
    "id": "kki-6153985",
    "category": "Basketball",
@@ -81,6 +97,22 @@
    "region": "South",
    "national": false,
    "url": "https://www.hsi.is/match/111960"
+  },
+  {
+   "id": "hsi-112254",
+   "category": "Handball",
+   "sport": true,
+   "home": "Svartfjallaland",
+   "away": "Ísland",
+   "score_home": 28,
+   "score_away": 20,
+   "title": "Svartfjallaland – Ísland",
+   "subtitle": "Women's national team · Riðlakeppni",
+   "start": "2026-12-05T16:30:00+00:00",
+   "venue": "Rúmenía",
+   "region": null,
+   "national": true,
+   "url": "https://www.hsi.is/match/112254"
   },
   {
    "id": "kki-6156224",
@@ -4001,38 +4033,6 @@
    "region": "Reykjavík area",
    "national": true,
    "url": "https://www.ksi.is/leikir-og-urslit/felagslid/leikur?id=7324055"
-  },
-  {
-   "id": "ksi-7409197",
-   "category": "Football",
-   "sport": true,
-   "home": "Argentína",
-   "away": "Ísland",
-   "score_home": 3,
-   "score_away": 0,
-   "title": "Argentína – Ísland",
-   "subtitle": "Men's national team · Friendly Matches",
-   "start": "2026-06-10T01:08:00+00:00",
-   "venue": "Jordan-Hare Stadium",
-   "region": null,
-   "national": true,
-   "url": "https://www.ksi.is/leikir-og-urslit/felagslid/leikur?id=7409197"
-  },
-  {
-   "id": "ksi-7213447",
-   "category": "Football",
-   "sport": true,
-   "home": "Ísland",
-   "away": "Spánn",
-   "score_home": 1,
-   "score_away": 6,
-   "title": "Ísland – Spánn",
-   "subtitle": "Women's national team · A landslið kvenna",
-   "start": "2026-06-09T19:00:00+00:00",
-   "venue": "Laugardalsvöllur",
-   "region": "Reykjavík area",
-   "national": true,
-   "url": "https://www.ksi.is/leikir-og-urslit/felagslid/leikur?id=7213447"
   }
  ]
 }

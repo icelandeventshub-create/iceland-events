@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:41:19.180401+00:00",
+ "generated_at": "2026-12-07T17:23:14.917340+00:00",
  "sports": {
   "Football": [
    {
@@ -594,11 +594,11 @@
      },
      {
       "team": "Njarðvík",
-      "played": 8,
+      "played": 9,
       "won": 5,
       "drawn": 0,
-      "lost": 3,
-      "diff": 79,
+      "lost": 4,
+      "diff": 74,
       "points": 10
      },
      {
@@ -612,12 +612,12 @@
      },
      {
       "team": "Tindastóll",
-      "played": 8,
-      "won": 3,
+      "played": 9,
+      "won": 4,
       "drawn": 0,
       "lost": 5,
-      "diff": -22,
-      "points": 6
+      "diff": -17,
+      "points": 8
      },
      {
       "team": "Keflavík",
