@@ -19,16 +19,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/12/Skiptimarkadur-jolaveinsins_adalsafn.avif",
   "checked": "2026-11-08"
  },
- "https://menning.kopavogur.is/event/broderiklubburinn-a-lindasafni-70/": {
-  "about": "Bróderíklúbburinn á Lindasafni hefur göngu sína á ný. Klúbburinn er á mánudögum milli klukkan 15 og 17 og hægt er koma við þegar hentar eða dvelja allan",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/Broderiklubburinn-Lindasafni.png",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-144/": {
-  "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
-  "checked": "2026-11-08"
- },
  "https://menning.kopavogur.is/event/hannyrdaklubburinn-kadlin-222/": {
   "about": "Hannyrðaklúbburinn Kaðlín hittist alla miðvikudaga á 2. hæð aðalsafns. Heitt á könnunni og öll velkomin!",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Kadlin_Sigga_2026-1024x683.avif",
@@ -373,11 +363,6 @@
   "about": "Spiccato String Ensemble and Sóley Piano Duo join forces and bring to you a baroque feast where two of Bach's and Vivaldi's much beloved double concerti will be performed amongst other pieces from the baroque era.",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/00f0eadf7155b9208e360d310548d304d24b1c71-1920x1080.jpg",
   "checked": "2026-11-09"
- },
- "https://menning.kopavogur.is/event/jolahusid-hennar-sonju/": {
-  "about": "Rithöfundurinn Björg Jóna Birgisdóttir mun lesa upp úr barnabók sinni Jólahúsið hennar Sonju.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/Jolahusid-hennar-Sonju.png",
-  "checked": "2026-11-10"
  },
  "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-3": {
   "about": "Looking for your next great read?",
@@ -749,11 +734,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/Jolalundur-i-Jolavogi.jpg",
   "checked": "2026-11-27"
  },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/bokakynning-eg-kom-til-ad-grata-litli-kristur-eftir-thorgrim-thrainsson": {
-  "about": "Rithöfundurinn Þorgrímur Þráinsson í heimsókn í Safnahúsinu þriðjudaginn 8. desember kl. 17:00.",
-  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1795627452.png?v=1795755268",
-  "checked": "2026-11-27"
- },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/bokakynning-skuggar-af-kili-eftir-birgi-tjorva-petursson": {
   "about": "Rithöfundurinn Birgir Tjörvi Pétursson í heimsókn í Safnahúsinu laugardaginn 12. desember kl. 13:00.",
   "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1795627669.png?v=1795755268",
@@ -874,16 +854,6 @@
   "image": "https://mos.is/wp-content/uploads/2025/07/Mosfellsbaer_17-scaled.jpg",
   "checked": "2026-12-01"
  },
- "https://www.west.is/is/thjonusta/vidburdir/30-ara-afmaeli-skyjaborgar": {
-  "about": "Opið hús verður í Skýjaborg 8. desember nk. kl. 14:00 í tilefni af 30 ára afmæli Skýjaborgar. Léttar veitingar í boði. Öll velkomin.",
-  "image": "https://www.west.is/static/calendar/images/lg/submit_1796045994.jpg?v=1796106107",
-  "checked": "2026-12-01"
- },
- "https://www.west.is/is/thjonusta/vidburdir/bokaspjall-med-hermanni-stefanssyni": {
-  "about": "Það er búið að vera svo gaman hjá okkur á bókaspjallskvöldunum að við ákváðum að hafa eitt kvöld í viðbót. Nú skáldsaga (eða er hún sannsöguleg?) eftir Hermann Stefánsson sem nefnist Sauðburður. Frásögn úr sveit sem hefur fengið góðar umsagnir. Um bókina segir:Sauðburður er skáldverk eftir Hermann S...",
-  "image": "https://www.west.is/static/calendar/images/lg/submit_1796047093.jpg?v=1796106107",
-  "checked": "2026-12-01"
- },
  "https://idno.is/vidburdur/jolaseidur-i-idno": {
   "about": "Verið öll hjartanlega velkomin á hinn árlega Jólaseið. Fögnum ljósinu, fögnum myrkrinu, fögnum í Hátíðarsal Iðnó miðvikudagskvöldið 9. desember. Aðgangur",
   "image": "https://idno.is/__l5e/assets-v1/aea661dd-23d0-4f5d-9306-83f97197cbf7/jolaseidur-plakat.png",
@@ -914,11 +884,6 @@
   "image": "https://www.west.is/static/calendar/images/lg/submit_1796045642.webp?v=1796106107",
   "checked": "2026-12-01"
  },
- "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
-  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
-  "checked": "2026-12-01"
- },
  "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1750": {
   "about": "",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037518.png?v=1796108745",
@@ -928,11 +893,6 @@
   "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
   "image": "",
   "checked": "2026-12-01"
- },
- "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/kvennakorinn-ymur-i-hatidarskapi": {
-  "about": "Kvennakórinn Ymur heldur, ásamt gestum, jólatónleika í Tónbergi, sal Tónlistarskólans á Akranesi þriðjudagskvöldið 8. desember kl. 20:00 Forsala aðgöngumiða fer fram í Pennanum Eymundsson á Akranesi",
-  "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796081793.jpg?v=1796191930",
-  "checked": "2026-12-02"
  },
  "https://menning.kopavogur.is/event/fyrirmynd-eftirmynd-hugmyndir-og-hofundareinkenni-i-leturteikningum-valgerdar-briem/": {
   "about": "Á sjöunda áratugnum teiknaði myndlistarkonan og kennarinn Valgerður Briem (f. 1914 d. 2002) fjölda leturteikninga fyrir textíl sem varðveittar eru á",
@@ -1123,11 +1083,6 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/11/hjalparhellur_jo.fe2ac493.fill-1920x980-c100.format-jpeg-1200x630.webp",
   "checked": "2026-12-06"
  },
- "https://hafnarfjordur.is/vidburdur/manudagsfondur-a-bokasafni-hafnarfjardar-2/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/01/manudagsfondur.jpg",
-  "checked": "2026-12-06"
- },
  "https://grapevine.is/event/welcome-to-the-yearly-book-sale/": {
   "about": "Welcome to the yearly book sale in the library at the Nordic House! Nordic books for a great price.",
   "image": "https://grapevine.is/wp-content/uploads/2026/11/Image_11_Ofz6wwH.1a82fa9e.fill-1920x980-c100.format-jpeg-1200x630.webp",
@@ -1148,11 +1103,6 @@
   "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1796644475.jpg?v=1796658523",
   "checked": "2026-12-07"
  },
- "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/jolasogustundir-i-gardahusi-byggdasafnid-i-gordum": {
-  "about": "Byggðasafnið í Görðum býður börn og fjölskyldur þeirra hjartanlega velkomin á notalegar jólasögustundir í desember. Þegar jólin nálgast fara alls kyns kynjaverur á kreik. Jólasveinarnir arka til byggða og lauma gjöfum og góðgæti í skó þægra barna. Á sögustundunum kynnumst við fjölskyldu ísle...",
-  "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796651263.png?v=1796660118",
-  "checked": "2026-12-07"
- },
  "https://mos.is/mannlif/vidburdir/listamannaspjall-undir-tred/": {
   "about": "Listasalur 13:00:00 15:00:00 Listasalur Mosfellsbæjar býður listamönnum og listunnendum í létt og notalegt listamannaspjall í tengslum við…",
   "image": "https://mos.is/wp-content/uploads/2026/12/2026_listasalur_listamannaspjall_12nov.jpg",
@@ -1168,11 +1118,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Memm-opni-leikskolinn-litil.jpg",
   "checked": "2026-12-07"
  },
- "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/jolasogustundir-i-gardahusi-byggdasafnid-i-gordum-1": {
-  "about": "Byggðasafnið í Görðum býður börn og fjölskyldur þeirra hjartanlega velkomin á notalegar jólasögustundir í desember. Þegar jólin nálgast fara alls kyns kynjaverur á kreik. Jólasveinarnir arka til byggða og lauma gjöfum og góðgæti í skó þægra barna. Á sögustundunum kynnumst við fjölskyldu ísle...",
-  "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796651326.png?v=1796660118",
-  "checked": "2026-12-07"
- },
  "https://www.reykjanesbaer.is/mannlif/vidburdir/nydonsk": {
   "about": "",
   "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
@@ -1182,5 +1127,95 @@
   "about": "Ný dagsetning fyrir tónleikana er miðvikudagur 31. mars 2027",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-Franska-salonid-1920x1080-A-1024x576.avif",
   "checked": "2026-12-07"
+ },
+ "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/asgeir-trausti-ferdast-um-landid-a-adventunni": {
+  "about": "Ásgeir Trausti ætlar að leggja land undir fót í desember og halda einlæga og hátíðlega tónleika víðsvegar um landið. Hann byrjar fyrir norðan á Akureyri og Húsavík, færir sig svo til Blönduósar, kemur við á Selfossi og í Garði og endar svo ferðlagið í sínu heimahverfi í Langholtskirkju. Takmarkaður miðafjöldi!",
+  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1792505168.png?v=1796747875",
+  "checked": "2026-12-08"
+ },
+ "https://menning.kopavogur.is/event/list-og-nattura-jolaskrautssmidja/": {
+  "about": "List og náttúra eru skemmtilegar og skapandi smiðjur þar sem við skoðum náttúruna í nýju ljósi!",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/jola-list-og-nattura-1024x683.jpg",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolabingo-utskriftarnema-mb-i-borgarnesi": {
+  "about": "JólaBingó til styrktar útskriftarnema Menntaskóla Borgarfjarðar sem stefna á að fara til Krítar í útskriftarferð Það eru geggjaðir vinningar í boði ekki láta þig vanta!...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796740340.jpg?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/minningar-og-menning-kynningarfundur": {
+  "about": "Minjasafn Austurlands og Heilbrigðisstofnun Austurlands bjóða til kynningarfundar þar sem niðurstöður verkefnisins „Minningar og menning“ verða kynntar. Fundurinn verður haldinn á Hamri, sal hjúkrunarheimilisins Dyngju, fimmtudaginn 10. desember kl. 14:00. Facebook viðburður: www.facebook.com/eve...",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/dyngja-og-kirkja-1x11989.jpg?v=1796744947",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolakvod-i-egilsholti": {
+  "about": "JÓLAKVÖLD Í EGILSHOLTI FIMMTUDAGINN 10. DESEMBER Húsasmiðjan Borgarnesi og Kaupfélag Borgfirðinga bjóða þér og þínum í notalega jólastemningu í Egilsholti í Borgarnesi á fimmtudag - opið til kl 21:00 Komdu í jólaskap, gerðu frábær kaup, finndu jólagjafirnar og njóttu léttra veitinga í góðum félags...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796740689.jpg?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolamarkadur-i-norska-husinu-i-stykkisholmi": {
+  "about": "Hin árlegi matar- og handverksmarkaður í Norska húsinu - BSH verður haldinn fimmtudagskvöldin 10. og 17. desember kl. 20-22.Öll hjartanlega velkomin. Þeir sem vilja taka þátt í markaðnum geta haft samband á netfangið info@norskahusid.is ...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796740804.jpg?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolasogustundir-i-gardahusi-byggdasafnid-i-gordum": {
+  "about": "Byggðasafnið í Görðum býður börn og fjölskyldur þeirra hjartanlega velkomin á notalegar jólasögustundir í desember. Þegar jólin nálgast fara alls kyns kynjaverur á kreik. Jólasveinarnir arka til byggða og lauma gjöfum og góðgæti í skó þægra barna. Á sögustundunum kynnumst við fjölskyldu ísle...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796727360.png?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://nordichouse.is/vidburdur/sogustund-graenfanans/": {
+  "about": "Sögustund Grænfánans: Menntateymi Landverndar les upp úr bókum sínum sem væntanlegar eru á næsta ári en gerð þeirra var styrkt af Þróunarsjóði námsgagna. Um ...",
+  "image": "https://nordichouse.is/wp-content/uploads/2026/12/Copy-estelle-of-COVER_ADVENT_2025-1920-x-1080-px-5-scaled.png",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolastemming-i-sundlauginni-i-borgarnesi": {
+  "about": "JÓLASTEMNING Í SUNDLAUGINNI Fimmtudaginn 17. desember kl. 17:00–22:00 verður sannkölluð aðventustemning í Sundlauginni í Borgarnesi. Kakó og piparkökur í boði frá kl. 17:00 Jólatónlist um sundlaugarsvæðið Jólasveinar mæta kl. 18:00 Komdu og njóttu notalegrar kvöldstundar með fjölskyldu og vinu...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796740185.jpg?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolamarkadur-i-norska-husinu-i-stykkisholmi-1": {
+  "about": "Hin árlegi matar- og handverksmarkaður í Norska húsinu - BSH verður haldinn fimmtudagskvöldin 10. og 17. desember kl. 20-22.Öll hjartanlega velkomin. Þeir sem vilja taka þátt í markaðnum geta haft samband á netfangið info@norskahusid.is ...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796740863.jpg?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/jolium-med-ovium": {
+  "about": "Ljúfir jólatónar í bland við rokk og ról frá okkar hljómsveit Ovium",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/ovium-jol1985.png?v=1796744947",
+  "checked": "2026-12-08"
+ },
+ "https://www.west.is/is/thjonusta/vidburdir/jolasogustundir-i-gardahusi-byggdasafnid-i-gordum-1": {
+  "about": "Byggðasafnið í Görðum býður börn og fjölskyldur þeirra hjartanlega velkomin á notalegar jólasögustundir í desember. Þegar jólin nálgast fara alls kyns kynjaverur á kreik. Jólasveinarnir arka til byggða og lauma gjöfum og góðgæti í skó þægra barna. Á sögustundunum kynnumst við fjölskyldu ísle...",
+  "image": "https://www.west.is/static/calendar/images/lg/submit_1796727445.png?v=1796747749",
+  "checked": "2026-12-08"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/jolasamsongur-i-safnahusinu": {
+  "about": "Syngjum jólin inn – saman! Söfnin í Safnahúsinu á Egilsstöðum standa fyrir jólasamsöng á ljúfu nótunum fyrir alla fjölskylduna mánudaginn 21. desember kl. 20.00 í Safnahúsinu. Gréta Sigurjónsdóttir leiðir sönginn. Öll velkomin! Viðburðurinn er styrktur af Bókasafnasjóði....",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/jolasamsongur1987.png?v=1796744947",
+  "checked": "2026-12-08"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/gamlarshlaup-2026": {
+  "about": "Hið árlega Gamlárshlaup á Sauðárkróki hefst við íþróttahúsið kl. 12:30 á Gamlársdag.",
+  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796728937.png?v=1796749411",
+  "checked": "2026-12-08"
+ },
+ "https://grapevine.is/event/the-lord-of-the-rings-new-years-marathon/": {
+  "about": "Join us for the Lord of the Rings Trilogy New Years Marathon on January 2nd 2027 at Bíó Paradís! A cosy Christmas and New Years atmosphere in our café & cinema bar, there will be intermissions during each movie and possible to buy drinks and pizza slices between shows. You can buy a Marathon-Pass for all 3 screenings…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/the-lord-of-the-rings-new-years-marathon-1.webp",
+  "checked": "2026-12-08"
+ },
+ "https://menning.kopavogur.is/event/hinseginleikinn/": {
+  "about": "Samtökin '78 bjóða upp á fræðsluerindi fyrir foreldra og aðra sem hafa áhuga á að fræðast um hinseginleikan, um hvað er að vera hinsegin og helstu hugtök og",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
+  "checked": "2026-12-08"
+ },
+ "https://menning.kopavogur.is/event/fra-jadri-til-synileika/": {
+  "about": "Saga hinsegin baráttunnar á Íslandi er saga fólks sem krafðist sýnileika, virðingar og jafnra réttinda. En hvernig hófst sú vegferð? Hverjir stóðu í fremstu",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
+  "checked": "2026-12-08"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-11": {
+  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
+  "image": "",
+  "checked": "2026-12-08"
  }
 }

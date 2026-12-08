@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:23:14.917340+00:00",
+ "generated_at": "2026-12-08T17:05:30.388923+00:00",
  "sports": {
   "Football": [
    {
@@ -558,30 +558,30 @@
     "rows": [
      {
       "team": "Grindavík",
-      "played": 8,
+      "played": 9,
       "won": 8,
       "drawn": 0,
-      "lost": 0,
-      "diff": 140,
+      "lost": 1,
+      "diff": 137,
       "points": 16
      },
      {
       "team": "Haukar",
-      "played": 8,
-      "won": 6,
+      "played": 9,
+      "won": 7,
       "drawn": 0,
       "lost": 2,
-      "diff": 83,
-      "points": 12
+      "diff": 114,
+      "points": 14
      },
      {
       "team": "KR",
-      "played": 8,
-      "won": 6,
+      "played": 9,
+      "won": 7,
       "drawn": 0,
       "lost": 2,
-      "diff": 7,
-      "points": 12
+      "diff": 10,
+      "points": 14
      },
      {
       "team": "Valur",
@@ -621,29 +621,29 @@
      },
      {
       "team": "Keflavík",
-      "played": 8,
+      "played": 9,
       "won": 2,
       "drawn": 0,
-      "lost": 6,
-      "diff": -24,
+      "lost": 7,
+      "diff": -55,
       "points": 4
      },
      {
-      "team": "Ármann",
-      "played": 8,
-      "won": 0,
+      "team": "Fjölnir",
+      "played": 9,
+      "won": 1,
       "drawn": 0,
       "lost": 8,
-      "diff": -131,
-      "points": 0
+      "diff": -251,
+      "points": 2
      },
      {
-      "team": "Fjölnir",
-      "played": 8,
+      "team": "Ármann",
+      "played": 9,
       "won": 0,
       "drawn": 0,
-      "lost": 8,
-      "diff": -252,
+      "lost": 9,
+      "diff": -132,
       "points": 0
      }
     ]
