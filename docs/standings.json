@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:05:30.388923+00:00",
+ "generated_at": "2026-12-09T19:17:39.371166+00:00",
  "sports": {
   "Football": [
    {
@@ -235,12 +235,12 @@
      },
      {
       "team": "FH",
-      "played": 13,
-      "won": 10,
+      "played": 14,
+      "won": 11,
       "drawn": 1,
       "lost": 2,
-      "diff": 54,
-      "points": 21
+      "diff": 63,
+      "points": 23
      },
      {
       "team": "KA",
@@ -262,12 +262,12 @@
      },
      {
       "team": "Afturelding",
-      "played": 13,
-      "won": 6,
+      "played": 14,
+      "won": 7,
       "drawn": 1,
       "lost": 6,
-      "diff": 21,
-      "points": 13
+      "diff": 27,
+      "points": 15
      },
      {
       "team": "Fram",
@@ -280,11 +280,11 @@
      },
      {
       "team": "ÍBV",
-      "played": 12,
+      "played": 13,
       "won": 6,
       "drawn": 0,
-      "lost": 6,
-      "diff": -24,
+      "lost": 7,
+      "diff": -33,
       "points": 12
      },
      {
@@ -307,11 +307,11 @@
      },
      {
       "team": "Stjarnan",
-      "played": 13,
+      "played": 14,
       "won": 3,
       "drawn": 2,
-      "lost": 8,
-      "diff": -38,
+      "lost": 9,
+      "diff": -44,
       "points": 8
      },
      {
@@ -584,12 +584,21 @@
       "points": 14
      },
      {
-      "team": "Valur",
-      "played": 8,
-      "won": 5,
+      "team": "Stjarnan",
+      "played": 9,
+      "won": 6,
       "drawn": 0,
       "lost": 3,
-      "diff": 63,
+      "diff": 59,
+      "points": 12
+     },
+     {
+      "team": "Valur",
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
+      "diff": 61,
       "points": 10
      },
      {
@@ -599,15 +608,6 @@
       "drawn": 0,
       "lost": 4,
       "diff": 74,
-      "points": 10
-     },
-     {
-      "team": "Stjarnan",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "diff": 57,
       "points": 10
      },
      {
@@ -729,12 +729,12 @@
     "rows": [
      {
       "team": "HK",
-      "played": 9,
-      "won": 9,
+      "played": 10,
+      "won": 10,
       "drawn": 0,
       "lost": 0,
-      "diff": 19,
-      "points": 25
+      "diff": 22,
+      "points": 28
      },
      {
       "team": "KA",
@@ -783,11 +783,11 @@
      },
      {
       "team": "HK Ýmir",
-      "played": 9,
+      "played": 10,
       "won": 0,
       "drawn": 0,
-      "lost": 9,
-      "diff": -24,
+      "lost": 10,
+      "diff": -27,
       "points": 1
      }
     ]
