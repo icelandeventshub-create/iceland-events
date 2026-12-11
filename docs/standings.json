@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:10:16.159475+00:00",
+ "generated_at": "2026-12-11T22:18:24.550672+00:00",
  "sports": {
   "Football": [
    {
@@ -387,12 +387,21 @@
      },
      {
       "team": "Selfoss",
-      "played": 10,
+      "played": 11,
       "won": 4,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 5,
       "diff": -9,
-      "points": 9
+      "points": 10
+     },
+     {
+      "team": "Grótta",
+      "played": 11,
+      "won": 2,
+      "drawn": 1,
+      "lost": 8,
+      "diff": -31,
+      "points": 5
      },
      {
       "team": "KA/Þór",
@@ -405,15 +414,6 @@
      },
      {
       "team": "HK",
-      "played": 10,
-      "won": 2,
-      "drawn": 0,
-      "lost": 8,
-      "diff": -31,
-      "points": 4
-     },
-     {
-      "team": "Grótta",
       "played": 10,
       "won": 2,
       "drawn": 0,
@@ -442,110 +442,110 @@
     "rows": [
      {
       "team": "KR",
-      "played": 8,
-      "won": 8,
+      "played": 9,
+      "won": 9,
       "drawn": 0,
       "lost": 0,
-      "diff": 127,
-      "points": 16
+      "diff": 131,
+      "points": 18
      },
      {
       "team": "Álftanes",
-      "played": 8,
-      "won": 7,
+      "played": 9,
+      "won": 8,
       "drawn": 0,
       "lost": 1,
-      "diff": 128,
-      "points": 14
+      "diff": 142,
+      "points": 16
      },
      {
       "team": "Valur",
-      "played": 8,
+      "played": 9,
       "won": 6,
       "drawn": 0,
-      "lost": 2,
-      "diff": 31,
+      "lost": 3,
+      "diff": 23,
+      "points": 12
+     },
+     {
+      "team": "Grindavík",
+      "played": 9,
+      "won": 6,
+      "drawn": 0,
+      "lost": 3,
+      "diff": 20,
       "points": 12
      },
      {
       "team": "Stjarnan",
-      "played": 8,
-      "won": 5,
+      "played": 9,
+      "won": 6,
       "drawn": 0,
       "lost": 3,
-      "diff": 64,
-      "points": 10
+      "diff": 67,
+      "points": 12
      },
      {
-      "team": "Grindavík",
-      "played": 8,
-      "won": 5,
+      "team": "Keflavík",
+      "played": 9,
+      "won": 6,
       "drawn": 0,
       "lost": 3,
+      "diff": 13,
+      "points": 12
+     },
+     {
+      "team": "Tindastóll",
+      "played": 9,
+      "won": 5,
+      "drawn": 0,
+      "lost": 4,
       "diff": 14,
       "points": 10
      },
      {
-      "team": "Keflavík",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "diff": 5,
-      "points": 10
-     },
-     {
-      "team": "Tindastóll",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "diff": 18,
-      "points": 10
-     },
-     {
       "team": "Höttur",
-      "played": 8,
+      "played": 9,
       "won": 3,
       "drawn": 0,
-      "lost": 5,
-      "diff": -60,
+      "lost": 6,
+      "diff": -61,
       "points": 6
      },
      {
-      "team": "ÍR",
-      "played": 8,
-      "won": 1,
+      "team": "Njarðvík",
+      "played": 9,
+      "won": 2,
       "drawn": 0,
       "lost": 7,
-      "diff": -73,
-      "points": 2
+      "diff": -76,
+      "points": 4
      },
      {
-      "team": "Njarðvík",
-      "played": 8,
+      "team": "ÍR",
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
-      "diff": -77,
+      "lost": 8,
+      "diff": -79,
       "points": 2
      },
      {
       "team": "Ármann",
-      "played": 8,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
-      "diff": -120,
+      "lost": 8,
+      "diff": -134,
       "points": 2
      },
      {
       "team": "Sindri",
-      "played": 8,
+      "played": 9,
       "won": 1,
       "drawn": 0,
-      "lost": 7,
-      "diff": -57,
+      "lost": 8,
+      "diff": -60,
       "points": 2
      }
     ]

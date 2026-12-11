@@ -319,11 +319,6 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/00f0eadf7155b9208e360d310548d304d24b1c71-1920x1080.jpg",
   "checked": "2026-11-09"
  },
- "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-3": {
-  "about": "Looking for your next great read?",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1794229631.png?v=1794285410",
-  "checked": "2026-11-10"
- },
  "https://mos.is/mannlif/vidburdir/jolamarkadur-i-hlegardi/": {
   "about": "Hlégarður 12:00:00 17:00:00 Hinn árlegi jólamarkaður verður á sínum stað í Hlégarði laugardaginn 12. desember. Á markaðnum bjóða Mosfellingar upp á…",
   "image": "https://mos.is/wp-content/uploads/2026/11/2026_hlegardur_jolamarkadur_banner.jpg",
@@ -432,11 +427,6 @@
  "https://nordichouse.is/vidburdur/jolabokasala-norraena-hussins-4/": {
   "about": "Gefðu þér og ástvinum þínum góða gjöf. Bókasafn Norræna hússins selur nýjar, lítið notaðar bækur á sænsku, norsku, dönsku, finnsku og færeysku fyrir alla al ...",
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/book-saale-scaled.png",
-  "checked": "2026-11-20"
- },
- "https://www.isafjardarbaer.is/is/vidburdir/jolamarkadur-a-hlif": {
-  "about": "Jólamarkaður á Hlíf er samvera, söngur, gleði og gaman. Þetta er nýr viðburður á aðventunni sem vonandi festir sig í sessi. Þið eruð öll vekomin, ungir sem aldnir.",
-  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/911261212_1121446380508667_8668313410877541237_n2454.jpg?v2?v=1795149902",
   "checked": "2026-11-20"
  },
  "https://hafnarfjordur.is/vidburdur/tufti-tunfotur-og-trollabornin-i-heimsokn/": {
@@ -673,11 +663,6 @@
   "about": "Bransadagurinn 2027 Hljóð-, ljósa- og myndlausnir, sviðstækni, kvikmynda- og sjónvarpsgerð Bransadagurinn 2027 verður haldinn í fjórða sinn í Hörpu þriðjudaginn 12. janúar. Boðið verður upp á fjölbreytta dagskrá með innlendum og erlendum sérfræðingum sem eiga erindi við fagfólk í lýsinga-, hljóð- og myndlausnum ásamt…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/048b5cfe6641e27dd75a9e198bf92097ddb9556f-2084x1251.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-27"
- },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/erindi-um-sogu-og-starfsemi-jonshuss": {
-  "about": "",
-  "image": "https://www.reykjanesbaer.is/media/file/jolafundurnorraenafelagsinsvisit-1.png",
-  "checked": "2026-11-28"
  },
  "https://grapevine.is/event/mulholland-drive-christmas-party-screening/": {
   "about": "Join us for David Lynch’s hypnotic, seductive and haunting masterpiece, where dreams turn into nightmares and nothing is quite as it seems. One of the most acclaimed films of the 21st century – an unforgettable cinematic experience best enjoyed on the big screen! Boxing day, December 26 at 9 PM – See you at Bíó…",
@@ -1103,11 +1088,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/myndlistarmidstod-1.jpg",
   "checked": "2026-12-09"
  },
- "https://hafnarfjordur.is/vidburdur/jolatonleikar-kvennakors-hafnarfjardar-3/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Jolatonleikar-med-gylltum-jolaskreytingum.jpg",
-  "checked": "2026-12-10"
- },
  "https://grapevine.is/event/story-worlds/": {
   "about": "Guess what? There's a new story trail at Sólheimar Library!",
   "image": "https://grapevine.is/wp-content/uploads/2026/10/Soguslod_2.de94556f.fill-1920x980-c100.format-jpeg-1200x630.webp",
@@ -1118,14 +1098,34 @@
   "image": "https://www.mulathing.is/static/calendar/images/lg/skaknamskeid1963.png?v=1796932245",
   "checked": "2026-12-10"
  },
- "https://hafnarfjordur.is/vidburdur/jolaball-gou-a-thorsplani/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Hfj-jolaball-1200x628Event-sida.jpg",
-  "checked": "2026-12-10"
+ "https://menning.kopavogur.is/event/jolanott-scrooge/": {
+  "about": "Töfrandi jólaævintýri fyrir alla fjölskylduna",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Jolanott-Scrooge-1920x1080-minni-1024x576.jpg",
+  "checked": "2026-12-11"
  },
- "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
-  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
-  "checked": "2026-12-10"
+ "https://mos.is/mannlif/vidburdir/gdrn-og-magnus-johann-i-hlegardi/": {
+  "about": "Tvíeykið knáa GDRN og Magnús Jóhann hafa komið víða við í íslensku tónlistarlífi undanfarin ár. Hljómplötur þeirra, Tíu íslensk sönglög (2022) og Nokkur…",
+  "image": "https://mos.is/wp-content/uploads/2026/11/2026_hlegardur_gdrn_og_magnus_johann.jpg",
+  "checked": "2026-12-11"
+ },
+ "https://www.visitakureyri.is/en/whats-on/mak-vitringarnir-3-2027": {
+  "about": "Vitringarnir 3 are coming to town this December, bringing their trademark outrageous Christmas comedy",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788953642.png?v=1797024270",
+  "checked": "2026-12-11"
+ },
+ "https://hafnarfjordur.is/vidburdur/jolalegur-fjolskyldudagur-i-hvalshusinu/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Bjorgunarsveit_vidburdur.jpg",
+  "checked": "2026-12-11"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-i-hofdaborg-1": {
+  "about": "Hið árlega Jólaball í Höfðaborg á Hofsósi verður haldið þriðjudaginn 29. desember kl. 15:00.",
+  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796944043.jpg?v=1797023181",
+  "checked": "2026-12-11"
+ },
+ "https://grapevine.is/event/the-french-film-festival-2027/": {
+  "about": "The French Film Festival returns to Bíó Paradís for its 27th edition! Discover the richness and diversity of French and French-language cinema through a selection of recent releases, comedies, dramas, animated films and iconic cinema classics. This year's festival will open and close with the two parts of Antonin…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/the-french-film-festival-2027-1-1200x630.webp",
+  "checked": "2026-12-11"
  }
 }
