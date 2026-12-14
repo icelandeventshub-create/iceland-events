@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:11:47.574812+00:00",
+ "generated_at": "2026-12-14T23:25:50.629238+00:00",
  "sports": {
   "Football": [
    {
@@ -262,12 +262,12 @@
      },
      {
       "team": "Afturelding",
-      "played": 14,
-      "won": 7,
+      "played": 15,
+      "won": 8,
       "drawn": 1,
       "lost": 6,
-      "diff": 27,
-      "points": 15
+      "diff": 30,
+      "points": 17
      },
      {
       "team": "Fram",
@@ -325,11 +325,11 @@
      },
      {
       "team": "Selfoss",
-      "played": 14,
+      "played": 15,
       "won": 0,
       "drawn": 2,
-      "lost": 12,
-      "diff": -72,
+      "lost": 13,
+      "diff": -75,
       "points": 2
      }
     ]

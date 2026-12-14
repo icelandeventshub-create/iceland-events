@@ -1,92 +1,13 @@
 {
-  "generated_at": "2026-12-13T20:02:09.105774+00:00",
-  "count": 714,
+  "generated_at": "2026-12-14T22:54:39.179817+00:00",
+  "count": 735,
   "events": [
-    {
-      "id": "akureyri-mak-vitringarnir-3-2027",
-      "source": "Visit Akureyri",
-      "title": "Vitringarnir 3 - 2026",
-      "subtitle": "Until 13 December",
-      "start": "2026-12-13T19:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Menningarhúsið Hof",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788953642.png?v=1797024270",
-      "url": "https://www.visitakureyri.is/en/whats-on/mak-vitringarnir-3-2027",
-      "about": "Vitringarnir 3 are coming to town this December, bringing their trademark outrageous Christmas comedy"
-    },
-    {
-      "id": "kop-34671",
-      "source": "Kópavogur",
-      "title": "Jólatónleikar Borgardætra",
-      "subtitle": null,
-      "start": "2026-12-13T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Salurinn",
-      "price_from": 9300,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/Borgardaetur_Tix_1920x1080-1024x576.avif",
-      "url": "https://menning.kopavogur.is/event/jolatonleikar-borgardaetra/",
-      "about": "Borgardæturnar Andrea Gylfadóttir, Ellen Kristjánsdóttir og Berglind Björk Jónasdóttir mæta í Salinn með sína einstöku blöndu af hátíðleika og léttu glensi. Á"
-    },
-    {
-      "id": "idno-129945",
-      "source": "Iðnó",
-      "title": "Kvartett Tuma Torfa og Kára Egils",
-      "subtitle": null,
-      "start": "2026-12-13T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Iðnó",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music & Arts",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Poster_22742.jpg",
-      "url": "https://idno.is/vidburdur/129945/kvartett-tuma-torfa-og-kara-egils",
-      "about": "Kvartett Tuma Torfa og Kára Egils Iðnó, Reykjavík – sunnudaginn 13. desember kl. 20:00 Trompetleikarinn Tumi Torfason og píanistinn Kári Egilsson raða sa"
-    },
-    {
-      "id": "rnb-jolalestrarbingo",
-      "source": "Reykjanesbær",
-      "title": "Jólalestrarbingó",
-      "subtitle": "Until 15 December",
-      "start": "2026-12-13T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Reykjanesbær",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "Reykjanes",
-      "image": "https://www.reykjanesbaer.is/media/file/jolabingo-bokasafn-auglysing.png",
-      "url": "https://www.reykjanesbaer.is/mannlif/vidburdir/jolalestrarbingo"
-    },
-    {
-      "id": "rnb-adventugardurinn",
-      "source": "Reykjanesbær",
-      "title": "Aðventugarðurinn",
-      "subtitle": "Until 13 December",
-      "start": "2026-12-13T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Skrúðgarðurinn í Keflavík",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "Reykjanes",
-      "image": "https://www.reykjanesbaer.is/media/file/adventugardurinn-billboard.png",
-      "url": "https://www.reykjanesbaer.is/mannlif/vidburdir/adventugardurinn",
-      "about": "Aðventugarðurinn í Reykjanesbæ verður opinn fyrstu þrjár helgarnar í desember, laugardaga kl. 15–18 og sunnudaga kl. 13–16, auk Þorláksmessu kl. 18–21. Í Aðventugarðinum geta íbúar og gestir átt saman notalegar stundir í aðdraganda jóla, notið jólaljósanna og stemningarinnar, yljað sér við eldstæðin og gætt sér á…"
-    },
     {
       "id": "akureyri-httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4",
       "source": "Visit Akureyri",
       "title": "Christmas Holidays in Akureyri",
       "subtitle": "Until 23 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Ráðhústorg, Akureyri",
       "price_from": null,
@@ -102,7 +23,7 @@
       "source": "Nordic House",
       "title": "JÓLABÓKASALA NORRÆNA HÚSSINS",
       "subtitle": "Until 20 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Norræna húsið – Bókasafn",
       "price_from": 0,
@@ -118,7 +39,7 @@
       "source": "Nordic House",
       "title": "Jólaboð, Einar Áskell",
       "subtitle": "Until 22 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Norræna húsið – Anddyri & Bókasafn",
       "price_from": 0,
@@ -134,7 +55,7 @@
       "source": "Mosfellsbær",
       "title": "Undir tréð – Jólasölusýning í Listasalnum",
       "subtitle": "Until 19 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Listasalur, Mosfellsbæ",
       "price_from": null,
@@ -146,11 +67,26 @@
       "about": "Listasalur Í desember breytist Listasalur Mosfellsbæjar í glitrandi jólalistasafn þegar Jólalistamarkaður Mosfellsbæjar opnar dyr sínar. Þar sýna og…"
     },
     {
+      "id": "mos-jolatonleikar-listaskolans",
+      "source": "Mosfellsbær",
+      "title": "Jólatónleikar Listaskólans",
+      "subtitle": "Until 16 December",
+      "start": "2026-12-14T22:54:00+00:00",
+      "more_dates": 0,
+      "venue": "Listaskólinn, Mosfellsbæ",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://mos.is/wp-content/uploads/2025/11/jol_og_notur.jpg",
+      "url": "https://mos.is/mannlif/vidburdir/jolatonleikar-listaskolans/"
+    },
+    {
       "id": "mos-jolaskogurinn-i-hamrahlid",
       "source": "Mosfellsbær",
       "title": "Jólaskógurinn í Hamrahlíð",
       "subtitle": "Until 23 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Viðburðir, Mosfellsbæ",
       "price_from": null,
@@ -166,7 +102,7 @@
       "source": "Múlaþing",
       "title": "Jóladagskrá Seyðisfjarðar",
       "subtitle": "Until 25 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Seyðisfjörður",
       "price_from": null,
@@ -182,7 +118,7 @@
       "source": "Múlaþing",
       "title": "Jólasýning og listmarkaður Sláturhússins",
       "subtitle": "Until 19 December",
-      "start": "2026-12-13T20:02:00+00:00",
+      "start": "2026-12-14T22:54:00+00:00",
       "more_dates": 0,
       "venue": "Sláturhúsið, Egilsstöðum",
       "price_from": null,
@@ -194,41 +130,42 @@
       "about": "Jólasýning og listamarkaður Sláturhússins Fjölmargir listamenn koma að sýningunni og verður hægt að kaupa verk þeirra á góðum jólakjörum til þess að setja í jólapakkann. Sýningin stendur til 19. desember og er opin á opnunartíma Sláturhússins: Þriðjudagar: 13:00-16:00 Miðvikudagar: 11:00-..."
     },
     {
-      "id": "tix-22589",
-      "about": "Jól með Brother Grass Á meðan Kári bítur kinn og frostið gegnum allt smýgur, þá hugsum við til jólanna og ykkar kæru vinir. Okkar desember einkennist af mandarínum, laufabrauði og ljósadýrð, en umfram allt TÓNLIST og góðri samveru! Eftir 12 ára vetrardvala snýr Brother Grass aftur á Rósenberg í desember. Akkúrat rétti…",
-      "source": "Tix.is",
-      "title": "Jól með Brother Grass",
-      "start": "2026-12-13T21:00:00+00:00",
+      "id": "rvk-729882",
+      "source": "Reykjavík city",
+      "title": "Christmas spoons for 80 years",
+      "subtitle": null,
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
-      "venue": "Café Rosenberg",
-      "price_from": 6900,
+      "venue": "Guðlaugur A Magnússon store",
+      "price_from": null,
       "currency": "ISK",
-      "category": "Music",
+      "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22589.jpg?cacheKey=1793271281",
-      "url": "https://tix.is/en/event/22589/jol-med-brother-grass"
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729882",
+      "about": "A Century of Icelandic Design Heritage This year, we celebrate the 80th anniversary of the Christmas Spoon and an Icelandic design tradition spanning more than a century and three generations of the same family."
     },
     {
-      "id": "mos-jolatonleikar-listaskolans",
-      "source": "Mosfellsbær",
-      "title": "Jólatónleikar Listaskólans",
-      "subtitle": "Until 16 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "id": "vey-jolatonleikar-kors-landakirkju-2",
+      "source": "Vestmannaeyjar",
+      "title": "Jólatónleikar Kórs Landakirkju",
+      "subtitle": null,
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
-      "venue": "Listaskólinn, Mosfellsbæ",
+      "venue": "Vestmannaeyjar",
       "price_from": null,
       "currency": "ISK",
       "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://mos.is/wp-content/uploads/2025/11/jol_og_notur.jpg",
-      "url": "https://mos.is/mannlif/vidburdir/jolatonleikar-listaskolans/"
+      "region": "South",
+      "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/Jolatonleikar-Kors-Landakirkju.jpg?v=1797260109",
+      "url": "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/jolatonleikar-kors-landakirkju-2",
+      "about": "Árlegir Jólatónleikar Kórs Landakirkju verða þriðjudaginn 15. desember, klukkan 20:00"
     },
     {
       "id": "moya-south-tengsl-ii-konur",
       "source": "South Iceland",
       "title": "RELATIONS II Female",
       "subtitle": "Until 23 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -244,7 +181,7 @@
       "source": "South Iceland",
       "title": "Halldór Ragnarsson - Satt / ósatt",
       "subtitle": "Until 23 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -260,7 +197,7 @@
       "source": "South Iceland",
       "title": "Weronika Balcerak & Lukas Bury - Gullni hringurinn",
       "subtitle": "Until 23 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -276,7 +213,7 @@
       "source": "North Iceland",
       "title": "Aðventuævintýri á Akureyri",
       "subtitle": "Until 23 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -292,7 +229,7 @@
       "source": "North Iceland",
       "title": "Jólasveinarnir í Dimmuborgum",
       "subtitle": "Until 23 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -308,7 +245,7 @@
       "source": "East Iceland",
       "title": "Jóladagskrá Seyðisfjarðar 2026",
       "subtitle": "Until 25 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -324,7 +261,7 @@
       "source": "Westfjords",
       "title": "ÍSFIRSKIR ÞRÆÐIR - Saga saumuð með nál og þræði",
       "subtitle": "Until 19 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -340,7 +277,7 @@
       "source": "Ísafjarðarbær",
       "title": "Jólabúðin og heitt súkkulaði í Krambúðinni",
       "subtitle": "Until 20 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "",
       "price_from": null,
@@ -356,7 +293,7 @@
       "source": "Akranes",
       "title": "Viðburðir í desember",
       "subtitle": "Until 31 December",
-      "start": "2026-12-14T00:00:00+00:00",
+      "start": "2026-12-15T00:00:00+00:00",
       "more_dates": 0,
       "venue": "Bókasafn Akraness, Dalbraut 1",
       "price_from": null,
@@ -372,8 +309,8 @@
       "source": "Kópavogur",
       "title": "Skiptimarkaður jólasveinanna",
       "subtitle": null,
-      "start": "2026-12-14T08:00:00+00:00",
-      "more_dates": 5,
+      "start": "2026-12-15T08:00:00+00:00",
+      "more_dates": 4,
       "venue": "Aðalsafn | 2. hæð, Bókasafn Kópavogs",
       "price_from": null,
       "currency": "ISK",
@@ -384,343 +321,49 @@
       "about": "Skiptimarkaður jólasveinanna verður aftur á 2. hæð aðalsafns."
     },
     {
-      "id": "grapevine-santas-helpers",
-      "source": "Grapevine",
-      "title": "Santa’s Helpers",
-      "subtitle": null,
-      "start": "2026-12-14T08:00:00+00:00",
-      "more_dates": 8,
-      "venue": "Gerðuberg City Library, Reykjavík",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "Reykjavík area",
-      "image": "https://grapevine.is/wp-content/uploads/2026/11/hjalparhellur_jo.fe2ac493.fill-1920x980-c100.format-jpeg.webp",
-      "url": "https://grapevine.is/event/santas-helpers/",
-      "about": "A special area will be set aside in The Freeshop where you can drop off small toys that would make perfect little gifts from the Yule Lads to leave in children's shoes. Think jigsaw puzzles, PEZ dispensers, small toy cars, teddy bears or decorations to hang on the Christmas tree."
-    },
-    {
-      "id": "rvk-722235",
+      "id": "rvk-722236",
       "source": "Reykjavík city",
       "title": "The World of Icelandic Music | New exhibition at Harpa Concert Hall",
       "subtitle": null,
-      "start": "2026-12-14T10:00:00+00:00",
+      "start": "2026-12-15T10:00:00+00:00",
       "more_dates": 119,
       "venue": "The World of Icelandic Music",
       "price_from": null,
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/722235",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/722236",
       "about": "Experience the extraordinary story of Icelandic music in a new exhibition by the main entrance of Harpa Concert Hall. How did a nation with hardly any instruments for centuries come to produce artists who captivate the world? A multilingual audio guide and vivid visuals tell the story, and the whole family can pick up…"
     },
     {
-      "id": "rvk-724004",
+      "id": "rvk-724005",
       "source": "Reykjavík city",
       "title": "Buildings and bodies",
       "subtitle": null,
-      "start": "2026-12-14T10:00:00+00:00",
-      "more_dates": 118,
+      "start": "2026-12-15T10:00:00+00:00",
+      "more_dates": 117,
       "venue": "Norræna Húsið",
       "price_from": null,
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/724004",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/724005",
       "about": "Architecture is all around us, even if we do not always notice it. The buildings and spaces we inhabit shape our daily lives, how we move, play, work, and interact with one another. But how does design and architecture affect us? What kind of homes do we want to live in? Do we need different spaces for different…"
     },
     {
-      "id": "rvk-724309",
+      "id": "rvk-724310",
       "source": "Reykjavík city",
       "title": "Embodying a Building: Bodies in Aalto Buildings",
       "subtitle": null,
-      "start": "2026-12-14T10:00:00+00:00",
-      "more_dates": 41,
+      "start": "2026-12-15T10:00:00+00:00",
+      "more_dates": 40,
       "venue": "Norræna Húsið",
       "price_from": null,
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/724309",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/724310",
       "about": "This exhibition explores the relationship between the human body and Aalto buildings through the work of contemporary artists Elina Brotherus (FI), Dafna Maimon (FI) and Ilona Sagar (UK). The artists have spent extended periods in the buildings, living in them, talking to the people who worked in them, and…"
-    },
-    {
-      "id": "rvk-728275",
-      "source": "Reykjavík city",
-      "title": "The Yule Lads Are Coming!",
-      "subtitle": null,
-      "start": "2026-12-14T10:00:00+00:00",
-      "more_dates": 23,
-      "venue": "House of Collections",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728275",
-      "about": "There’s a wonderful festive atmosphere at the House of Collections on Hverfisgata these days, where the Icelandic Yule Lads have made themselves at home in the reading room as part of the exhibition The Yule Lads Are Coming! Here, familiar characters from Brian C. Pilkington’s imaginative world step out of the pages…"
-    },
-    {
-      "id": "rvk-728963",
-      "source": "Reykjavík city",
-      "title": "Story Worlds",
-      "subtitle": null,
-      "start": "2026-12-14T10:00:00+00:00",
-      "more_dates": 13,
-      "venue": "Sólheimar City Library",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728963",
-      "about": "Guess what? There's a new story trail at Sólheimar Library! The new trail is called Story Worlds. More friends of the children, from the books they read, have now moved into the library. They live here and there on the shelves of the adult section, just like last time. The houses and places you need to look for are…"
-    },
-    {
-      "id": "rvk-725547",
-      "source": "Reykjavík city",
-      "title": "Toddler Time in Grófin",
-      "subtitle": null,
-      "start": "2026-12-14T10:30:00+00:00",
-      "more_dates": 30,
-      "venue": "Grófin City Library",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/725547",
-      "about": "We warmly welcome all carers with young children to Toddler Time every Monday and Thursday at 10:30 AM - 11:30 AM, all year round except during the summer holidays from the beginning of July until the middle of August. At 11 o'clock a staff member leads a singalong, introducing the children to popular pre-school…"
-    },
-    {
-      "id": "rvk-728348",
-      "source": "Reykjavík city",
-      "title": "The Icelandic Yule Lads visit the museum 12-24 December [Icelandic]",
-      "subtitle": null,
-      "start": "2026-12-14T11:00:00+00:00",
-      "more_dates": 10,
-      "venue": "Þjóðminjasafn Íslands",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728348",
-      "about": "Starting on 12 December, the Icelandic Yule Lads will arrive in town one by one, greeting visitors at the National Museum of Iceland every day at 11 AM, up to and including 24 December. Each Yule Lad will visit the museum on the day he traditionally leaves gifts in children's shoes. They will meet the children, tell…"
-    },
-    {
-      "id": "rvk-728008",
-      "source": "Reykjavík city",
-      "title": "The Christmas Ice Rink at Ingólfstorg ✨",
-      "subtitle": null,
-      "start": "2026-12-14T12:00:00+00:00",
-      "more_dates": 18,
-      "venue": "Ingólfstorg",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728008",
-      "about": "An ice-skating rink in the heart of downtown Reykjavík, open daily from November 20 to January 3. Opening hours: Daily: 12:00–22:00 Closed December 24 and 25. Skating Sessions Each session lasts 50 minutes. Book in advance at sinna.is/jolasvellid. Groups Workplaces, schools, groups of friends and families can book…"
-    },
-    {
-      "id": "hfj-opni-leikskoli-memmm-a-bokasafni-hafnarfjardar-2",
-      "source": "Hafnarfjörður",
-      "title": "Opni leikskóli Memmm á Bókasafni Hafnarfjarðar",
-      "subtitle": null,
-      "start": "2026-12-14T12:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Bókasafn Hafnarfjarðar",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Memm-opni-leikskolinn-litil.jpg",
-      "url": "https://hafnarfjordur.is/vidburdur/opni-leikskoli-memmm-a-bokasafni-hafnarfjardar-2/"
-    },
-    {
-      "id": "rvk-689863",
-      "source": "Reykjavík city",
-      "title": "Guided tour at Árbær Open Air Museum",
-      "subtitle": null,
-      "start": "2026-12-14T13:00:00+00:00",
-      "more_dates": 119,
-      "venue": "Árbær Open Air Museum",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/689863",
-      "about": "The guide takes guests to all the main houses of the museum and tells their stories. The guided tour is in English and takes just over an hour."
-    },
-    {
-      "id": "akureyri-aukid-heilsulaesi-hvert-leita-eg",
-      "source": "Visit Akureyri",
-      "title": "Improving Health Literacy – Where Can I Turn for Help?",
-      "subtitle": null,
-      "start": "2026-12-14T14:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Háskólinn á Akureyri",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "North",
-      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1792681094.png?v=1794141273",
-      "url": "https://www.visitakureyri.is/en/whats-on/aukid-heilsulaesi-hvert-leita-eg",
-      "about": "Healthcare professionals explain how our healthcare services work together."
-    },
-    {
-      "id": "rvk-718612",
-      "source": "Reykjavík city",
-      "title": "Mini Tour on Exhibitions | Hafnarhús",
-      "subtitle": null,
-      "start": "2026-12-14T14:00:00+00:00",
-      "more_dates": 119,
-      "venue": "Hafnarhús",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/718612",
-      "about": "Daily short guided tours offer a fresh and engaging way to experience the exhibitions at Reykjavík Art Museum."
-    },
-    {
-      "id": "kop-34779",
-      "source": "Kópavogur",
-      "title": "Bróderíklúbburinn á Lindasafni",
-      "subtitle": null,
-      "start": "2026-12-14T15:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Lindasafn, Bókasafn Kópavogs",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "Reykjavík area",
-      "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/Broderiklubburinn-Lindasafni.png",
-      "url": "https://menning.kopavogur.is/event/broderiklubburinn-a-lindasafni-71/",
-      "about": "Bróderíklúbburinn á Lindasafni hefur göngu sína á ný. Klúbburinn er á mánudögum milli klukkan 15 og 17 og hægt er koma við þegar hentar eða dvelja allan"
-    },
-    {
-      "id": "rvk-709320",
-      "source": "Reykjavík city",
-      "title": "DRAWN BY WOMEN - Pioneers in architecture",
-      "subtitle": null,
-      "start": "2026-12-14T16:00:00+00:00",
-      "more_dates": 4,
-      "venue": "Arctic space",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/709320",
-      "about": "Open house at a research workshop on the first women in Iceland to graduate as architects: Who are they? What are their works? What kind of working environment did they encounter?"
-    },
-    {
-      "id": "moya-mulathing-sogustund-vid-vardeld-4",
-      "source": "Múlaþing",
-      "title": "Sögustund við varðeld",
-      "subtitle": null,
-      "start": "2026-12-14T16:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Bókasafn Múlaþings Egilsstöðum",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "East",
-      "image": "https://www.mulathing.is/static/calendar/images/lg/vardeldur1899.png?v=1794137119",
-      "url": "https://www.mulathing.is/is/mannlif/vidburdir/sogustund-vid-vardeld-4",
-      "about": "Mánudagana 26. október, 16. nóvember og 14. desember býður Bókasafn Múlaþings Egilsstöðum til sögustundar við varðeld í samstarfi við Náttúruskólann. Eigum notalega stund saman við varðeld, hlustum á lestur góðrar sögu og fáum eitthvað að borða eða drekka sem hitað er við varðeldinn. Gott að taka ..."
-    },
-    {
-      "id": "hsi-111522",
-      "source": "HSÍ",
-      "title": "Selfoss – Afturelding",
-      "subtitle": "Olís deild karla",
-      "start": "2026-12-14T19:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Set höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "South",
-      "national": false,
-      "url": "https://www.hsi.is/match/111522"
-    },
-    {
-      "id": "kki-6199584",
-      "source": "KKÍ",
-      "title": "Valur – Sindri",
-      "subtitle": "VÍS bikar karla",
-      "start": "2026-12-14T19:15:00+00:00",
-      "more_dates": 0,
-      "venue": "N1-höllin á Hlíðarenda",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Basketball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=205&season_id=133288&game_id=6199584"
-    },
-    {
-      "id": "kki-6199585",
-      "source": "KKÍ",
-      "title": "Njarðvík – Breiðablik",
-      "subtitle": "VÍS bikar karla",
-      "start": "2026-12-14T19:15:00+00:00",
-      "more_dates": 0,
-      "venue": "IceMar-höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Basketball",
-      "sport": true,
-      "region": "Reykjanes",
-      "national": false,
-      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=205&season_id=133288&game_id=6199585"
-    },
-    {
-      "id": "kki-6199588",
-      "source": "KKÍ",
-      "title": "Snæfell – Aþena/Leiknir R.",
-      "subtitle": "VÍS bikar karla",
-      "start": "2026-12-14T19:15:00+00:00",
-      "more_dates": 0,
-      "venue": "Stykkishólmur",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Basketball",
-      "sport": true,
-      "region": "West & Westfjords",
-      "national": false,
-      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=205&season_id=133288&game_id=6199588"
-    },
-    {
-      "id": "kki-6199589",
-      "source": "KKÍ",
-      "title": "Tindastóll – Stjarnan",
-      "subtitle": "VÍS bikar karla",
-      "start": "2026-12-14T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Sauðárkrókur",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Basketball",
-      "sport": true,
-      "region": "North",
-      "national": false,
-      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=205&season_id=133288&game_id=6199589"
-    },
-    {
-      "id": "rvk-716590",
-      "source": "Reykjavík city",
-      "title": "Toddler Time in Spöngin",
-      "subtitle": null,
-      "start": "2026-12-15T10:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Reykjavík City Library Spöngin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/716590",
-      "about": "Warm and welcoming sessions with playing, reading, and chatting. At 10:30 we sing fun preschool songs together accompanied by a guitar playing staff member."
     },
     {
       "id": "rvk-727769",
@@ -738,6 +381,51 @@
       "about": "Welcome to the yearly book sale in the library at the Nordic House! Nordic books for a great price. The book sale starts at the 26th of November and ends in late December. Come get your christmas gifts, for you or a friend!"
     },
     {
+      "id": "rvk-728276",
+      "source": "Reykjavík city",
+      "title": "The Yule Lads Are Coming!",
+      "subtitle": null,
+      "start": "2026-12-15T10:00:00+00:00",
+      "more_dates": 22,
+      "venue": "House of Collections",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728276",
+      "about": "There’s a wonderful festive atmosphere at the House of Collections on Hverfisgata these days, where the Icelandic Yule Lads have made themselves at home in the reading room as part of the exhibition The Yule Lads Are Coming! Here, familiar characters from Brian C. Pilkington’s imaginative world step out of the pages…"
+    },
+    {
+      "id": "rvk-729685",
+      "source": "Reykjavík city",
+      "title": "Story Worlds",
+      "subtitle": null,
+      "start": "2026-12-15T10:00:00+00:00",
+      "more_dates": 12,
+      "venue": "Sólheimar City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729685",
+      "about": "Guess what? There's a new story trail at Sólheimar Library! The new trail is called Story Worlds. More friends of the children, from the books they read, have now moved into the library. They live here and there on the shelves of the adult section, just like last time. The houses and places you need to look for are…"
+    },
+    {
+      "id": "rvk-729722",
+      "source": "Reykjavík city",
+      "title": "Toddler Time in Spöngin",
+      "subtitle": null,
+      "start": "2026-12-15T10:00:00+00:00",
+      "more_dates": 15,
+      "venue": "Spöngin City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729722",
+      "about": "Warm and welcoming sessions with playing, reading, and chatting. At 10:30 we sing fun preschool songs together accompanied by a guitar playing staff member. For further information: Ástrún Friðbjörnsdóttir, Specialist astrun.fridbjornsdottir@reykjavik.is | 411 6230"
+    },
+    {
       "id": "kop-33879",
       "source": "Kópavogur",
       "title": "Hannyrðaklúbburinn Garn og gaman",
@@ -752,19 +440,79 @@
       "url": "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-145/"
     },
     {
-      "id": "rvk-725023",
+      "id": "rvk-728349",
+      "source": "Reykjavík city",
+      "title": "The Icelandic Yule Lads visit the museum 12-24 December [Icelandic]",
+      "subtitle": null,
+      "start": "2026-12-15T11:00:00+00:00",
+      "more_dates": 9,
+      "venue": "Þjóðminjasafn Íslands",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728349",
+      "about": "Starting on 12 December, the Icelandic Yule Lads will arrive in town one by one, greeting visitors at the National Museum of Iceland every day at 11 AM, up to and including 24 December. Each Yule Lad will visit the museum on the day he traditionally leaves gifts in children's shoes. They will meet the children, tell…"
+    },
+    {
+      "id": "rvk-728009",
+      "source": "Reykjavík city",
+      "title": "The Christmas Ice Rink at Ingólfstorg ✨",
+      "subtitle": null,
+      "start": "2026-12-15T12:00:00+00:00",
+      "more_dates": 17,
+      "venue": "Ingólfstorg",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728009",
+      "about": "An ice-skating rink in the heart of downtown Reykjavík, open daily from November 20 to January 3. Opening hours: Daily: 12:00–22:00 Closed December 24 and 25. Skating Sessions Each session lasts 50 minutes. Book in advance at sinna.is/jolasvellid. Groups Workplaces, schools, groups of friends and families can book…"
+    },
+    {
+      "id": "rvk-689864",
+      "source": "Reykjavík city",
+      "title": "Guided tour at Árbær Open Air Museum",
+      "subtitle": null,
+      "start": "2026-12-15T13:00:00+00:00",
+      "more_dates": 119,
+      "venue": "Árbær Open Air Museum",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/689864",
+      "about": "The guide takes guests to all the main houses of the museum and tells their stories. The guided tour is in English and takes just over an hour."
+    },
+    {
+      "id": "rvk-729372",
       "source": "Reykjavík city",
       "title": "Handicraft Time in Úlfarsárdalur",
       "subtitle": null,
       "start": "2026-12-15T13:00:00+00:00",
-      "more_dates": 0,
+      "more_dates": 17,
       "venue": "Úlfarsárdalur City Library",
       "price_from": null,
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/725023",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729372",
       "about": "Are you a real knitting genius, a beginner in crochet or advanced in cross stitch? Doesn't really matter, because the important thing is to spend time together! The Reykjavík City Library in Úlfarsárdalur offers a cosy area to meet with your handicrafts and have a relaxed chat over a nice cup of coffee, every Tuesday…"
+    },
+    {
+      "id": "rvk-718613",
+      "source": "Reykjavík city",
+      "title": "Mini Tour on Exhibitions | Hafnarhús",
+      "subtitle": null,
+      "start": "2026-12-15T14:00:00+00:00",
+      "more_dates": 119,
+      "venue": "Hafnarhús",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/718613",
+      "about": "Daily short guided tours offer a fresh and engaging way to experience the exhibitions at Reykjavík Art Museum."
     },
     {
       "id": "rvk-716539",
@@ -952,6 +700,22 @@
       "url": "https://www.hsi.is/match/111974"
     },
     {
+      "id": "moya-west-kemur-heilog-hatid-jolatonleikar-karlakorsins-kara",
+      "source": "West Iceland",
+      "title": "Kemur heilög hátíð - Jólatónleikar Karlakórsins Kára",
+      "subtitle": null,
+      "start": "2026-12-15T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Ólafsvíkurkirkja",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.west.is/is/thjonusta/vidburdir/kemur-heilog-hatid-jolatonleikar-karlakorsins-kara",
+      "about": "Karlakórinn Kári og gestir syngja jólin inn í Ólafsvíkurkirkju 15. desember kl. 20:00. Tónleikarnir eru til styrktar kirkjunni. Aðgangur að tónleikunum fæst með frjálsum framlögum við hurð."
+    },
+    {
       "id": "moya-isafjardarba-nuovo-cinema-paradiso-spolad-til-baka-grand-finale",
       "source": "Ísafjarðarbær",
       "title": "NUOVO CINEMA PARADISO << Spólað til baka GRAND FINALE",
@@ -984,7 +748,7 @@
       "about": "Jólakór í desember - skyndikóræfing með jólaívafi"
     },
     {
-      "id": "rvk-729111",
+      "id": "rvk-729763",
       "source": "Reykjavík city",
       "title": "Toddler Time with Memmm",
       "subtitle": null,
@@ -995,7 +759,7 @@
       "currency": "ISK",
       "category": "Family",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729111",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729763",
       "about": "“It’s lovely to have something to look forward to and make the most of the day with a fun routine…” In collaboration with Reykjavík City Library, Memmm Open Preschool invites families to join them every Wednesday from 10:00 am to 12:00 pm at Gerðuberg Library (Breiðholt neighbourhood), on the upper floor. No…"
     },
     {
@@ -1090,6 +854,21 @@
       "about": "In the days leading up to Christmas, we’re bringing the festive atmosphere of Heiðmörk Forest to downtown Reykjavík, in collaboration with Reykjavík City. Lækjartorg will be transformed into a Christmas tree wonderland when the annual Christmas Tree Sale opens on Friday, December 11. 🎄 Open throughout the week before…"
     },
     {
+      "id": "rvk-709321",
+      "source": "Reykjavík city",
+      "title": "DRAWN BY WOMEN - Pioneers in architecture",
+      "subtitle": null,
+      "start": "2026-12-16T16:00:00+00:00",
+      "more_dates": 3,
+      "venue": "Arctic space",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/709321",
+      "about": "Open house at a research workshop on the first women in Iceland to graduate as architects: Who are they? What are their works? What kind of working environment did they encounter?"
+    },
+    {
       "id": "kop-34837",
       "source": "Kópavogur",
       "title": "Aðventutónleikar Tónlistarskóla Kópavogs",
@@ -1119,6 +898,22 @@
       "region": "Reykjavík area",
       "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728458",
       "about": "Þuríður Ósk Sigurbjörnsdóttir recently published her first crime novel, The Soil Remembers (Moldin man), with Veröld Publishing. On Wednesday, 16 December, Þuríður will read from her new book at Reykjavík City Library Spöngin, and all visitors are welcome to attend. About the book A gravedigger unexpectedly discovers…"
+    },
+    {
+      "id": "moya-isafjardarba-adstandendasamvera-a-isafirdi",
+      "source": "Ísafjarðarbær",
+      "title": "Aðstandendasamvera á Ísafirði",
+      "subtitle": null,
+      "start": "2026-12-16T16:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Vör. Félagsmiðstöð eldri borgara á Hlíf",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.isafjardarbaer.is/is/vidburdir/adstandendasamvera-a-isafirdi",
+      "about": "Aðstandendasamvera fyrir maka og nána ættingja fólks með heilabilun. Engin skipulögð dagskrá, bara mæta og spjalla."
     },
     {
       "id": "tix-21466",
@@ -1214,22 +1009,6 @@
       "url": "https://tix.is/en/event/22298/regina-osk-um-gledileg-jol"
     },
     {
-      "id": "hsi-111972",
-      "source": "HSÍ",
-      "title": "Valur 2 – Hörður",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2026-12-16T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "N1- höllin - Salur 2/3",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111972"
-    },
-    {
       "id": "hsi-111973",
       "source": "HSÍ",
       "title": "Selfoss 2 – ÍR",
@@ -1246,6 +1025,22 @@
       "url": "https://www.hsi.is/match/111973"
     },
     {
+      "id": "hsi-111972",
+      "source": "HSÍ",
+      "title": "Valur 2 – Hörður",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2026-12-16T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "N1- höllin - Salur 2/3",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111972"
+    },
+    {
       "id": "tix-22714",
       "about": "Katrín Arndísardóttir, Róbert Smári og Árni Freyr flytja jólalög Ellýjar og Vilhjálms í Petersen svítunni. Góðkunn lög sem hafa fylgt jólahátíð landsmanna um árabil. Tónlistin mun óma um alla svítuna en selt er í tónleikasætin meðan húsrúm leyfir. Jólaplatti Guffa kostar 5.900 á mann og tryggir þér sæti á tónleikunum.…",
       "source": "Tix.is",
@@ -1259,6 +1054,36 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22714.jpg?cacheKey=1795621055",
       "url": "https://tix.is/en/event/22714/jolalog-ellyjar-og-villa"
+    },
+    {
+      "id": "tix-22649",
+      "about": "Bjarni Ingólfsson kvartett skipaður Bjarna Ingólfssyni á gítar, Óskari Guðjónssyni á saxófón, Matthíasi Hemstock á trommum og Nico Moreaux á bassa bjóða upp á notalega kvöldstund í Hannesarholti þar sem þeir munu flytja úrval af jazzperlum frá Amerísku söngbókinni og stórskáldum jazzsögunnar sem eru í sérlegu…",
+      "source": "Tix.is",
+      "title": "Bjarni Ingólfsson Kvartett m. Óskari Gúðjonssyni",
+      "start": "2026-12-16T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hannesarholt",
+      "price_from": 3900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22649.jpg?cacheKey=1794231546",
+      "url": "https://tix.is/en/event/22649/bjarni-ingolfsson-kvartett-m-oskari-gudjonssyni"
+    },
+    {
+      "id": "tix-22568",
+      "about": "The Múlakvintettinn has been active for many years and, at this concert, presents fresh new arrangements of classic Christmas songs from the traditional holiday songbook. The repertoire features beloved and familiar Christmas favorites that generations have grown up with and continue to enjoy. The sound and spirit of…",
+      "source": "Tix.is",
+      "title": "Mulinn Jazz Club Christmas Concert / Mulinn Jazz Club Quintet",
+      "start": "2026-12-16T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Harpa",
+      "price_from": 5200,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22568.jpg?cacheKey=1792683866",
+      "url": "https://tix.is/en/event/22568/jolatonleikar-mulans-mulakvintettinn"
     },
     {
       "id": "tix-22709",
@@ -1289,36 +1114,6 @@
       "region": null,
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22608.jpg?cacheKey=1793452774",
       "url": "https://tix.is/en/event/22608/fridarjol"
-    },
-    {
-      "id": "tix-22568",
-      "about": "The Múlakvintettinn has been active for many years and, at this concert, presents fresh new arrangements of classic Christmas songs from the traditional holiday songbook. The repertoire features beloved and familiar Christmas favorites that generations have grown up with and continue to enjoy. The sound and spirit of…",
-      "source": "Tix.is",
-      "title": "Mulinn Jazz Club Christmas Concert / Mulinn Jazz Club Quintet",
-      "start": "2026-12-16T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Harpa",
-      "price_from": 5200,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22568.jpg?cacheKey=1792683866",
-      "url": "https://tix.is/en/event/22568/jolatonleikar-mulans-mulakvintettinn"
-    },
-    {
-      "id": "tix-22649",
-      "about": "Bjarni Ingólfsson kvartett skipaður Bjarna Ingólfssyni á gítar, Óskari Guðjónssyni á saxófón, Matthíasi Hemstock á trommum og Nico Moreaux á bassa bjóða upp á notalega kvöldstund í Hannesarholti þar sem þeir munu flytja úrval af jazzperlum frá Amerísku söngbókinni og stórskáldum jazzsögunnar sem eru í sérlegu…",
-      "source": "Tix.is",
-      "title": "Bjarni Ingólfsson Kvartett m. Óskari Gúðjonssyni",
-      "start": "2026-12-16T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Hannesarholt",
-      "price_from": 3900,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22649.jpg?cacheKey=1794231546",
-      "url": "https://tix.is/en/event/22649/bjarni-ingolfsson-kvartett-m-oskari-gudjonssyni"
     },
     {
       "id": "tix-22483",
@@ -1368,6 +1163,22 @@
       "about": "Kæru Hólmarar og nær sveitungar, það er okkur sönn ánægja og heiður að koma með Aðventutónleikana okkar í Stykkishólmskirkju KK, Mugison og Jón Jónsson sameinast enn og aftur á aðventunni og bjóða upp á einstaka tónleika sem hafa á undanförnum árum orðið að föstum lið hjá fjölmörgum. Á þessum tónl..."
     },
     {
+      "id": "moya-west-jolatonleikar-i-leirarkirkju",
+      "source": "West Iceland",
+      "title": "Jólatónleikar í Leirárkirkju",
+      "subtitle": null,
+      "start": "2026-12-16T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Leirárkirkja",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.west.is/is/thjonusta/vidburdir/jolatonleikar-i-leirarkirkju",
+      "about": "Kór Saurbæjarprestakalls býður á jólatónleika í Leirárkirkju."
+    },
+    {
       "id": "vey-kk-mugison-jon-jonsson",
       "source": "Vestmannaeyjar",
       "title": "KK, Mugison & Jón Jónsson",
@@ -1384,34 +1195,34 @@
       "about": "KK, Mugison og Jón Jónsson sameinast enn og aftur í aðdraganda jóla og bjóða upp á einstaka tónleika sem hafa á undanförnum árum orðið að föstum lið hjá fjölmörgum á aðventunni."
     },
     {
-      "id": "moya-akranes-skagamenn-og-naersveitungar-segja-fra-jol-bernsku-minnar-1",
-      "source": "Akranes",
-      "title": "Skagamenn og nærsveitungar segja frá - Jól bernsku minnar",
-      "subtitle": null,
-      "start": "2026-12-17T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Bókasafn Akraness, Dalbraut 1",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "West & Westfjords",
-      "image": "https://static.stefna.is/moya/images/1.png",
-      "url": "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/skagamenn-og-naersveitungar-segja-fra-jol-bernsku-minnar-1"
-    },
-    {
-      "id": "rvk-719393",
+      "id": "rvk-729254",
       "source": "Reykjavík city",
       "title": "Toddler Time in Úlfarsárdalur",
       "subtitle": null,
       "start": "2026-12-17T10:30:00+00:00",
-      "more_dates": 0,
+      "more_dates": 13,
       "venue": "Úlfarsárdalur City Library",
       "price_from": null,
       "currency": "ISK",
       "category": "Family",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/719393",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729254",
       "about": "Cozy mornings at Úlfarsárdalur City Library with the youngest ones. Family mornings are informal and cosy get-togethers held every Thursday morning from 10:30 AM - 11:30 AM, from the beginning of September until the end of May. They’re a wonderful opportunity to meet other parents and carers, share stories about life…"
+    },
+    {
+      "id": "rvk-729841",
+      "source": "Reykjavík city",
+      "title": "Toddler Time in Grófin",
+      "subtitle": null,
+      "start": "2026-12-17T10:30:00+00:00",
+      "more_dates": 29,
+      "venue": "Grófin City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729841",
+      "about": "We warmly welcome all carers with young children to Toddler Time every Monday and Thursday at 10:30 AM - 11:30 AM, all year round except during the summer holidays from the beginning of July until the middle of August. At 11 o'clock a staff member leads a singalong, introducing the children to popular pre-school…"
     },
     {
       "id": "rvk-727253",
@@ -1445,22 +1256,22 @@
       "about": "Fjórða árið í röð bjóða framhaldsnemendur af söngdeild Tónlistarskóla FÍH til ljúfra hádegistónleika á Bókasafni Kópavogs."
     },
     {
-      "id": "rvk-719102",
+      "id": "rvk-729414",
       "source": "Reykjavík city",
       "title": "Handicraft Time in Spöngin",
       "subtitle": null,
       "start": "2026-12-17T13:30:00+00:00",
-      "more_dates": 0,
+      "more_dates": 12,
       "venue": "Spöngin City Library",
       "price_from": null,
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/719102",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729414",
       "about": "Are you knitting a sweater, crocheting a scarf or working on some beautiful embroidery? Every Thursday from 1:30 pm - 2:30 pm we have a cozy time together in the blue green couch on second floor in the Spöngin City Library (Grafarvogur neighborhood) from September until the end of May. We work on our things, have some…"
     },
     {
-      "id": "rvk-729071",
+      "id": "rvk-729321",
       "source": "Reykjavík city",
       "title": "Handicrafts & Book Chat in Grófin",
       "subtitle": null,
@@ -1471,7 +1282,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729071",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729321",
       "about": "Do you love knitting or crocheting as well as reading and chatting about good books? Then these meetups are something for you. It’s nice to combine those two interests and even better to connect with others who share the same passion. We will meet on Thursdays between 3 pm and 5 pm in the Handicraft Corner on the 2nd…"
     },
     {
@@ -1552,6 +1363,22 @@
       "image": "https://static.stefna.is/moya/images/1.png",
       "url": "https://www.west.is/is/thjonusta/vidburdir/jolastemming-i-sundlauginni-i-borgarnesi",
       "about": "JÓLASTEMNING Í SUNDLAUGINNI Fimmtudaginn 17. desember kl. 17:00–22:00 verður sannkölluð aðventustemning í Sundlauginni í Borgarnesi. Kakó og piparkökur í boði frá kl. 17:00 Jólatónlist um sundlaugarsvæðið Jólasveinar mæta kl. 18:00 Komdu og njóttu notalegrar kvöldstundar með fjölskyldu og vinu..."
+    },
+    {
+      "id": "moya-west-skagamenn-og-naersveitungar-segja-fra-jol-bernsku-minnar",
+      "source": "West Iceland",
+      "title": "Skagamenn og nærsveitungar segja frá - Jól bernsku minnar",
+      "subtitle": null,
+      "start": "2026-12-17T17:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bókasafn Akraness",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Christmas",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.west.is/is/thjonusta/vidburdir/skagamenn-og-naersveitungar-segja-fra-jol-bernsku-minnar",
+      "about": "Skagamenn og nærsveitungar segja frá - Jól bernsku minnar Fimmtudaga fram að jólum mun hann Garðar Guðjónsson fá til sín skagamenn og nærsveitunga í létt spjall þar sem þau munu segja frá jólum bernsku sinnar. Gestum gefst svo færi á að spyrja viðmælendur spurninga í lok spjallsins. Fylgist m..."
     },
     {
       "id": "rvk-727341",
@@ -1789,19 +1616,19 @@
       "url": "https://tix.is/en/event/21580/vitringarnir-3-2026"
     },
     {
-      "id": "tix-22688",
-      "about": "Stjörnublik Jólatónleikar Karlakór Eyjafarðar syngur inn jólin með tónleikum í Glerárkirkju fimmtudaginn 17. des kl 20:00",
+      "id": "tix-22492",
+      "about": "Silva & Steini - Jól á Fantasíu Silva Þórðardóttir og Steingrímur Teague hafa verið að syngja saman uppáhalds jólalögin sín svo árum skiptir, og jólin 2024 gáfu þau einmitt út plötuna Christmas With Silva & Steini, sem inniheldur nákvæmlega það sem titillinn segir. Sum lögin á prógramminu eru þekkt, önnur bara alls…",
       "source": "Tix.is",
-      "title": "Stjörnublik Jólatónleikar",
+      "title": "Silva & Steini - Jól á Fantasíu",
       "start": "2026-12-17T20:00:00+00:00",
       "more_dates": 0,
-      "venue": "Glerárkirkja",
-      "price_from": 6000,
+      "venue": "Fantasía",
+      "price_from": 8900,
       "currency": "ISK",
       "category": "Music",
       "region": null,
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22688.jpg?cacheKey=1795004543",
-      "url": "https://tix.is/en/event/22688/stjornublik-jolatonleikar"
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22492.jpg?cacheKey=1791458032",
+      "url": "https://tix.is/en/event/22492/silva-steini-jol-a-fantasiu"
     },
     {
       "id": "tix-22664",
@@ -1817,6 +1644,21 @@
       "region": null,
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22664.jpg?cacheKey=1794481020",
       "url": "https://tix.is/en/event/22664/jolatonleikar-ludrasveitar-thorlakshafnar"
+    },
+    {
+      "id": "tix-22688",
+      "about": "Stjörnublik Jólatónleikar Karlakór Eyjafarðar syngur inn jólin með tónleikum í Glerárkirkju fimmtudaginn 17. des kl 20:00",
+      "source": "Tix.is",
+      "title": "Stjörnublik Jólatónleikar",
+      "start": "2026-12-17T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Glerárkirkja",
+      "price_from": 6000,
+      "currency": "ISK",
+      "category": "Music",
+      "region": null,
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22688.jpg?cacheKey=1795004543",
+      "url": "https://tix.is/en/event/22688/stjornublik-jolatonleikar"
     },
     {
       "id": "tix-22194",
@@ -1943,6 +1785,21 @@
       "url": "https://tix.is/en/event/22322/unnur-birna"
     },
     {
+      "id": "rvk-729152",
+      "source": "Reykjavík city",
+      "title": "East town Wind band Christmas",
+      "subtitle": null,
+      "start": "2026-12-18T15:30:00+00:00",
+      "more_dates": 1,
+      "venue": "Ingolfstorg",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729152",
+      "about": "The Austurbær School Band is in the Christmas spirit. More than 40 young people, aged 13–17, will perform Christmas songs, helping passersby get into the holiday spirit. They will begin their performance at Austurvöllur, then head to Hafnartorg—near the Christmas Cat—and finish at the corner of Laugavegur and…"
+    },
+    {
       "id": "tix-22624",
       "about": "Skautasvell í Jólabænum Hafnarfirði frá 13. nóvember til 23. desember 2026 Í nóvember og desember mun Hafnarfjarðarbær í samvinnu við Bæjarbíó starfrækja Hjartasvellið, 200 fermetra skautasvell fyrir fólk á öllum aldri. Svellið var fyrst opnað á aðventunni árið 2021 og hefur aldeilis slegið í gegn hjá unga fólkinu.…",
       "source": "Tix.is",
@@ -2004,22 +1861,6 @@
       "url": "https://tix.is/en/event/22147/ari-eldjarn-aramotaskop-2026"
     },
     {
-      "id": "hsi-111720",
-      "source": "HSÍ",
-      "title": "FH – Fram 2",
-      "subtitle": "Grill 66 deild kvenna",
-      "start": "2026-12-18T18:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Kaplakriki",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111720"
-    },
-    {
       "id": "hsi-111719",
       "source": "HSÍ",
       "title": "Afturelding – Víkingur",
@@ -2034,6 +1875,22 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/111719"
+    },
+    {
+      "id": "hsi-111720",
+      "source": "HSÍ",
+      "title": "FH – Fram 2",
+      "subtitle": "Grill 66 deild kvenna",
+      "start": "2026-12-18T18:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Kaplakriki",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111720"
     },
     {
       "id": "kki-6156232",
@@ -2221,7 +2078,7 @@
       "venue": "ÍR Heimilið",
       "price_from": 5990,
       "currency": "ISK",
-      "category": "Christmas",
+      "category": "Music",
       "region": null,
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_20843.jpg?cacheKey=1795183753",
       "url": "https://tix.is/en/event/20843/julevenner-emmsje-gauta"
@@ -2256,6 +2113,21 @@
       "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22718.jpg?cacheKey=1797184381",
       "url": "https://tix.is/en/event/22718/yfir-fannhvita-jord"
+    },
+    {
+      "id": "tix-22472",
+      "about": "Kári Egilsson tríó og Jóel Pálsson Tríó Kára Egilssonar fær Jóel Pálsson saxófónleikara með sér í lið á tónleikum í Hannesarholti. Saman flytja þeir efni eftir Kára, sumt í fyrsta sinn, og nokkur vel valin tökulög. Ásamt Kára og Jóel verða Nicolas Moreaux á bassa og Matthías Hemstock á trommur. Notaleg stund í…",
+      "source": "Tix.is",
+      "title": "Kári Egilsson tríó og Jóel Pálsson",
+      "start": "2026-12-18T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hannesarholt",
+      "price_from": 5900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22472.jpg?cacheKey=1791282667",
+      "url": "https://tix.is/en/event/22472/kari-egilsson-trio-og-joel-palsson"
     },
     {
       "id": "akureyri-yfir-fannhvita-jord",
@@ -2337,6 +2209,21 @@
       "url": "https://tix.is/en/event/22735/krummajol"
     },
     {
+      "id": "tix-22560",
+      "about": "Hátíðartónleikar Bríetar Það er orðin árleg og kærkomin hefð að Bríet haldi hátíðartónleika í desember. Í þetta skipti mun hún halda tónleikana í Sjálfstæðissalnum. Þar flytur Bríet sína eigin tónlist í bland við nokkur af sínum uppáhalds jólalögum og skapar hlýlega og hátíðlega stemningu í aðdraganda jólanna. Komdu…",
+      "source": "Tix.is",
+      "title": "Hátíðartónleikar Bríetar",
+      "start": "2026-12-18T21:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Sjálfstæðissalurinn (gamla Nasa)",
+      "price_from": 9500,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22560.jpg?cacheKey=1793016983",
+      "url": "https://tix.is/en/event/22560/hatidartonleikar-brietar"
+    },
+    {
       "id": "tix-22210",
       "about": "Jólatónleikar Baggalúts eru ómissandi hluti af jólaundirbúningnum. Sveitin mætir í öllu sínu veldi ásamt góðum gestum og syngur inn jólin og allt sem þeim fylgir. Í ár eru 20 ár síðan fyrstu jólatónleikarnir voru haldnir og verður haldið hressilega upp á það í ár, bæði í Háskólabíói og Hofi. Baggalútur mætir líka í…",
       "source": "Tix.is",
@@ -2350,21 +2237,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22210.jpg?cacheKey=1795610555",
       "url": "https://tix.is/en/event/22210/jolatonleikar-baggaluts-2026"
-    },
-    {
-      "id": "tix-22560",
-      "about": "Hátíðartónleikar Bríetar Það er orðin árleg og kærkomin hefð að Bríet haldi hátíðartónleika í desember. Í þetta skipti mun hún halda tónleikana í Sjálfstæðissalnum. Þar flytur Bríet sína eigin tónlist í bland við nokkur af sínum uppáhalds jólalögum og skapar hlýlega og hátíðlega stemningu í aðdraganda jólanna. Komdu…",
-      "source": "Tix.is",
-      "title": "Hátíðartónleikar Bríetar",
-      "start": "2026-12-18T21:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Sjálfstæðissalurinn (gamla Nasa)",
-      "price_from": 9500,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22560.jpg?cacheKey=1793016983",
-      "url": "https://tix.is/en/event/22560/hatidartonleikar-brietar"
     },
     {
       "id": "moya-isafjardarba-stud-med-dagnyju-og-gumma-hjalta",
@@ -2381,6 +2253,22 @@
       "image": "https://static.stefna.is/moya/images/1.png",
       "url": "https://www.isafjardarbaer.is/is/vidburdir/stud-med-dagnyju-og-gumma-hjalta",
       "about": "Gummi Hjalta og Dagný halda uppi stuðinu af sinni alkunnu snilld."
+    },
+    {
+      "id": "vey-jolaball-a-bokasafninu",
+      "source": "Vestmannaeyjar",
+      "title": "Jólaball á Bókasafninu",
+      "subtitle": null,
+      "start": "2026-12-19T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Vestmannaeyjar",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Christmas",
+      "region": "South",
+      "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/19.-des-islenska.png?v=1797253827",
+      "url": "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/jolaball-a-bokasafninu",
+      "about": "Öllum börnum í Vestmannaeyjum er boðið frítt á jólaball Jólasveinaklúbbsins í anddyri Safnahússins, 19. desember kl 13:00. Þau sem tóku þátt í Jólasveinaklúbbnum geta skilað inn lestrarhesti og fá glaðning að launum. Það verða sungin jólalög, dansað kringum jólatréð og hver veit nema að jólasveinn komi í heimsókn! Öll…"
     },
     {
       "id": "moya-isafjardarba-jolakossar-jolatonleikarod-songhopsins-kossa",
@@ -2414,21 +2302,6 @@
       "about": "Reykjavík Park and Zoo is now glowing with festive charm as thousands of Christmas lights illuminate the grounds and create a magical atmosphere during the dark winter season. The park will be open on weekdays from 10:00 AM to 5:00 PM, and on Saturdays and Sundays from 10:00 AM to 8:00 PM throughout Advent. A cozy…"
     },
     {
-      "id": "tix-11344",
-      "about": "Hugljúft barnaleikrit um hin ástsælu Láru og Ljónsa, í aðdraganda jólanna Bækur Birgittu Haukdal um Láru og Ljónsa njóta ómældra vinsælda hjá íslenskum börnum, og nú birtast þessar ástsælu persónur í fyrsta sinn á leiksviði. Leikverkið hentar vel yngstu áhorfendunum og er tilvalin skemmtun í aðdraganda jólanna.…",
-      "source": "Tix.is",
-      "title": "Lára og Ljónsi - Jólasaga",
-      "start": "2026-12-19T11:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Þjóðleikhúsið",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_11344.jpg?cacheKey=1795531541",
-      "url": "https://tix.is/en/event/11344/lara-og-ljonsi-jolasaga"
-    },
-    {
       "id": "tix-22531",
       "about": "The Yule Lads in Dimmuborgir invite you to meet them for a bit of fun, a bit of jolly and a bit of mischief in Dimmuborgir in December! The best way to get yourself into the Christmas spirit in the open air and magical surroundings! 6 years and older pay 2,300iskr to the Gryla fund. Did you know that the infamous Yule…",
       "source": "Tix.is",
@@ -2442,6 +2315,21 @@
       "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22531.jpg?cacheKey=1793193206",
       "url": "https://tix.is/en/event/22531/jolasveinarnir-i-dimmuborgum"
+    },
+    {
+      "id": "tix-11344",
+      "about": "Hugljúft barnaleikrit um hin ástsælu Láru og Ljónsa, í aðdraganda jólanna Bækur Birgittu Haukdal um Láru og Ljónsa njóta ómældra vinsælda hjá íslenskum börnum, og nú birtast þessar ástsælu persónur í fyrsta sinn á leiksviði. Leikverkið hentar vel yngstu áhorfendunum og er tilvalin skemmtun í aðdraganda jólanna.…",
+      "source": "Tix.is",
+      "title": "Lára og Ljónsi - Jólasaga",
+      "start": "2026-12-19T11:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Þjóðleikhúsið",
+      "price_from": 0,
+      "currency": "ISK",
+      "category": "Christmas",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_11344.jpg?cacheKey=1795531541",
+      "url": "https://tix.is/en/event/11344/lara-og-ljonsi-jolasaga"
     },
     {
       "id": "harpa-22232",
@@ -2501,7 +2389,7 @@
       "currency": "ISK",
       "category": "Family",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22280.jpg?cacheKey=1795100354",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22280.jpg?cacheKey=1797260932",
       "url": "https://tix.is/en/event/22280/mikid-fyrir-born"
     },
     {
@@ -2707,19 +2595,20 @@
       "about": "Við jólatréð í Smáralind 19. desember kl. 14:00 og 15:00"
     },
     {
-      "id": "hfj-jolaball-gou-a-thorsplani",
-      "source": "Hafnarfjörður",
-      "title": "Jólaball Góu á Thorsplani",
+      "id": "mos-jolaball-mosfellsbaejar",
+      "source": "Mosfellsbær",
+      "title": "Jólaball Mosfellsbæjar",
       "subtitle": null,
       "start": "2026-12-19T15:00:00+00:00",
       "more_dates": 0,
-      "venue": "Thorsplan, Hafnarfirði",
+      "venue": "Hlégarður, Mosfellsbæ",
       "price_from": null,
       "currency": "ISK",
-      "category": "Culture & Learning",
+      "category": "Christmas",
       "region": "Reykjavík area",
-      "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Hfj-jolaball-1200x628Event-sida.jpg",
-      "url": "https://hafnarfjordur.is/vidburdur/jolaball-gou-a-thorsplani/"
+      "image": "https://mos.is/wp-content/uploads/2026/12/2026_hlegardur_jolaball_banner02.jpg",
+      "url": "https://mos.is/mannlif/vidburdir/jolaball-mosfellsbaejar/",
+      "about": "Hlégarður 15:00:00 17:00:00 Jólasveinar koma í heimsókn og dansa með börnunum í kringum jólatré. Aðgangseyrir: 2.500 kr. á fjölskyldu. Öll hjartanlega…"
     },
     {
       "id": "tix-22739",
@@ -2928,11 +2817,11 @@
       "start": "2026-12-19T20:00:00+00:00",
       "more_dates": 0,
       "venue": "Félagsheimili Fáks í Víðidal",
-      "price_from": 5500,
+      "price_from": 3500,
       "currency": "ISK",
       "category": "Music",
       "region": null,
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22727.jpg?cacheKey=1796053136",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22727.jpg?cacheKey=1797263768",
       "url": "https://tix.is/en/event/22727/filipino-night-party"
     },
     {
@@ -2951,6 +2840,21 @@
       "url": "https://tix.is/en/event/22016/boney-m"
     },
     {
+      "id": "tix-22275",
+      "about": "Þorláksmessutónleikaröð Bubba Morthens er ein allra langlífasta tónleikahefð í aðdraganda jóla og eru ófáir sem geta ekki hugsað sér aðventuna án þeirra. Fyrstu Þorláksmessutónleikarnir voru haldnir á Hótel Borg árið 1985. Þótt staðsetning tónleikanna hafi breyst í gegnum tíðina má alltaf stóla á það að Bubbi mæti með…",
+      "source": "Tix.is",
+      "title": "Þorláksmessutónleikar Bubba Morthens",
+      "start": "2026-12-19T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bíóhöllin Akranesi",
+      "price_from": 10900,
+      "currency": "ISK",
+      "category": "Christmas",
+      "region": "West & Westfjords",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22275.jpg?cacheKey=1789135263",
+      "url": "https://tix.is/en/event/22275/thorlaksmessutonleikar-bubba-morthens"
+    },
+    {
       "id": "akureyri-hatidartonar",
       "source": "Visit Akureyri",
       "title": "Festive Melodies",
@@ -2967,8 +2871,24 @@
       "about": "Christmas Concert with Jónína Björt Gunnarsdóttir at Akureyri Church"
     },
     {
+      "id": "rnb-adventugardurinn",
+      "source": "Reykjanesbær",
+      "title": "Aðventugarðurinn",
+      "subtitle": "Until 20 December",
+      "start": "2026-12-19T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Skrúðgarðurinn í Keflavík",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Christmas",
+      "region": "Reykjanes",
+      "image": "https://www.reykjanesbaer.is/media/file/adventugardurinn-billboard.png",
+      "url": "https://www.reykjanesbaer.is/mannlif/vidburdir/adventugardurinn",
+      "about": "Aðventugarðurinn í Reykjanesbæ verður opinn fyrstu þrjár helgarnar í desember, laugardaga kl. 15–18 og sunnudaga kl. 13–16, auk Þorláksmessu kl. 18–21. Í Aðventugarðinum geta íbúar og gestir átt saman notalegar stundir í aðdraganda jóla, notið jólaljósanna og stemningarinnar, yljað sér við eldstæðin og gætt sér á…"
+    },
+    {
       "id": "tix-22459",
-      "about": "Stebbi Jak og Andri Ívars mæta loks aftur með jólatónleikana sína eftir nokkurra ára hlé Sem fyrr verða öll bestu jóla og ekki-jólalög verða flutt í bland við sprell eins og þeim félögum einum er lagið.",
+      "about": "Stebbi Jak og Andri Ívars mæta loks aftur með jólatónleikana sína eftir nokkurra ára hlé Sem fyrr verða öll bestu jóla og ekki-jólalög flutt í bland við sprell eins og þeim félögum einum er lagið.",
       "source": "Tix.is",
       "title": "Jólatónleikar Stebba Jak og Andra Ívars",
       "start": "2026-12-19T20:30:00+00:00",
@@ -2978,7 +2898,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22459.jpg?cacheKey=1795432036",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22459.jpg?cacheKey=1797253367",
       "url": "https://tix.is/en/event/22459/jolatonleikar-stebba-jak-og-andra-ivars"
     },
     {
@@ -2995,6 +2915,21 @@
       "region": "Reykjavík area",
       "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Mozart-scaled.jpeg",
       "url": "https://hafnarfjordur.is/vidburdur/mozart-vid-kertaljos-i-hafnarfjardarkirkju-4/"
+    },
+    {
+      "id": "tix-22692",
+      "about": "VIÐ BYRJUM JÓLIN Í SJALLANUM! Jagermeister kynnir: JÓLAGIGG FM95BLÖ Sjallinn 19. desember Gleymdu jólahlaðborðinu, gleymdu rólegu kvöldunum. Jólin byrja í Sjallanum og þau byrja með látum. Miðasala hér á tix.is. Þeir sem bíða með að kaupa miða verða með fomo fram á næsta ár! Flöskuborðsdíll í boði fyrir þá sem ætla að…",
+      "source": "Tix.is",
+      "title": "JÓLABALL FM95BLÖ Í SJALLANUM",
+      "start": "2026-12-19T22:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Sjallinn",
+      "price_from": 7890,
+      "currency": "ISK",
+      "category": "Music",
+      "region": null,
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22692.jpg?cacheKey=1795115641",
+      "url": "https://tix.is/en/event/22692/jolaball-fm95blo-i-sjallanum"
     },
     {
       "id": "hfj-bokaalfarnir-una-og-snotra-og-leyndarmal-hafsins",
@@ -3023,7 +2958,9 @@
       "currency": "ISK",
       "category": "Outdoors",
       "region": "North",
-      "url": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612201000"
+      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1770114112.png?v=1794141273",
+      "url": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612201000",
+      "about": "Exercise, fresh air, and good company – everyone is welcome!"
     },
     {
       "id": "tix-21511",
@@ -3103,7 +3040,7 @@
       "about": "The program Sunday, 20th December."
     },
     {
-      "id": "rvk-727646",
+      "id": "rvk-729344",
       "source": "Reykjavík city",
       "title": "Sunday Gallery Talk | Hrafnkell Sigurðsson – Nylon and Nature",
       "subtitle": null,
@@ -3114,7 +3051,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/727646",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729344",
       "about": "Museum director Markús Þór Andrésson will lead a guided tour of the exhibition X by Hrafnkell Sigurðsson, Kjarvalsstaðir on Sunday 20 December at 2:00 PM."
     },
     {
@@ -3309,10 +3246,41 @@
       "venue": "Salurinn",
       "price_from": 4900,
       "currency": "ISK",
-      "category": "Arts & Theatre",
+      "category": "Christmas",
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22586.jpg?cacheKey=1796825432",
       "url": "https://tix.is/en/event/22586/jolanott-scrooge"
+    },
+    {
+      "id": "moya-west-jolaball-i-dalabud",
+      "source": "West Iceland",
+      "title": "Jólaball í Dalabúð",
+      "subtitle": null,
+      "start": "2026-12-21T17:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Dalabúð",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.west.is/is/thjonusta/vidburdir/jolaball-i-dalabud",
+      "about": "Dansað í kringum jólatréð Jólasveinar kíkja í heimsókn Tónlist og söngur Heitt kakó og smákökur Piparkökuhúsakeppni Ókeypis inn! Allt unnið í sjálfboðaliðavinnu og fyrir styrki. Styrktaraðilum er þakkað kærlega fyrir þeirra framlag til viðburðarins...."
+    },
+    {
+      "id": "tix-22760",
+      "about": "Dans í Dimmu Norðurland – Vetrarsólstöður Dans í Dimmu var fyrst haldið í Reykjavík árið 2014 og kemur nú í fyrsta sinn í Menningarhúsið Berg í tilefni vetrarsólstaða. Um er að ræða klukkustundar dansstund í myrkri þar sem ljósin eru slökkt, tónlistin tekur við og allir geta hreyft sig frjálslega án þess að þurfa að…",
+      "source": "Tix.is",
+      "title": "Dans í Dimmu Norðurland – Vetrarsólstöður",
+      "start": "2026-12-21T19:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Menningarhúsið Kvika",
+      "price_from": 1500,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": null,
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22760.jpg?cacheKey=1797252836",
+      "url": "https://tix.is/en/event/22760/dans-i-dimmu-nordurland-vetrarsolstodur"
     },
     {
       "id": "kki-6154235",
@@ -3728,7 +3696,9 @@
       "currency": "ISK",
       "category": "Outdoors",
       "region": "North",
-      "url": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612271000"
+      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1770114112.png?v=1794141273",
+      "url": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612271000",
+      "about": "Exercise, fresh air, and good company – everyone is welcome!"
     },
     {
       "id": "tix-9328",
@@ -3746,7 +3716,7 @@
       "url": "https://tix.is/en/event/9328/karius-og-baktus"
     },
     {
-      "id": "rvk-729091",
+      "id": "rvk-729347",
       "source": "Reykjavík city",
       "title": "Sunday Gallery Talk in English | Hrafnkell Sigurðsson X",
       "subtitle": null,
@@ -3757,7 +3727,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729091",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729347",
       "about": "Mirra Elísabet Valdísardóttir Wesneski will lead a guided tour of the exhibition Hrafnkell Sigurðsson X, Kjarvalsstaðir on Sunday 27 December at 2:00 PM."
     },
     {
@@ -3792,6 +3762,22 @@
       "about": "Celebrate the Christmas season with us at Akureyri Church and enjoy the beautiful sounds of organ and trumpet!"
     },
     {
+      "id": "moya-skagafjordur-jola-barnaball-lionsklubbs-saudarkroks-og-bjarkanna",
+      "source": "Skagafjörður",
+      "title": "Jóla-barnaball Lionsklúbbs Sauðárkróks og Bjarkanna",
+      "subtitle": null,
+      "start": "2026-12-27T16:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Fjölbrautarskóli Norðurlands vestra",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "North",
+      "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1797072676.jpg?v=1797289770",
+      "url": "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jola-barnaball-lionsklubbs-saudarkroks-og-bjarkanna",
+      "about": "Jóla-barnaball þar sem sungin verða jólalög og gengið kringum jólatré. Jólasveinar mæta, því þeir renna á fallegan söng. Verið öll hjartanlega velkomin."
+    },
+    {
       "id": "tix-19476",
       "about": "Moulin Rouge! Söngleikurinn Salur: Stóra svið Söngleikurinn Moulin Rouge! gerist í París 1899 þar sem söngvaskáldið Christian kemur til borgarinnar í leit að innblæstri. Honum er tekið opnum örmum af bóhemum Montmartre sem vinna að söngleik sem þá dreymir um að verði settur upp í næturklúbbnum Moulin Rouge – Rauðu…",
       "source": "Tix.is",
@@ -3801,9 +3787,9 @@
       "venue": "Reykjavík City Theatre",
       "price_from": 14500,
       "currency": "ISK",
-      "category": "Arts & Theatre",
+      "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1796390691",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1797253758",
       "url": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn"
     },
     {
@@ -3836,6 +3822,22 @@
       "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793879074.jpg?v=1794141273",
       "url": "https://www.visitakureyri.is/en/whats-on/briet-6",
       "about": "Bríet is coming to Græni Hatturinn with her fantastic band"
+    },
+    {
+      "id": "moya-west-bordspiladagur-i-felagsmidstodinni-odal",
+      "source": "West Iceland",
+      "title": "Borðspiladagur í félagsmiðstöðinni Óðal",
+      "subtitle": null,
+      "start": "2026-12-28T10:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Félagsmiðstöðin Óðal",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.west.is/is/thjonusta/vidburdir/bordspiladagur-i-felagsmidstodinni-odal",
+      "about": "SpilaDAGur í Félagsmiðstöðini Óðal, Mánudaginn 28. Desember. Byrjað verður klukkan 10:00 og meigum spila allan daginn ef við viljum. Frábær tími til að koma saman og spila eitthvað skemmtilegt!"
     },
     {
       "id": "kki-6153522",
@@ -3963,21 +3965,6 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153521"
     },
     {
-      "id": "tix-21715",
-      "about": "Margverðlaunað, kraftmikið og einstaklega áhrifamikið nýtt leikrit sem á brýnt erindi Högg er meistaralega skrifað glænýtt leikrit sem hefur hlotið einstakar viðtökur, meðal annars á West End og á Broadway, eftir hið margverðlaunaða breska leikskáld James Graham. Verkið er byggt á sannri sögu, frásögn ungs manns…",
-      "source": "Tix.is",
-      "title": "Högg",
-      "start": "2026-12-29T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Þjóðleikhúsið",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21715.jpg?cacheKey=1796382621",
-      "url": "https://tix.is/en/event/21715/hogg"
-    },
-    {
       "id": "tix-22330",
       "about": "Circus company Hringleikur returns with a second edition of Sirkusmolar, a dreamlike and non-traditional circus show packed full of brand-new acts! Through the language of circus arts, the performers play with images of different possible realities and the impressions and sensations of alternative futures. The…",
       "source": "Tix.is",
@@ -4068,21 +4055,6 @@
       "region": "Reykjanes",
       "national": false,
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153520"
-    },
-    {
-      "id": "tix-19617",
-      "about": "Hvað gerir mann að hetju? Ung skáld takast á í glænýjum og kraftmiklum stórsöngleik þar sem ekkert er gefið eftir „Ekki er mark að draumum.“ Ormstunga er glænýr og ferskur íslenskur söngleikur byggður á Gunnlaugs sögu Ormstungu, sígildri sögu sem er í senn spennandi, fyndin og hjartnæm. Höfundarnir eru af yngstu…",
-      "source": "Tix.is",
-      "title": "Ormstunga",
-      "start": "2026-12-30T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Þjóðleikhúsið",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19617.jpg?cacheKey=1796382099",
-      "url": "https://tix.is/en/event/19617/ormstunga"
     },
     {
       "id": "rnb-valdimar-aramotatonleikar",
@@ -4190,7 +4162,7 @@
       "currency": "ISK",
       "category": "Comedy",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22681.jpg?cacheKey=1794851288",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22681.jpg?cacheKey=1797261690",
       "url": "https://tix.is/en/event/22681/jakob-birgis-i-tjarnarbio"
     },
     {
@@ -4209,6 +4181,21 @@
       "about": "Welcome to a guided tour of the School of Photography's 2026 graduation exhibition. Graduating students Telma and Kristín will guide guests through the exhibition this time. An exhibition with the graduation works of the nine students who have completed their diploma Creative Photography from the School of Photography…"
     },
     {
+      "id": "tix-22758",
+      "about": "At the concert, grants will be awarded to young musicians. The purpose of the Icelandic Rotary Music Fund is to recognise outstanding young musicians by providing financial support for further studies. The grant recipients will perform at the concert, alongside two former recipients: soprano Bryndís Guðjónsdóttir and…",
+      "source": "Tix.is",
+      "title": "Rotary Gala Concert",
+      "start": "2027-01-03T16:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Salurinn",
+      "price_from": 6300,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22758.jpg?cacheKey=1797242449",
+      "url": "https://tix.is/en/event/22758/hatidartonleikar-rotary"
+    },
+    {
       "id": "rvk-728076",
       "source": "Reykjavík city",
       "title": "Guided tour of the School of Photography's 2026 graduation exhibition",
@@ -4222,6 +4209,21 @@
       "region": "Reykjavík area",
       "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728076",
       "about": "Welcome to a guided tour of the School of Photography's 2026 graduation exhibition. Graduating students Kristín and Valdís will guide guests through the exhibition this time. An exhibition with the graduation works of the nine students who have completed their diploma Creative Photography from the School of…"
+    },
+    {
+      "id": "moya-mulathing-vidgerdakaffi-a-bokasafni-mulathings-egilsstodum",
+      "source": "Múlaþing",
+      "title": "Viðgerðakaffi á Bókasafni Múlaþings Egilsstöðum",
+      "subtitle": null,
+      "start": "2027-01-04T14:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bókasafn Múlaþings Egilsstöðum",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "East",
+      "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi1995.jpg?v=1797285284",
+      "url": "https://www.mulathing.is/is/mannlif/vidburdir/vidgerdakaffi-a-bokasafni-mulathings-egilsstodum"
     },
     {
       "id": "akureyri-foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29",
@@ -4239,9 +4241,9 @@
       "url": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29"
     },
     {
-      "id": "rvk-724971",
+      "id": "rvk-729155",
       "source": "Reykjavík city",
-      "title": "Theater café - Pétur og kötturinn Brandur",
+      "title": "Theater Café - Pétur og kötturinn Brandur",
       "subtitle": null,
       "start": "2027-01-05T17:30:00+00:00",
       "more_dates": 0,
@@ -4250,7 +4252,7 @@
       "currency": "ISK",
       "category": "Family",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/724971",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729155",
       "about": "Theatre cafés are a fun event for everyone interested in theater. We start at Kringlan City Library where director Sara Martí Guðmundsdóttir talks about the production in Icelandic. After that guests are invited over to the Small stage of the Reykjavík City Theatre where the magical set will be on display and more…"
     },
     {
@@ -4519,7 +4521,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21697.jpg?cacheKey=1796989956",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21697.jpg?cacheKey=1797255245",
       "url": "https://tix.is/en/event/21697/vinartonleikar-sinfoniuhljomsveit-islands"
     },
     {
@@ -4746,6 +4748,21 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153524"
     },
     {
+      "id": "tix-21983",
+      "about": "They survived to tell the story One of Iceland’s most popular book series is being adapted into a stage play. On November 15, 1978, a Flugleiðir aircraft, Leifur Eiríksson, crashed near an airport in Colombo, Sri Lanka. Of the 262 people on board, only 79 survived, making the crash the fourth-largest air disaster in…",
+      "source": "Tix.is",
+      "title": "Útkall",
+      "start": "2027-01-08T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Harpa",
+      "price_from": 8900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21983.jpg?cacheKey=1797253151",
+      "url": "https://tix.is/en/event/21983/utkall"
+    },
+    {
       "id": "akureyri-ljotu-halfvitarnir-33",
       "source": "Visit Akureyri",
       "title": "Ljótu hálfvitarnir",
@@ -4762,18 +4779,18 @@
       "about": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!"
     },
     {
-      "id": "rvk-725606",
+      "id": "rvk-729790",
       "source": "Reykjavík city",
       "title": "Books as a Source of Wellbeing",
       "subtitle": null,
       "start": "2027-01-09T11:15:00+00:00",
       "more_dates": 3,
-      "venue": "Borgarbókasafnið Grófinni",
+      "venue": "Grófin City Library",
       "price_from": null,
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/725606",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729790",
       "about": "Bibliotherapy - books as a Source of Wellbeing at Reykjavík City Library Grófin, held one Saturday each month from November 2026 to June 2027. Location: Reykjavík City Library Grófin Time: 11:15 AM – 12:45 PM Dates: 7 November 2026 5 December 2026 9 January 2027 6 February 2027 6 March 2027 3 April 2027 8 May 2027 5…"
     },
     {
@@ -4790,6 +4807,21 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_20062.jpg?cacheKey=1795714336",
       "url": "https://tix.is/en/event/20062/galdrakarlinn-i-oz"
+    },
+    {
+      "id": "akureyri-hradpusl",
+      "source": "Visit Akureyri",
+      "title": "Puzzle Championship",
+      "subtitle": null,
+      "start": "2027-01-09T13:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Amtsbókasafnið, Brekkugata, Akureyri",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "North",
+      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796993258.png?v=1797283770",
+      "url": "https://www.visitakureyri.is/en/whats-on/hradpusl"
     },
     {
       "id": "bli-9102",
@@ -5213,7 +5245,22 @@
       "url": "https://tix.is/en/event/21998/gullold-sveiflunnar-storsveit-reykjavikur"
     },
     {
-      "id": "rvk-727678",
+      "id": "moya-mulathing-vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-1",
+      "source": "Múlaþing",
+      "title": "Viðgerðakaffi á Bókasafni Múlaþings Egilsstöðum",
+      "subtitle": null,
+      "start": "2027-01-11T14:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bókasafn Múlaþings Egilsstöðum",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "East",
+      "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi1997.jpg?v=1797285284",
+      "url": "https://www.mulathing.is/is/mannlif/vidburdir/vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-1"
+    },
+    {
+      "id": "rvk-729188",
       "source": "Reykjavík city",
       "title": "The Sewing Corner | Assistance",
       "subtitle": null,
@@ -5224,7 +5271,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/727678",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729188",
       "about": "In the Sewing Corner at the Reykjavík City Library in Árbær, we have great facilities for anyone interested in sewing. There are two standard sewing machines, as well as an overlock machine. It is also possible to trace patterns so guests can sew from scratch, but it's also ideal to bring clothes and other textiles…"
     },
     {
@@ -5413,6 +5460,21 @@
       "url": "https://tix.is/en/event/22753/grisk-tonlistarveisla"
     },
     {
+      "id": "tix-22129",
+      "about": "Gunnella myndi lýsa sjálfri sér sem hjartahlýrri, sjálfstæðri, duglegri og fyndinni konu. Hún hefur hins vegar ekki hugmynd um hvernig aðrir myndu lýsa henni. Hún er að læra að prjóna við matarborðið þegar gestur bankar upp á sem gæti breytt lífi hennar. Leikhópurinn HundraðP kynnir tragikómedíu sem ætti að fá hvern…",
+      "source": "Tix.is",
+      "title": "Gunnella",
+      "start": "2027-01-13T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Tjarnarbíó",
+      "price_from": 6900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22129.jpg?cacheKey=1795100608",
+      "url": "https://tix.is/en/event/22129/gunnella"
+    },
+    {
       "id": "tix-3075",
       "about": "Spuni á miðvikudagskvöldum! Improv Ísland hefur kitlað hláturtaugar áhorfenda í Þjóðleikhúskjallaranum frá árinu 2016 og fjöldi gesta kemur aftur og aftur, enda eru engar tvær sýningar eins. Hver sýning er frumsýning og lokasýning á brakandi fersku gríni sem verður til á staðnum. Spunaleikarar skiptast á að sýna ólík…",
       "source": "Tix.is",
@@ -5424,7 +5486,7 @@
       "currency": "ISK",
       "category": "Comedy",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_3075.jpg?cacheKey=1795615041",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_3075.jpg?cacheKey=1797258560",
       "url": "https://tix.is/en/event/3075/improv-island"
     },
     {
@@ -5455,7 +5517,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22135.jpg?cacheKey=1796989958",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22135.jpg?cacheKey=1797255246",
       "url": "https://tix.is/en/event/22135/opnar-aefingar-sinfoniuhljomsveitar-islands"
     },
     {
@@ -5549,7 +5611,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21649.jpg?cacheKey=1796989955",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21649.jpg?cacheKey=1797255244",
       "url": "https://tix.is/en/event/21649/fra-nyja-heiminum-sinfoniuhljomsveit-islands"
     },
     {
@@ -5768,7 +5830,7 @@
       "currency": "ISK",
       "category": "Festivals",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1795624083",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1797242712",
       "url": "https://tix.is/en/event/22143/folk"
     },
     {
@@ -5945,24 +6007,24 @@
       "url": "https://tix.is/en/event/20754/hnotubrjoturinn-symphony-of-lights-grand-kyiv-ballet"
     },
     {
-      "id": "rvk-727272",
+      "id": "rvk-729591",
       "source": "Reykjavík city",
       "title": "Yarn & Chat",
       "subtitle": null,
       "start": "2027-01-17T13:00:00+00:00",
       "more_dates": 2,
-      "venue": "Borgarbókasafnið Árbæ",
+      "venue": "Árbær City Library",
       "price_from": null,
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/727272",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729591",
       "about": "An informal gathering for anyone interested in handicrafts of any kind. Participants are welcome to crochet, knit, embroider, or work on any other craft project while enjoying conversation with others. It is a great opportunity to exchange patterns, get advice from fellow crafters, discuss craft projects, or simply…"
     },
     {
-      "id": "rvk-728392",
+      "id": "rvk-729158",
       "source": "Reykjavík city",
-      "title": "Sewing for the soul",
+      "title": "Sewing for the Soul",
       "subtitle": null,
       "start": "2027-01-17T13:30:00+00:00",
       "more_dates": 0,
@@ -5971,7 +6033,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728392",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729158",
       "about": "Guðrún Einarsdóttir presents textile artworks created using a free and intuitive approach. You are warmly invited to the opening of the exhibition on Sunday, 17th of January, from 13:30 to 15:30. Shortly after the COVID-19 pandemic, Guðrún retired and was able to devote herself fully to sewing and creative work. She…"
     },
     {
@@ -6114,6 +6176,21 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_20091.jpg?cacheKey=1796034379",
       "url": "https://tix.is/en/event/20091/gardurinn-islenski-dansflokkurinn"
+    },
+    {
+      "id": "moya-mulathing-vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-2",
+      "source": "Múlaþing",
+      "title": "Viðgerðakaffi á Bókasafni Múlaþings Egilsstöðum",
+      "subtitle": null,
+      "start": "2027-01-18T14:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bókasafn Múlaþings Egilsstöðum",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "East",
+      "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi1999.jpg?v=1797285284",
+      "url": "https://www.mulathing.is/is/mannlif/vidburdir/vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-2"
     },
     {
       "id": "akureyri-foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-31",
@@ -6295,7 +6372,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22563.jpg?cacheKey=1796989958",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22563.jpg?cacheKey=1797255246",
       "url": "https://tix.is/en/event/22563/songbok-gunna-thordar-sinfoniuhljomsveit-islands"
     },
     {
@@ -6314,21 +6391,6 @@
       "url": "https://tix.is/en/event/22470/meeting-pointe"
     },
     {
-      "id": "tix-21672",
-      "about": "Vestfirðingurinn og tónlistarmaðurinn góðkunni Mugison verður gestur Jóns Ólafssonar í tónleikaröðinni Af fingrum fram í Salnum 27. janúar, 2027. Örn Elías Guðmundsson er ákaflega ástsæll á meðal Íslendinga enda fáir verið duglegri að heimsækja landsbyggðina. Hann kallar sig Mugison og er alveg sér á parti á íslenskri…",
-      "source": "Tix.is",
-      "title": "Mugison | Af fingrum fram",
-      "start": "2027-01-21T20:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Salurinn",
-      "price_from": 7900,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21672.jpg?cacheKey=1779794438",
-      "url": "https://tix.is/en/event/21672/mugison-af-fingrum-fram"
-    },
-    {
       "id": "tix-21662",
       "about": "Af fingrum fram hefur nú sitt 17. starfsár í Salnum í Kópavogi en í þessari sívinsælu spjalltónleikaröð tekur Jón Ólafsson á móti fjölbreyttum hópi listafólks þar sem einlæg samtöl, skemmtilegar sögur úr tónlistarlífinu og lifandi flutningur ráða ríkjum og skapa þannig einstaka kvöldstund. Tónleikaröðin á rætur sínar…",
       "source": "Tix.is",
@@ -6342,6 +6404,21 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21662.jpg?cacheKey=1790952690",
       "url": "https://tix.is/en/event/21662/af-fingrum-fram"
+    },
+    {
+      "id": "tix-21672",
+      "about": "Vestfirðingurinn og tónlistarmaðurinn góðkunni Mugison verður gestur Jóns Ólafssonar í tónleikaröðinni Af fingrum fram í Salnum 27. janúar, 2027. Örn Elías Guðmundsson er ákaflega ástsæll á meðal Íslendinga enda fáir verið duglegri að heimsækja landsbyggðina. Hann kallar sig Mugison og er alveg sér á parti á íslenskri…",
+      "source": "Tix.is",
+      "title": "Mugison | Af fingrum fram",
+      "start": "2027-01-21T20:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Salurinn",
+      "price_from": 7900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21672.jpg?cacheKey=1779794438",
+      "url": "https://tix.is/en/event/21672/mugison-af-fingrum-fram"
     },
     {
       "id": "rvk-728778",
@@ -6593,22 +6670,6 @@
       "url": "https://tix.is/en/event/22661/mozart-requiem-operukorinn-i-reykjavik"
     },
     {
-      "id": "hsi-110571",
-      "source": "HSÍ",
-      "title": "ÍR – Haukar",
-      "subtitle": "Olís deild kvenna",
-      "start": "2027-01-24T18:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Skógarsel",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/110571"
-    },
-    {
       "id": "hsi-110572",
       "source": "HSÍ",
       "title": "Stjarnan – KA/Þór",
@@ -6625,7 +6686,38 @@
       "url": "https://www.hsi.is/match/110572"
     },
     {
-      "id": "rvk-728838",
+      "id": "hsi-110571",
+      "source": "HSÍ",
+      "title": "ÍR – Haukar",
+      "subtitle": "Olís deild kvenna",
+      "start": "2027-01-24T18:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Skógarsel",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/110571"
+    },
+    {
+      "id": "moya-mulathing-vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-3",
+      "source": "Múlaþing",
+      "title": "Viðgerðakaffi á Bókasafni Múlaþings Egilsstöðum",
+      "subtitle": null,
+      "start": "2027-01-25T14:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bókasafn Múlaþings Egilsstöðum",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "East",
+      "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi2001.jpg?v=1797285284",
+      "url": "https://www.mulathing.is/is/mannlif/vidburdir/vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-3"
+    },
+    {
+      "id": "rvk-729160",
       "source": "Reykjavík city",
       "title": "Thrive with Feng Shui in Life and Work",
       "subtitle": null,
@@ -6636,7 +6728,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728838",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729160",
       "about": "Join Jóna Björg Sætran for an introduction to the principles of Feng Shui and learn how your surroundings can influence your well-being. According to Feng Shui theory, our immediate environment may account for as much as 33% of our overall quality of life. Where is the wealth area of your home in 2027? What should you…"
     },
     {
@@ -6791,9 +6883,9 @@
       "url": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=143&PID=211"
     },
     {
-      "id": "rvk-728344",
+      "id": "rvk-729164",
       "source": "Reykjavík city",
-      "title": "Visible mending workshop",
+      "title": "Visible Mending Workshop",
       "subtitle": null,
       "start": "2027-01-27T18:30:00+00:00",
       "more_dates": 0,
@@ -6802,7 +6894,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728344",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729164",
       "about": "A visible mending workshop led by Katrín Káradóttir and Ragna S. Bjarnadóttir, both academic teachers at IUA in fashion design. Materials and tools will be available on site, allowing participants to repair garments using a variety of techniques, ranging from visible mending to more traditional repair methods.…"
     },
     {
@@ -6928,7 +7020,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21776.jpg?cacheKey=1796989957",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21776.jpg?cacheKey=1797257719",
       "url": "https://tix.is/en/event/21776/sinfonian-a-myrkum-sinfoniuhljomsveit-islands"
     },
     {
@@ -7357,20 +7449,20 @@
       "url": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=143&PID=211"
     },
     {
-      "id": "hsi-113383",
+      "id": "hsi-114243",
       "source": "HSÍ",
-      "title": "Fram – KA/Þór",
+      "title": "Valur – Haukar",
       "subtitle": "Powerade bikar kvenna 2027",
       "start": "2027-02-02T00:00:00+00:00",
       "more_dates": 0,
-      "venue": "Lambhagahöllin",
+      "venue": "N1 höllin",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
       "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/113383"
+      "url": "https://www.hsi.is/match/114243"
     },
     {
       "id": "hsi-114242",
@@ -7389,20 +7481,20 @@
       "url": "https://www.hsi.is/match/114242"
     },
     {
-      "id": "hsi-114243",
+      "id": "hsi-113383",
       "source": "HSÍ",
-      "title": "Valur – Haukar",
+      "title": "Fram – KA/Þór",
       "subtitle": "Powerade bikar kvenna 2027",
       "start": "2027-02-02T00:00:00+00:00",
       "more_dates": 0,
-      "venue": "N1 höllin",
+      "venue": "Lambhagahöllin",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
       "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/114243"
+      "url": "https://www.hsi.is/match/113383"
     },
     {
       "id": "mos-namskeid-ertu-ad-tengja-vid-unglinginn-thinn-fyrir-foreldra-barna-a-aldrinum-10-16-ara",
@@ -7453,7 +7545,7 @@
       "url": "https://www.hsi.is/match/111516"
     },
     {
-      "id": "rvk-728830",
+      "id": "rvk-729166",
       "source": "Reykjavík city",
       "title": "Coffee at the Freeshop",
       "subtitle": null,
@@ -7464,7 +7556,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728830",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729166",
       "about": "How about stopping by for a cup of coffee? Everyone is welcome to join us for an informal coffee chat about The Freeshop. The event will begin with a brief overview of The Freeshop’s first two years, followed by an open discussion. We’ll keep things relaxed and explore what a space like The Freeshop has taught us.…"
     },
     {
@@ -7543,8 +7635,23 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21698.jpg?cacheKey=1796989956",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21698.jpg?cacheKey=1797255245",
       "url": "https://tix.is/en/event/21698/arnheidur-syngur-mahler-sinfoniuhljomsveit-islands"
+    },
+    {
+      "id": "tix-22762",
+      "about": "Júníus Meyvant snýr loksins aftur á trúnó í Bergi í Hljómahöll fimmtudaginn 4. febrúar 2027. Þegar hann kom seinast fram í Hljómahöll árið 2019 seldist upp á tónleikana og þurfti að bæta við öðrum til að anna eftirspurninni. Júníus Meyvant sló í gegn vorið 2014 með sínu fyrsta lagi, „Color Decay“ sem var mest…",
+      "source": "Tix.is",
+      "title": "Júníus Meyvant á trúnó",
+      "start": "2027-02-04T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hljómahöll",
+      "price_from": 7900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjanes",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22762.jpg?cacheKey=1797255632",
+      "url": "https://tix.is/en/event/22762/junius-meyvant-a-truno"
     },
     {
       "id": "harpa-22712",
@@ -7608,22 +7715,6 @@
       "url": "https://www.hsi.is/match/111739"
     },
     {
-      "id": "hsi-111526",
-      "source": "HSÍ",
-      "title": "Afturelding – Fram",
-      "subtitle": "Olís deild karla",
-      "start": "2027-02-05T18:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Myntkaup höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111526"
-    },
-    {
       "id": "hsi-111529",
       "source": "HSÍ",
       "title": "Þór – Valur",
@@ -7638,6 +7729,22 @@
       "region": "North",
       "national": false,
       "url": "https://www.hsi.is/match/111529"
+    },
+    {
+      "id": "hsi-111526",
+      "source": "HSÍ",
+      "title": "Afturelding – Fram",
+      "subtitle": "Olís deild karla",
+      "start": "2027-02-05T18:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Myntkaup höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111526"
     },
     {
       "id": "gamlabio-stachursky-2027",
@@ -7703,22 +7810,6 @@
       "about": "Pink Floyd í allri sinni dýrð – nú í meiri nálægð við áhorfendur!"
     },
     {
-      "id": "hsi-111981",
-      "source": "HSÍ",
-      "title": "Fram 2 – Haukar 2",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2027-02-05T20:15:00+00:00",
-      "more_dates": 0,
-      "venue": "Lambhagahöllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111981"
-    },
-    {
       "id": "hsi-111982",
       "source": "HSÍ",
       "title": "Fjölnir – HK 2",
@@ -7733,6 +7824,22 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/111982"
+    },
+    {
+      "id": "hsi-111981",
+      "source": "HSÍ",
+      "title": "Fram 2 – Haukar 2",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2027-02-05T20:15:00+00:00",
+      "more_dates": 0,
+      "venue": "Lambhagahöllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111981"
     },
     {
       "id": "harpa-22713",
@@ -8001,7 +8108,7 @@
       "url": "https://tix.is/en/event/22073/kmk70-nr-4-kammermusikklubburinn-sjotugur"
     },
     {
-      "id": "rvk-728108",
+      "id": "rvk-729168",
       "source": "Reykjavík city",
       "title": "Heart‑Shaped Decorations for Valentines",
       "subtitle": null,
@@ -8012,7 +8119,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728108",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729168",
       "about": "A warm welcome to a workshop where we will craft beautiful heart‑shaped decorations at the Árbær City Library! To celebrate Valentine's Day, we will make beautiful heart-shaped paper decorations that can be hung with a string to add a touch of love and color to your home. Let’s enjoy a cozy and creative session…"
     },
     {
@@ -8118,7 +8225,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21656.jpg?cacheKey=1796989956",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21656.jpg?cacheKey=1797255244",
       "url": "https://tix.is/en/event/21656/prometheifur-sinfoniuhljomsveit-islands"
     },
     {
@@ -8185,22 +8292,6 @@
       "url": "https://www.hsi.is/match/110562"
     },
     {
-      "id": "hsi-111536",
-      "source": "HSÍ",
-      "title": "Valur – Víkingur",
-      "subtitle": "Olís deild karla",
-      "start": "2027-02-12T18:30:00+00:00",
-      "more_dates": 0,
-      "venue": "N1 höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111536"
-    },
-    {
       "id": "hsi-110558",
       "source": "HSÍ",
       "title": "Stjarnan – Selfoss",
@@ -8215,6 +8306,22 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/110558"
+    },
+    {
+      "id": "hsi-111536",
+      "source": "HSÍ",
+      "title": "Valur – Víkingur",
+      "subtitle": "Olís deild karla",
+      "start": "2027-02-12T18:30:00+00:00",
+      "more_dates": 0,
+      "venue": "N1 höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111536"
     },
     {
       "id": "hsi-111535",
@@ -8248,6 +8355,21 @@
       "url": "https://tix.is/en/event/22720/oasis-heidurstonleikar"
     },
     {
+      "id": "tix-22626",
+      "about": "1991 - árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að…",
+      "source": "Tix.is",
+      "title": "1991",
+      "start": "2027-02-12T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 8990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22626.jpg?cacheKey=1794489752",
+      "url": "https://tix.is/en/event/22626/1991"
+    },
+    {
       "id": "tix-22217",
       "about": "Step into a buzzing Nashville honky-tonk for a celebration of country music, past and present. One of Europe’s most successful country music shows, A Country Night in Nashville returns to Harpa following sold-out concerts in 2025, performances in Germany, at London’s Royal Albert Hall and a record-breaking UK tour.…",
       "source": "Tix.is",
@@ -8276,22 +8398,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22180.jpg?cacheKey=1792768438",
       "url": "https://tix.is/en/event/22180/eldklarar-og-eftirsottar"
-    },
-    {
-      "id": "akureyri-mak-1992",
-      "source": "Visit Akureyri",
-      "title": "1991",
-      "subtitle": null,
-      "start": "2027-02-12T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Menningarhúsið Hof",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1795616128.png?v=1795842092",
-      "url": "https://www.visitakureyri.is/en/whats-on/mak-1992",
-      "about": "At this concert, we'll take you back to 1991 – the year that gave us some of the most influential, greatest and most unforgettable rock songs in music history."
     },
     {
       "id": "hsi-111745",
@@ -8464,7 +8570,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21703.jpg?cacheKey=1796989956",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21703.jpg?cacheKey=1797255245",
       "url": "https://tix.is/en/event/21703/hannigan-chamayou-kammertonleikar"
     },
     {
@@ -8923,6 +9029,21 @@
       "url": "https://www.hsi.is/match/111748"
     },
     {
+      "id": "rvk-729517",
+      "source": "Reykjavík city",
+      "title": "Let´s play!",
+      "subtitle": null,
+      "start": "2027-02-20T13:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Gerðuberg City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729517",
+      "about": "Join us for a fun play session where Embla Vigfúsardóttir leads the group through all kinds of playful and creative games. Families and friends are invited to try out new games, get moving and enjoy some quality time together. Embla is a game and product designer and a member of ÞYKJÓ, an interdisciplinary design…"
+    },
+    {
       "id": "hsi-111997",
       "source": "HSÍ",
       "title": "Víðir – Valur 2",
@@ -9095,6 +9216,21 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22001.jpg?cacheKey=1787909361",
       "url": "https://tix.is/en/event/22001/sigurdur-flosason-daniel-nolgard-utgafutonleikar-storsveit-reykjavikur"
+    },
+    {
+      "id": "rvk-729342",
+      "source": "Reykjavík city",
+      "title": "Board Game Session with Spilavinir",
+      "subtitle": null,
+      "start": "2027-02-22T13:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Gerðuberg City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729342",
+      "about": "Do you enjoy playing board games or would you like to discover some new and exciting ones? Then this event is for you! Spilavinir will bring a wide selection of board games and introduce visitors to fun games for all ages. After the introduction, participants will have the opportunity to try out the games in small…"
     },
     {
       "id": "hfj-planeta-skynjunarleikstund-4",
@@ -9421,22 +9557,6 @@
       "url": "https://www.hsi.is/match/112003"
     },
     {
-      "id": "hsi-112000",
-      "source": "HSÍ",
-      "title": "Selfoss 2 – Fjölnir",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2027-02-27T16:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Set höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "South",
-      "national": false,
-      "url": "https://www.hsi.is/match/112000"
-    },
-    {
       "id": "hsi-112001",
       "source": "HSÍ",
       "title": "ÍR – Fram 2",
@@ -9451,6 +9571,22 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/112001"
+    },
+    {
+      "id": "hsi-112000",
+      "source": "HSÍ",
+      "title": "Selfoss 2 – Fjölnir",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2027-02-27T16:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Set höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "South",
+      "national": false,
+      "url": "https://www.hsi.is/match/112000"
     },
     {
       "id": "bli-9058",
@@ -9547,6 +9683,21 @@
       "about": "Harpa Family Programme: Peter and the Wolf📍 Location: Kaldalón, Harpa 📅 Date: Sunday, 28 February 🕚 Time: 11:00 and 12:30 🎟 Admission: Free, but tickets must be reserved at harpa.is from 22 FebruarySergei Prokofiev’s classic musical tale, Peter and the Wolf, is brought to the stage in an acclaimed puppet production by…"
     },
     {
+      "id": "tix-22633",
+      "about": "Eftir tvenna uppselda tónleika í Hofi þann 1. nóvember síðastliðinn og frábærar viðtökur efnum við til annara tónleika þann 28. febrúar næstkomandi. Tilvalin jólagjöf! Hljómsveit Ingimars Eydal var um árabil ein vinsælasta danshljómsveit landsins auk þess að gefa út hljómplötur sem báru hróður hljómsveitarinnar langt…",
+      "source": "Tix.is",
+      "title": "Ingimar Eydal 90 ára",
+      "start": "2027-02-28T16:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 8990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22633.jpg?cacheKey=1796223699",
+      "url": "https://tix.is/en/event/22633/ingimar-eydal-90-ara"
+    },
+    {
       "id": "tix-22161",
       "about": "Masterpieces of music literature for violin and piano will be performed by Joaquin Páll and Nína Margrét, who have performed recitals together over the years and are now stepping on the Norðurljós stage together for the first time. They are in the forefront of Icelandic musicians and during their career have played in…",
       "source": "Tix.is",
@@ -9593,7 +9744,7 @@
       "url": "https://bli-web.dataproject.com/CompetitionMatches.aspx?ID=143&PID=211"
     },
     {
-      "id": "rvk-728802",
+      "id": "rvk-729170",
       "source": "Reykjavík city",
       "title": "Coffee at the Freeshop",
       "subtitle": null,
@@ -9604,7 +9755,7 @@
       "currency": "ISK",
       "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728802",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729170",
       "about": "How about stopping by for a cup of coffee? This fall, we‘ll regularly have free coffee in the Freeshop and invite good guests to drop in for a chat. Sometimes it‘s just a casual get together, other times inspirational presentations. Everyone is welcome and everything is free. This time, Þorgerður María…"
     },
     {
@@ -9762,6 +9913,21 @@
       "category": "Culture & Learning",
       "region": "Reykjavík area",
       "url": "https://menning.kopavogur.is/event/lesid-fyrir-hunda-40/"
+    },
+    {
+      "id": "rvk-729597",
+      "source": "Reykjavík city",
+      "title": "Bag charms",
+      "subtitle": null,
+      "start": "2027-03-06T13:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Gerðuberg City Library",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729597",
+      "about": "Join us for a family friendly workshop led by Berglind Ósk Hlynsdóttir, where participants will have the opportunity to design and create their own unique bag charms using a variety of little objects, including upcycled items from the Freeshop. Berglind is an independent designer who has received well deserved…"
     },
     {
       "id": "bli-9123",
@@ -10016,7 +10182,7 @@
       "url": "https://tix.is/en/event/21645/morgan-jay-la-dolce-vita-tour"
     },
     {
-      "id": "rvk-728084",
+      "id": "rvk-729172",
       "source": "Reykjavík city",
       "title": "Collage Workshop",
       "subtitle": null,
@@ -10025,9 +10191,9 @@
       "venue": "Árbær City Library",
       "price_from": null,
       "currency": "ISK",
-      "category": "Arts & Theatre",
+      "category": "Culture & Learning",
       "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728084",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/729172",
       "about": "Join us for a creative Collage Workshop at Árbær City Library! In the workshop we’ll create colorful collages using magazines, paper, photographs, and a variety of creative materials. Whether you want to make a visual story or a personal piece of art, this is a wonderful opportunity to let your imagination run free.…"
     },
     {
@@ -10153,6 +10319,22 @@
       "url": "https://www.hsi.is/match/111752"
     },
     {
+      "id": "hsi-111753",
+      "source": "HSÍ",
+      "title": "Fjölnir – Fram 2",
+      "subtitle": "Grill 66 deild kvenna",
+      "start": "2027-03-12T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Fjölnishöll",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111753"
+    },
+    {
       "id": "hsi-111754",
       "source": "HSÍ",
       "title": "HK 2 – Grótta 2",
@@ -10183,22 +10365,6 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/111751"
-    },
-    {
-      "id": "hsi-111753",
-      "source": "HSÍ",
-      "title": "Fjölnir – Fram 2",
-      "subtitle": "Grill 66 deild kvenna",
-      "start": "2027-03-12T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Fjölnishöll",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111753"
     },
     {
       "id": "tix-22270",
@@ -10263,6 +10429,38 @@
       "url": "https://tix.is/en/event/22526/richard-andersson-trio-feat-sullivan-fortner-jorge-rossy"
     },
     {
+      "id": "hsi-111757",
+      "source": "HSÍ",
+      "title": "Víkingur – Fjölnir",
+      "subtitle": "Grill 66 deild kvenna",
+      "start": "2027-03-16T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Virkið",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111757"
+    },
+    {
+      "id": "hsi-111755",
+      "source": "HSÍ",
+      "title": "Grótta 2 – Afturelding",
+      "subtitle": "Grill 66 deild kvenna",
+      "start": "2027-03-16T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Hertz höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111755"
+    },
+    {
       "id": "hsi-111758",
       "source": "HSÍ",
       "title": "Fram 2 – HK 2",
@@ -10295,38 +10493,6 @@
       "url": "https://www.hsi.is/match/111756"
     },
     {
-      "id": "hsi-111755",
-      "source": "HSÍ",
-      "title": "Grótta 2 – Afturelding",
-      "subtitle": "Grill 66 deild kvenna",
-      "start": "2027-03-16T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Hertz höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111755"
-    },
-    {
-      "id": "hsi-111757",
-      "source": "HSÍ",
-      "title": "Víkingur – Fjölnir",
-      "subtitle": "Grill 66 deild kvenna",
-      "start": "2027-03-16T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Virkið",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111757"
-    },
-    {
       "id": "vey-baejarstjornarfundur-10",
       "source": "Vestmannaeyjar",
       "title": "Bæjarstjórnarfundur",
@@ -10357,36 +10523,20 @@
       "url": "https://www.hsi.is/match/111557"
     },
     {
-      "id": "hsi-111560",
+      "id": "hsi-111556",
       "source": "HSÍ",
-      "title": "Stjarnan – Víkingur",
+      "title": "Valur – FH",
       "subtitle": "Olís deild karla",
       "start": "2027-03-17T19:30:00+00:00",
       "more_dates": 0,
-      "venue": "Heklu Höllin",
+      "venue": "N1 höllin",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
       "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/111560"
-    },
-    {
-      "id": "hsi-111558",
-      "source": "HSÍ",
-      "title": "KA – Selfoss",
-      "subtitle": "Olís deild karla",
-      "start": "2027-03-17T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "KA heimilið",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "North",
-      "national": false,
-      "url": "https://www.hsi.is/match/111558"
+      "url": "https://www.hsi.is/match/111556"
     },
     {
       "id": "hsi-111555",
@@ -10405,6 +10555,38 @@
       "url": "https://www.hsi.is/match/111555"
     },
     {
+      "id": "hsi-111558",
+      "source": "HSÍ",
+      "title": "KA – Selfoss",
+      "subtitle": "Olís deild karla",
+      "start": "2027-03-17T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "KA heimilið",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "North",
+      "national": false,
+      "url": "https://www.hsi.is/match/111558"
+    },
+    {
+      "id": "hsi-111560",
+      "source": "HSÍ",
+      "title": "Stjarnan – Víkingur",
+      "subtitle": "Olís deild karla",
+      "start": "2027-03-17T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Heklu Höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111560"
+    },
+    {
       "id": "hsi-111559",
       "source": "HSÍ",
       "title": "HK – Fram",
@@ -10419,22 +10601,6 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/111559"
-    },
-    {
-      "id": "hsi-111556",
-      "source": "HSÍ",
-      "title": "Valur – FH",
-      "subtitle": "Olís deild karla",
-      "start": "2027-03-17T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "N1 höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111556"
     },
     {
       "id": "harpa-21778",
@@ -10468,36 +10634,20 @@
       "about": "Við fáum að kynnast óslökkvandi áhuga þeirra Sigríðar Thorlacíus og Jóhönnu Vigdísar Arnardóttur á frönskum lögum frá ýmsum tímum."
     },
     {
-      "id": "hsi-112013",
+      "id": "hsi-112012",
       "source": "HSÍ",
-      "title": "Selfoss 2 – Grótta",
+      "title": "Valur 2 – Fram 2",
       "subtitle": "Grill 66 deild karla",
       "start": "2027-03-20T16:00:00+00:00",
       "more_dates": 0,
-      "venue": "Set höllin",
+      "venue": "N1- höllin - Salur 2/3",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
-      "region": "South",
+      "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/112013"
-    },
-    {
-      "id": "hsi-112015",
-      "source": "HSÍ",
-      "title": "Hörður – HK 2",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2027-03-20T16:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Ísafjörður",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "West & Westfjords",
-      "national": false,
-      "url": "https://www.hsi.is/match/112015"
+      "url": "https://www.hsi.is/match/112012"
     },
     {
       "id": "hsi-112016",
@@ -10532,20 +10682,36 @@
       "url": "https://www.hsi.is/match/112014"
     },
     {
-      "id": "hsi-112012",
+      "id": "hsi-112015",
       "source": "HSÍ",
-      "title": "Valur 2 – Fram 2",
+      "title": "Hörður – HK 2",
       "subtitle": "Grill 66 deild karla",
       "start": "2027-03-20T16:00:00+00:00",
       "more_dates": 0,
-      "venue": "N1- höllin - Salur 2/3",
+      "venue": "Ísafjörður",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
-      "region": "Reykjavík area",
+      "region": "West & Westfjords",
       "national": false,
-      "url": "https://www.hsi.is/match/112012"
+      "url": "https://www.hsi.is/match/112015"
+    },
+    {
+      "id": "hsi-112013",
+      "source": "HSÍ",
+      "title": "Selfoss 2 – Grótta",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2027-03-20T16:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Set höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "South",
+      "national": false,
+      "url": "https://www.hsi.is/match/112013"
     },
     {
       "id": "hsi-112011",
@@ -10667,6 +10833,22 @@
       "about": "The musical styles of 17th-century France and Italy were markedly different, yet Italian influences are unmistakably present throughout the history of French music. Jean-Baptiste Lully, court composer to the Sun King, was himself born in Italy, while the Parisian Élisabeth Jacquet de La Guerre was among the first…"
     },
     {
+      "id": "hsi-111563",
+      "source": "HSÍ",
+      "title": "Haukar – Valur",
+      "subtitle": "Olís deild karla",
+      "start": "2027-03-24T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Kuehne+Nagel höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111563"
+    },
+    {
       "id": "hsi-111562",
       "source": "HSÍ",
       "title": "Selfoss – Þór",
@@ -10699,22 +10881,6 @@
       "url": "https://www.hsi.is/match/111566"
     },
     {
-      "id": "hsi-111565",
-      "source": "HSÍ",
-      "title": "Afturelding – Stjarnan",
-      "subtitle": "Olís deild karla",
-      "start": "2027-03-24T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Myntkaup höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111565"
-    },
-    {
       "id": "hsi-111564",
       "source": "HSÍ",
       "title": "FH – ÍBV",
@@ -10731,6 +10897,22 @@
       "url": "https://www.hsi.is/match/111564"
     },
     {
+      "id": "hsi-111565",
+      "source": "HSÍ",
+      "title": "Afturelding – Stjarnan",
+      "subtitle": "Olís deild karla",
+      "start": "2027-03-24T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Myntkaup höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/111565"
+    },
+    {
       "id": "hsi-111561",
       "source": "HSÍ",
       "title": "Fram – KA",
@@ -10745,22 +10927,6 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/111561"
-    },
-    {
-      "id": "hsi-111563",
-      "source": "HSÍ",
-      "title": "Haukar – Valur",
-      "subtitle": "Olís deild karla",
-      "start": "2027-03-24T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Kuehne+Nagel höllin",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/111563"
     },
     {
       "id": "tix-21873",
@@ -10793,20 +10959,20 @@
       "about": "In Rome around 1700, secular music flourished in subtle ways despite Pope Innocent XII’s ban on theater and opera performances for the benefit of sacred music, which reigned supreme. Founded in 1690, the Accademia dell’Arcadia brought together defiant writers and musicians who presented operas, chamber music…"
     },
     {
-      "id": "hsi-112022",
+      "id": "hsi-112018",
       "source": "HSÍ",
-      "title": "Hvíti Riddarinn – Hörður",
+      "title": "Haukar 2 – Selfoss 2",
       "subtitle": "Grill 66 deild karla",
       "start": "2027-03-25T19:30:00+00:00",
       "more_dates": 0,
-      "venue": "Myntkaup höllin",
+      "venue": "Kuehne+Nagel höllin",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
       "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/112022"
+      "url": "https://www.hsi.is/match/112018"
     },
     {
       "id": "hsi-112019",
@@ -10825,22 +10991,6 @@
       "url": "https://www.hsi.is/match/112019"
     },
     {
-      "id": "hsi-112017",
-      "source": "HSÍ",
-      "title": "HK 2 – ÍR",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2027-03-25T19:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Kórinn",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": "Reykjavík area",
-      "national": false,
-      "url": "https://www.hsi.is/match/112017"
-    },
-    {
       "id": "hsi-112020",
       "source": "HSÍ",
       "title": "Fram 2 – Víðir",
@@ -10855,6 +11005,38 @@
       "region": "Reykjavík area",
       "national": false,
       "url": "https://www.hsi.is/match/112020"
+    },
+    {
+      "id": "hsi-112022",
+      "source": "HSÍ",
+      "title": "Hvíti Riddarinn – Hörður",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2027-03-25T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Myntkaup höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/112022"
+    },
+    {
+      "id": "hsi-112017",
+      "source": "HSÍ",
+      "title": "HK 2 – ÍR",
+      "subtitle": "Grill 66 deild karla",
+      "start": "2027-03-25T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Kórinn",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/112017"
     },
     {
       "id": "hsi-112021",
@@ -10873,20 +11055,68 @@
       "url": "https://www.hsi.is/match/112021"
     },
     {
-      "id": "hsi-112018",
+      "id": "hsi-114359",
       "source": "HSÍ",
-      "title": "Haukar 2 – Selfoss 2",
-      "subtitle": "Grill 66 deild karla",
-      "start": "2027-03-25T19:30:00+00:00",
+      "title": "KA/Þór – HK",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-03-27T00:00:00+00:00",
       "more_dates": 0,
-      "venue": "Kuehne+Nagel höllin",
+      "venue": "KA heimilið",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "North",
+      "national": false,
+      "url": "https://www.hsi.is/match/114359"
+    },
+    {
+      "id": "hsi-114358",
+      "source": "HSÍ",
+      "title": "Grótta – Stjarnan",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-03-27T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hertz höllin",
       "price_from": null,
       "currency": "ISK",
       "category": "Handball",
       "sport": true,
       "region": "Reykjavík area",
       "national": false,
-      "url": "https://www.hsi.is/match/112018"
+      "url": "https://www.hsi.is/match/114358"
+    },
+    {
+      "id": "hsi-114361",
+      "source": "HSÍ",
+      "title": "Stjarnan – KA/Þór",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-03-31T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Heklu Höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/114361"
+    },
+    {
+      "id": "hsi-114360",
+      "source": "HSÍ",
+      "title": "Selfoss – Grótta",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-03-31T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Set höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "South",
+      "national": false,
+      "url": "https://www.hsi.is/match/114360"
     },
     {
       "id": "hsi-113384",
@@ -10949,6 +11179,38 @@
       "about": "Ný dagsetning fyrir tónleikana er miðvikudagur 31. mars 2027"
     },
     {
+      "id": "hsi-114363",
+      "source": "HSÍ",
+      "title": "HK – Stjarnan",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-04-02T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Kórinn",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/114363"
+    },
+    {
+      "id": "hsi-114362",
+      "source": "HSÍ",
+      "title": "KA/Þór – Selfoss",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-04-02T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "KA heimilið",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "North",
+      "national": false,
+      "url": "https://www.hsi.is/match/114362"
+    },
+    {
       "id": "hsi-113385",
       "source": "HSÍ",
       "title": " – ",
@@ -10963,6 +11225,21 @@
       "region": null,
       "national": false,
       "url": "https://www.hsi.is/match/113385"
+    },
+    {
+      "id": "tix-22761",
+      "about": "Singer Guðrún Gunnars takes a journey through her musical history at a highly entertaining concert on April 2nd. She’ll share plenty of stories and surprises, while performing songs released over the past 45 years. All of the songs have one thing in common: they are memorable favourites that hold a special place in…",
+      "source": "Tix.is",
+      "title": "Guðrún Gunnars - Singing for 45 years",
+      "start": "2027-04-02T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Salurinn",
+      "price_from": 8900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22761.jpg?cacheKey=1797253944",
+      "url": "https://tix.is/en/event/22761/gudrun-gunnars-syngjandi-i-45-ar"
     },
     {
       "id": "hsi-113102",
@@ -11035,8 +11312,40 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21784.jpg?cacheKey=1796989957",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21784.jpg?cacheKey=1797255246",
       "url": "https://tix.is/en/event/21784/lion-king-biotonleikar-sinfoniuhljomsveit-islands"
+    },
+    {
+      "id": "hsi-114364",
+      "source": "HSÍ",
+      "title": "Grótta – KA/Þór",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-04-10T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hertz höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://www.hsi.is/match/114364"
+    },
+    {
+      "id": "hsi-114365",
+      "source": "HSÍ",
+      "title": "Selfoss – HK",
+      "subtitle": "Olís deild kvenna | Neðri hluti",
+      "start": "2027-04-10T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Set höllin",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Handball",
+      "sport": true,
+      "region": "South",
+      "national": false,
+      "url": "https://www.hsi.is/match/114365"
     },
     {
       "id": "rvk-728875",
@@ -11065,7 +11374,7 @@
       "currency": "ISK",
       "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21809.jpg?cacheKey=1796989957",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21809.jpg?cacheKey=1797255246",
       "url": "https://tix.is/en/event/21809/lion-king-biotonleikar-med-islensku-tali-sinfoniuhljomsveit-islands"
     },
     {
@@ -11099,6 +11408,21 @@
       "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/Perlumoda-1920x1080-1-1024x576.avif",
       "url": "https://menning.kopavogur.is/event/perlumoda-barokk-boccherini/",
       "about": "Á tónleikunum bjóðum við upp á ferðalag í gegnum fremur dramatíska prógramtónlist barokk og klassíska tímabil tónlistarsögunnar og spannar allt frá djúpri"
+    },
+    {
+      "id": "tix-22101",
+      "about": "This concert will feature Synthea Starlight, Synthea Starlight and Sót. Harpa, in collaboration with the Reykjavík Music City and Rás 2, is hosting Upprásin, a concert series dedicated to grassroots Icelandic music, across musical genres. Upprásin is now taking place for the fourth year in a row and a total of 27…",
+      "source": "Tix.is",
+      "title": "Upprásin | Synthea Starlight, Smurjón, Sót",
+      "start": "2027-04-13T20:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Harpa",
+      "price_from": 2000,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22101.jpg?cacheKey=1788361771",
+      "url": "https://tix.is/en/event/22101/upprasin-synthea-starlight-smurjon-sot"
     }
   ]
 }
