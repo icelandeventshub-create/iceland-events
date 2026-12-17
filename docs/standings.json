@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:15:24.000207+00:00",
+ "generated_at": "2026-12-17T11:59:10.313042+00:00",
  "sports": {
   "Football": [
    {
@@ -576,20 +576,20 @@
      },
      {
       "team": "KR",
-      "played": 9,
-      "won": 7,
+      "played": 10,
+      "won": 8,
       "drawn": 0,
       "lost": 2,
-      "diff": 10,
-      "points": 14
+      "diff": 27,
+      "points": 16
      },
      {
       "team": "Stjarnan",
-      "played": 9,
+      "played": 10,
       "won": 6,
       "drawn": 0,
-      "lost": 3,
-      "diff": 59,
+      "lost": 4,
+      "diff": 42,
       "points": 12
      },
      {
@@ -602,6 +602,15 @@
       "points": 12
      },
      {
+      "team": "Tindastóll",
+      "played": 10,
+      "won": 5,
+      "drawn": 0,
+      "lost": 5,
+      "diff": -4,
+      "points": 10
+     },
+     {
       "team": "Njarðvík",
       "played": 10,
       "won": 5,
@@ -611,21 +620,12 @@
       "points": 10
      },
      {
-      "team": "Tindastóll",
-      "played": 9,
-      "won": 4,
-      "drawn": 0,
-      "lost": 5,
-      "diff": -17,
-      "points": 8
-     },
-     {
       "team": "Keflavík",
-      "played": 9,
+      "played": 10,
       "won": 2,
       "drawn": 0,
-      "lost": 7,
-      "diff": -55,
+      "lost": 8,
+      "diff": -68,
       "points": 4
      },
      {
