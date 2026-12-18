@@ -14,21 +14,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/12/Skiptimarkadur-jolaveinsins_adalsafn.avif",
   "checked": "2026-11-08"
  },
- "https://menning.kopavogur.is/event/hadegistonar-jolatonar/": {
-  "about": "Fjórða árið í röð bjóða framhaldsnemendur af söngdeild Tónlistarskóla FÍH til ljúfra hádegistónleika á Bókasafni Kópavogs.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2023/09/MicrosoftTeams-image-25-1024x536.avif",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/jolasongstund-med-ragnheidi-grondal/": {
-  "about": "Allri fjölskyldunni er boðið að njóta notalegrar jólasöngstundar með Ragnheiði Gröndal á Bókasafni Kópavogs.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/RaggaGrondal-1024x683.jpg",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/anime-klubbur-fyrir-13-16-ara-6/": {
-  "about": "Anime klúbbur fyrir unglinga, 13-16 ára, fer fram á Bókasafni Kópavogs á fimmtudögum frá 16-17:45.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/anime-klubbur-1920x1080-px.png",
-  "checked": "2026-11-08"
- },
  "https://www.harpa.is/en/events/22232": {
   "about": "Harpa Family Programme: Family Christmas Location: Hörpuhorn, Harpa Date: Saturday, 19 December Time: 11:00–14:00 Age: All ages Admission: Free, no tickets required Open house: Guests are welcome to come and go as they please Harpa invites children and families to enjoy a warm and cosy Christmas gathering at…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/74180d8f6ebf44993669ddbdba9794e224acca10-3648x5472.jpg",
@@ -274,11 +259,6 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/043c160cae08732c25616bbef7bae9845a5b0633-1920x1080.jpg",
   "checked": "2026-11-19"
  },
- "https://menning.kopavogur.is/event/sigridur-thorlacius-johanna-vigdis-a-fronsku/": {
-  "about": "Við fáum að kynnast óslökkvandi áhuga þeirra Sigríðar Thorlacíus og Jóhönnu Vigdísar Arnardóttur á frönskum lögum frá ýmsum tímum.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/09/SalurinnSkjar.avif",
-  "checked": "2026-11-19"
- },
  "https://nordichouse.is/vidburdur/jolabokasala-norraena-hussins-4/": {
   "about": "Gefðu þér og ástvinum þínum góða gjöf. Bókasafn Norræna hússins selur nýjar, lítið notaðar bækur á sænsku, norsku, dönsku, finnsku og færeysku fyrir alla al ...",
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/book-saale-scaled.png",
@@ -308,11 +288,6 @@
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/GunniogFelix.jpg",
   "checked": "2026-11-22"
- },
- "https://hafnarfjordur.is/vidburdur/jolin-i-sivertsenshusi/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/20240202_182030-scaled.jpg",
-  "checked": "2026-11-23"
  },
  "https://mos.is/mannlif/vidburdir/seigla-og-sjalfstraust-barna-fyrir-foreldra-nemenda-i-5-bekkjum-grunnskola/": {
   "about": "Hlégarður 19:30:00 21:00:00 Fimmtudaginn 28. janúar kl. 19:30-21:00 verður Ársæll Már Arnarsson, prófessor við menntavísindasvið Háskóla Íslands, með…",
@@ -357,11 +332,6 @@
  "https://www.east.is/is/upplifun/vidburdir-a-austurlandi/joladagskra-seydisfjardar-2026": {
   "about": "Á Seyðisfirði má finna fjölbreytta og skemmtilega jólaviðburði á aðventunni. Jólaföndur, jólakortagerð, piparkökuskreytingar, jólatónleikar, jólamarkaður, jólahlaðborð, jólaganga og notalegar samverustundir eru meðal þess sem er á dagskrá. Eitthvað fyrir alla á öllum aldri til að njóta aðventunnar ...",
   "image": "https://www.east.is/static/calendar/images/lg/submit_1795608491.png?v=1795668178",
-  "checked": "2026-11-26"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolahladbord-i-hedinsminni-skagafirdi-1": {
-  "about": "Áskaffi jólastemning í Héðinsminni Skagafirði – 18. desember",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1795606505.jpg?v=1795672058",
   "checked": "2026-11-26"
  },
  "https://hafnarfjordur.is/vidburdur/bokaalfarnir-una-og-snotra-og-leyndarmal-hafsins/": {
@@ -529,11 +499,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-11-30"
  },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolatonleikar-1": {
-  "about": "Lára Sigurðardóttir og hljómsveitin Húsið í Sléttuhlíð syngja og leika lágstemmda tónlist fyrir gesti. Lára Sigurðardóttir er ung og upprennandi söngkona sem heillað hefur alla sem á hana hafa hlýtt með söng sínum. Tónlistin sem boðið er uppá er úr ýmsum áttum, gömul og ný, íslensk og erlend með jólalögum í bland.",
-  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1795808568.jpg?v=1796108254",
-  "checked": "2026-12-01"
- },
  "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749": {
   "about": "",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037382.png?v=1796108745",
@@ -604,16 +569,6 @@
   "image": "",
   "checked": "2026-12-03"
  },
- "https://www.mulathing.is/is/mannlif/vidburdir/joladagskra-seydisfjardar": {
-  "about": "Á aðventunni verður fjölbreytt jóladagskrá á Seyðisfirði. Fram undan eru viðburðir fyrir alla aldurshópa og ýmis tækifæri til að njóta þess sem bærinn hefur upp á að bjóða yfir hátíðarnar. Jóladagskrá Seyðisfjarðar má nálgast í heild sinni hér Þar má meðal annars finna jólakortagerð á Skaftfell Bi...",
-  "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1795785572.png?v=1796363074",
-  "checked": "2026-12-04"
- },
- "https://www.isafjardarbaer.is/is/vidburdir/stud-med-dagnyju-og-gumma-hjalta": {
-  "about": "Gummi Hjalta og Dagný halda uppi stuðinu af sinni alkunnu snilld.",
-  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1796135338.png?v=1796362642",
-  "checked": "2026-12-04"
- },
  "https://hafnarfjordur.is/vidburdur/jolasveinarnir-og-trollin/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/leikhopurinn-Jolagledi.jpg",
@@ -637,11 +592,6 @@
  "https://www.visitakureyri.is/en/whats-on/hatidartonar": {
   "about": "Christmas Concert with Jónína Björt Gunnarsdóttir at Akureyri Church",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796329463.jpg?v=1796476426",
-  "checked": "2026-12-05"
- },
- "https://hafnarfjordur.is/vidburdur/mozart-vid-kertaljos-i-hafnarfjardarkirkju-4/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Mozart-scaled.jpeg",
   "checked": "2026-12-05"
  },
  "https://www.gardabaer.is/vidburdir/mozart-vid-kertaljos-i-i-gardakirkju": {
@@ -688,11 +638,6 @@
   "about": "Ný dagsetning fyrir tónleikana er miðvikudagur 31. mars 2027",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-Franska-salonid-1920x1080-A-1024x576.avif",
   "checked": "2026-12-07"
- },
- "https://www.mulathing.is/is/mannlif/vidburdir/jolium-med-ovium": {
-  "about": "Ljúfir jólatónar í bland við rokk og ról frá okkar hljómsveit Ovium",
-  "image": "https://www.mulathing.is/static/calendar/images/lg/ovium-jol1985.png?v=1796744947",
-  "checked": "2026-12-08"
  },
  "https://www.west.is/is/thjonusta/vidburdir/jolasogustundir-i-gardahusi-byggdasafnid-i-gordum-1": {
   "about": "Byggðasafnið í Görðum býður börn og fjölskyldur þeirra hjartanlega velkomin á notalegar jólasögustundir í desember. Þegar jólin nálgast fara alls kyns kynjaverur á kreik. Jólasveinarnir arka til byggða og lauma gjöfum og góðgæti í skó þægra barna. Á sögustundunum kynnumst við fjölskyldu ísle...",
@@ -809,26 +754,6 @@
   "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi2001.jpg?v=1797285284",
   "checked": "2026-12-14"
  },
- "https://grapevine.is/event/santas-helpers/": {
-  "about": "A special area will be set aside in The Freeshop where you can drop off small toys that would make perfect little gifts from the Yule Lads to leave in children's shoes. Think jigsaw puzzles, PEZ dispensers, small toy cars, teddy bears or decorations to hang on the Christmas tree.",
-  "image": "https://grapevine.is/wp-content/uploads/2026/11/hjalparhellur_jo.fe2ac493.fill-1920x980-c100.format-jpeg-1200x630.webp",
-  "checked": "2026-12-16"
- },
- "https://hafnarfjordur.is/vidburdur/opid-hus-kynntu-ther-tillogur-ad-breyttu-deiliskipulagi-vid-hvaleyrarbraut-og-hellubraut/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Hvaleyrabraut-22-R01.jpg",
-  "checked": "2026-12-16"
- },
- "https://www.gardabaer.is/vidburdir/jolasveinaratleikur": {
-  "about": "Ertu tilbúin(n) í smá jólaspennu? Frá 18. desember til hádegis á Þorláksmessu leynast allir 13 jólasveinarnir á víð og dreif um bókasafnið og bíða eftir því að verða fundnir!",
-  "image": "",
-  "checked": "2026-12-16"
- },
- "https://www.isafjardarbaer.is/is/vidburdir/glogg-i-litlu-netagerdinni": {
-  "about": "Það er fátt sem kemur manni betur í jólaskap en heitt glögg og góður félagsskapur. Við ætlum að njóta aðventunnar saman og bjóðum þér að vera með!",
-  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1797343034.jpg?v=1797385020",
-  "checked": "2026-12-16"
- },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/christmas-opening-hollingallery-horgarsveit": {
   "about": "Það verður sannkölluð jólastemmning í Höllinni heitt kakó og smákökur við eldstæðið opið verður 19-20 des milli klukkan 13-17. Ásamt vörum frá Höllinni eru til sölu vörur frá Öxnhólshandverk, Snældur og Linda Björk Art ...",
   "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797332135.jpg?v=1797381974",
@@ -847,11 +772,6 @@
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-1": {
   "about": "Jólaball Kvenfélags Lýtingsstaðahrepps",
   "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797383396",
-  "checked": "2026-12-16"
- },
- "https://grapevine.is/event/toddler-time-in-ulfarsardalur/": {
-  "about": "Cozy mornings at Úlfarsárdalur City Library with the youngest ones. Family mornings are informal and cosy get-togethers held every Thursday morning from 10:30 AM - 11:30 AM, from the beginning of September until the end of May.",
-  "image": "https://grapevine.is/wp-content/uploads/2026/08/Krilahornid_Ulfa.f194fb7d.fill-1920x980-c100.format-jpeg-1.webp",
   "checked": "2026-12-16"
  },
  "https://www.visitakureyri.is/en/whats-on/mak-1992": {
@@ -893,11 +813,6 @@
   "about": "Á árunum 1912 til 1924 urðu miklar breytingar í stefnum vestrænnar tónlistar.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-05-Fra-helgisidum-til-rapsodiu-1920x1080-A-1024x576.avif",
   "checked": "2026-12-16"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolatonleikar-flagarasveitarinnar": {
-  "about": "Jólatónleikar Flagarasveitarinnar verða haldnir í Félagsheimilinu á Hvammstanga föstudaginn 18. desember. Tilvalið tækifæri til að eiga skemmtilegt kvöld með vinum, njóta lifandi tónlistar og koma sér í jólaskap! 📅 Föstudagur 18. desember⏰ Húsið opnar kl. 19:30 og tónleikar hefjast kl. 20:30📍 Féla...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797502087.jpg?v=1797504456",
-  "checked": "2026-12-17"
  },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuhlaup-a-husavik": {
   "about": "Komdu þér í jólaskap með skemmtilegri útiveru og góðum félagsskap laugardaginn 19. desember! Hist verður við Gilið bakarí þar sem Heiðar Hrafn Halldórsson stýrir upphitun og fer yfir hlaupaleiðina sem er um 3,5 km löng. Öll getustig eru velkomin og þátttakendur geta hlaupið, skokkað eða gengið ein...",
@@ -969,11 +884,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Lesid-a-milli-linanna-1-1024x536.png",
   "checked": "2026-12-17"
  },
- "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
-  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
-  "checked": "2026-12-17"
- },
  "https://menning.kopavogur.is/event/lesid-a-milli-linanna-34/": {
   "about": "Á fundinum 4. febrúar tökum við fyrir bókina Áður en við urðum þín eftir Lisa Wingate.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Lesid-a-milli-linanna-2-1024x536.png",
@@ -988,5 +898,110 @@
   "about": "Á fundinum 1. apríl tökum við fyrir bókina Þar sem hafið glitrar eftir Louise Stömberg.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Lesid-a-milli-linanna-4-1024x536.png",
   "checked": "2026-12-17"
+ },
+ "https://menning.kopavogur.is/event/jola-tofra-malun/": {
+  "about": "Verið velkomin á skemmtilega listasmiðju fyrir börn og fjölskyldur 19-20 desember kl. 13–17 í Gerðarsafni!Í smiðjunni prófum við spennandi aðferð þar sem við",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/958279569_1521632587698480_3416229540060393484_n.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/adventuslokun-i-gufubadinu": {
+  "about": "Bernadett Hegyi ætlar að vera með aðventu slökun í gufubaðinu á sunnudaginn 20. des. milli 12:00-13:00 Notaleg stund á aðventunni",
+  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/Adventuslokun.png?v=1797511159",
+  "checked": "2026-12-18"
+ },
+ "https://mos.is/mannlif/vidburdir/aramotabrenna/": {
+  "about": "neðan Holtahverfis við Leirvoginn 16:30:00 Á gamlárskvöld verður áramótabrenna haldin neðan Holtahverfis við Leirvoginn. Kveikt verður í brennunni kl…",
+  "image": "https://mos.is/wp-content/uploads/2025/12/416A2854-scaled.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://www.gardabaer.is/vidburdir/tenorsongvarinn-gunnar-bjorn-jonsson-a-tonlistarnaeringu": {
+  "about": "Tenórsöngvarinn Gunnar Björn Jónsson nærir gesti á fyrstu tónleikum ársins í Tónlistarskóla Garðabæjar.",
+  "image": "",
+  "checked": "2026-12-18"
+ },
+ "https://mos.is/mannlif/vidburdir/threttandabrenna/": {
+  "about": "neðan Holtahverfis við Leirvoginn 17:30:00 Hin árlega þrettándabrenna Mosfellsbæjar er miðvikudaginn 6. janúar 2027. Skátafélagið Mosverjar leiðir…",
+  "image": "https://mos.is/wp-content/uploads/2025/12/416A2660-scaled.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://mos.is/mannlif/vidburdir/ithrottafolk-mosfellsbaejar-2026/": {
+  "about": "Hlégarður 17:00:00 Íþróttafólk Mosfellsbæjar 2026 verður heiðrað við hátíðlega athöfn í Hlégarði fimmtudaginn 7. janúar kl. 17:00. Bæjarbúar og…",
+  "image": "https://mos.is/wp-content/uploads/2026/01/ithrottafolk_arsins.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://hafnarfjordur.is/vidburdur/algengar-ranghugmyndir-um-vikinga/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/vikingar.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202701241000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202701311000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://hafnarfjordur.is/vidburdur/flumbra-fjelag-hafnfirskra-hofunda-a-bokasafni-hafnarfjardar/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/Flumbra-litil.jpg",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702071000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702141000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702211000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702281000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703071000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703141000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703211000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703281000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704041000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
+ },
+ "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704111000": {
+  "about": "Exercise, fresh air, and good company – everyone is welcome!",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
+  "checked": "2026-12-18"
  }
 }
