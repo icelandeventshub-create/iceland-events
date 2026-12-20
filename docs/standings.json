@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:16:11.031391+00:00",
+ "generated_at": "2026-12-20T11:19:02.824427+00:00",
  "sports": {
   "Football": [
    {
@@ -658,47 +658,47 @@
     "rows": [
      {
       "team": "Hamar",
-      "played": 10,
-      "won": 8,
+      "played": 11,
+      "won": 9,
       "drawn": 0,
       "lost": 2,
-      "diff": 14,
-      "points": 22
+      "diff": 15,
+      "points": 24
      },
      {
       "team": "Þróttur Reykjavík",
-      "played": 9,
-      "won": 6,
+      "played": 10,
+      "won": 7,
       "drawn": 0,
       "lost": 3,
-      "diff": 11,
-      "points": 20
+      "diff": 13,
+      "points": 23
      },
      {
       "team": "Vestri",
-      "played": 11,
-      "won": 7,
+      "played": 12,
+      "won": 8,
       "drawn": 0,
       "lost": 4,
-      "diff": 2,
-      "points": 19
+      "diff": 5,
+      "points": 22
      },
      {
       "team": "KA",
+      "played": 10,
+      "won": 5,
+      "drawn": 0,
+      "lost": 5,
+      "diff": 6,
+      "points": 18
+     },
+     {
+      "team": "Þróttur Fjarðabyggð",
       "played": 9,
       "won": 5,
       "drawn": 0,
       "lost": 4,
-      "diff": 7,
-      "points": 17
-     },
-     {
-      "team": "Þróttur Fjarðabyggð",
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "diff": 4,
+      "diff": 2,
       "points": 14
      },
      {
@@ -712,11 +712,11 @@
      },
      {
       "team": "HK",
-      "played": 10,
+      "played": 11,
       "won": 0,
       "drawn": 0,
-      "lost": 10,
-      "diff": -27,
+      "lost": 11,
+      "diff": -30,
       "points": 0
      }
     ]
@@ -747,38 +747,38 @@
      },
      {
       "team": "Afturelding",
-      "played": 9,
-      "won": 6,
+      "played": 10,
+      "won": 7,
       "drawn": 0,
       "lost": 3,
-      "diff": 7,
-      "points": 16
+      "diff": 10,
+      "points": 19
      },
      {
       "team": "Þróttur Reykjavík/Blakfélag Hafnarfjarðar",
-      "played": 10,
+      "played": 11,
       "won": 4,
       "drawn": 0,
-      "lost": 6,
-      "diff": 0,
+      "lost": 7,
+      "diff": -3,
       "points": 15
      },
      {
       "team": "Þróttur Fjarðabyggð",
-      "played": 8,
-      "won": 3,
+      "played": 9,
+      "won": 4,
       "drawn": 0,
       "lost": 5,
-      "diff": -2,
-      "points": 9
+      "diff": 1,
+      "points": 12
      },
      {
       "team": "Völsungur",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 0,
-      "lost": 8,
-      "diff": -21,
+      "lost": 9,
+      "diff": -24,
       "points": 5
      },
      {

@@ -9,26 +9,6 @@
   "image": "https://www.northiceland.is/static/calendar/images/lg/yule-lads-3581.png?v=1794137081",
   "checked": "2026-11-08"
  },
- "https://menning.kopavogur.is/event/skiptimarkadur-jolasveinanna/": {
-  "about": "Skiptimarkaður jólasveinanna verður aftur á 2. hæð aðalsafns.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2023/12/Skiptimarkadur-jolaveinsins_adalsafn.avif",
-  "checked": "2026-11-08"
- },
- "https://www.harpa.is/en/events/22232": {
-  "about": "Harpa Family Programme: Family Christmas Location: Hörpuhorn, Harpa Date: Saturday, 19 December Time: 11:00–14:00 Age: All ages Admission: Free, no tickets required Open house: Guests are welcome to come and go as they please Harpa invites children and families to enjoy a warm and cosy Christmas gathering at…",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/74180d8f6ebf44993669ddbdba9794e224acca10-3648x5472.jpg",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/langleggur-og-skjoda-i-lindaskogi-2/": {
-  "about": "Langleggur og Skjóða eru systkini jólasveinanna og kunna margar skemmtilegar sögur úr Grýluhelli. Þau hafa heldur betur slegið í gegn síðustu ár og heimsækja",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2025/12/Langleggur-og-Skjoda-COVER-mynd.avif",
-  "checked": "2026-11-08"
- },
- "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-12": {
-  "about": "The program Saturday, 19th December.",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793711542.png?v=1794141273",
-  "checked": "2026-11-08"
- },
  "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-11": {
   "about": "The program Sunday, 20th December.",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793710215.png?v=1794141273",
@@ -229,11 +209,6 @@
   "image": "https://www.reykjanesbaer.is/media/file/adventugardurinn-billboard.png",
   "checked": "2026-11-17"
  },
- "https://menning.kopavogur.is/event/jolasirkus-pilkington-props-2/": {
-  "about": "Við jólatréð í Smáralind 19. desember kl. 14:00 og 15:00",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/Jolasirkus-Pilkington-Props-1024x768.jpg",
-  "checked": "2026-11-18"
- },
  "https://gamlabio.is/vidburdir/ostr-dj-haem-2027": {
   "about": "Ein stærsta stjarna pólsks hiphops, O.S.T.R., stígur á svið í Gamla bíói ásamt DJ HAEM.",
   "image": "https://www.midix.is/index.php/storage/event/poster/main/8SSdtRkYdFV03H2wUNCPs6fC1Cywd7-metaUE9TVEVSICg0NjYgeCA1NDUgcHgpLnBuZw==-.png",
@@ -259,11 +234,6 @@
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/book-saale-scaled.png",
   "checked": "2026-11-20"
  },
- "https://mos.is/mannlif/vidburdir/undir-tred-jolasyning/": {
-  "about": "Listasalur Í desember breytist Listasalur Mosfellsbæjar í glitrandi jólalistasafn þegar Jólalistamarkaður Mosfellsbæjar opnar dyr sínar. Þar sýna og…",
-  "image": "https://mos.is/wp-content/uploads/2026/11/2026_listasalur_undir_tred_banner.jpg",
-  "checked": "2026-11-21"
- },
  "https://nordichouse.is/vidburdur/jolabod-einar-askell/": {
   "about": "Komdu í heimsókn á sýninguna okkar í tilefni útgáfu bókarinnar Jólaboð, Einar Áskell og komdu þér í jólaskap. Bókin kom út í haust í Finnlandi, Þýskalandi o ...",
   "image": "https://nordichouse.is/wp-content/uploads/2026/11/Copy-estelle-of-COVER_ADVENT_2025-1920-x-1080-px-4-scaled.png",
@@ -278,11 +248,6 @@
   "about": "Hið margrómaða skötuhlaðborð Vignis verður í Hlégarði á Þorláksmessu. Matreiðslumeistarinn og Mosfellingurinn Vignir Kristjánsson töfrar fram glæsilegt…",
   "image": "https://mos.is/wp-content/uploads/2025/11/2025_hlegardur_skotuhladbord.jpg",
   "checked": "2026-11-21"
- },
- "https://hafnarfjordur.is/vidburdur/fjolskyldu-jolatonleikar-gunna-og-felix/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/GunniogFelix.jpg",
-  "checked": "2026-11-22"
  },
  "https://mos.is/mannlif/vidburdir/seigla-og-sjalfstraust-barna-fyrir-foreldra-nemenda-i-5-bekkjum-grunnskola/": {
   "about": "Hlégarður 19:30:00 21:00:00 Fimmtudaginn 28. janúar kl. 19:30-21:00 verður Ársæll Már Arnarsson, prófessor við menntavísindasvið Háskóla Íslands, með…",
@@ -327,11 +292,6 @@
  "https://www.east.is/is/upplifun/vidburdir-a-austurlandi/joladagskra-seydisfjardar-2026": {
   "about": "Á Seyðisfirði má finna fjölbreytta og skemmtilega jólaviðburði á aðventunni. Jólaföndur, jólakortagerð, piparkökuskreytingar, jólatónleikar, jólamarkaður, jólahlaðborð, jólaganga og notalegar samverustundir eru meðal þess sem er á dagskrá. Eitthvað fyrir alla á öllum aldri til að njóta aðventunnar ...",
   "image": "https://www.east.is/static/calendar/images/lg/submit_1795608491.png?v=1795668178",
-  "checked": "2026-11-26"
- },
- "https://hafnarfjordur.is/vidburdur/bokaalfarnir-una-og-snotra-og-leyndarmal-hafsins/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/11/Ny-mynd-Vidburdur-hafnafjordur-scaled.jpg",
   "checked": "2026-11-26"
  },
  "https://hafnarfjordur.is/vidburdur/opni-leikskoli-memmm-a-bokasafni-hafnarfjardar/": {
@@ -559,11 +519,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/leikhopurinn-Jolagledi.jpg",
   "checked": "2026-12-04"
  },
- "https://www.mulathing.is/is/mannlif/vidburdir/jolasyning-og-listmarkadur-slaturhussins": {
-  "about": "Jólasýning og listamarkaður Sláturhússins Fjölmargir listamenn koma að sýningunni og verður hægt að kaupa verk þeirra á góðum jólakjörum til þess að setja í jólapakkann. Sýningin stendur til 19. desember og er opin á opnunartíma Sláturhússins: Þriðjudagar: 13:00-16:00 Miðvikudagar: 11:00-...",
-  "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1796375487.jpg?v=1796478348",
-  "checked": "2026-12-05"
- },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuaevintyri-a-akureyri-1": {
   "about": "Aðventuævintýri Aðventuævintýri á Akureyri hefst með því að ljósin eru tendruð á jólatrénu á Ráðhústorgi Njótum töfra aðventunnar Aðventuævintýri á Akureyri hefst 29. nóvember 2026 með því að ljósin eru tendruð á jólatrénu á Ráðhústorgi en tréð er gjöf frá Randers vinabæ Akureyrar í Danmö...",
   "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1786700884.jpg?v=1796479163",
@@ -572,11 +527,6 @@
  "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember": {
   "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins.",
   "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796379659.png?v=1796480039",
-  "checked": "2026-12-05"
- },
- "https://www.visitakureyri.is/en/whats-on/hatidartonar": {
-  "about": "Christmas Concert with Jónína Björt Gunnarsdóttir at Akureyri Church",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796329463.jpg?v=1796476426",
   "checked": "2026-12-05"
  },
  "https://www.gardabaer.is/vidburdir/mozart-vid-kertaljos-i-i-gardakirkju": {
@@ -613,11 +563,6 @@
   "about": "Pink Floyd í allri sinni dýrð – nú í meiri nálægð við áhorfendur!",
   "image": "https://www.reykjanesbaer.is/media/file/pink-floyd-60-ara-afmaelistonleikar.png",
   "checked": "2026-12-06"
- },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/nydonsk": {
-  "about": "",
-  "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
-  "checked": "2026-12-07"
  },
  "https://menning.kopavogur.is/event/franska-salonid/": {
   "about": "Ný dagsetning fyrir tónleikana er miðvikudagur 31. mars 2027",
@@ -684,11 +629,6 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/09/Event_22241-1010x630.webp",
   "checked": "2026-12-13"
  },
- "https://mos.is/mannlif/vidburdir/jolaball-mosfellsbaejar/": {
-  "about": "Hlégarður 15:00:00 17:00:00 Jólasveinar koma í heimsókn og dansa með börnunum í kringum jólatré. Aðgangseyrir: 2.500 kr. á fjölskyldu. Öll hjartanlega…",
-  "image": "https://mos.is/wp-content/uploads/2026/12/2026_hlegardur_jolaball_banner02.jpg",
-  "checked": "2026-12-14"
- },
  "https://www.west.is/is/thjonusta/vidburdir/jolaball-i-dalabud": {
   "about": "Dansað í kringum jólatréð Jólasveinar kíkja í heimsókn Tónlist og söngur Heitt kakó og smákökur Piparkökuhúsakeppni Ókeypis inn! Allt unnið í sjálfboðaliðavinnu og fyrir styrki. Styrktaraðilum er þakkað kærlega fyrir þeirra framlag til viðburðarins....",
   "image": "https://www.west.is/static/calendar/images/lg/submit_1797255273.jpg?v=1797288255",
@@ -732,16 +672,6 @@
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/christmas-opening-hollingallery-horgarsveit": {
   "about": "Það verður sannkölluð jólastemmning í Höllinni heitt kakó og smákökur við eldstæðið opið verður 19-20 des milli klukkan 13-17. Ásamt vörum frá Höllinni eru til sölu vörur frá Öxnhólshandverk, Snældur og Linda Björk Art ...",
   "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797332135.jpg?v=1797381974",
-  "checked": "2026-12-16"
- },
- "https://www.gardabaer.is/vidburdir/jolaro-a-bokasafninu": {
-  "about": "",
-  "image": "",
-  "checked": "2026-12-16"
- },
- "https://grapevine.is/event/story-worlds/": {
-  "about": "Guess what? There's a new story trail at Sólheimar Library!",
-  "image": "https://grapevine.is/wp-content/uploads/2026/10/Soguslod_2.de94556f.fill-1920x980-c100.format-jpeg-1200x630.webp",
   "checked": "2026-12-16"
  },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-1": {
@@ -789,21 +719,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-05-Fra-helgisidum-til-rapsodiu-1920x1080-A-1024x576.avif",
   "checked": "2026-12-16"
  },
- "https://www.visitakureyri.is/en/whats-on/listamarkadur-fyrir-jolin": {
-  "about": "Come and find unique Christmas gifts at our Christmas art market this Saturday, from 3pm-7pm.",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797465187.jpg?v=1797507339",
-  "checked": "2026-12-17"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolasveinaskemmtun-i-skogarbodunum": {
-  "about": "Jólasveinarnir koma í heimsókn í Skógarböðin sunnudaginn 20. desember! Þeir ætla að taka nokkur vel valin jólalög og eiga skemmtilega stund með gestum. Tilvalið tækifæri til að koma með alla fjölskylduna í heitt jólabað og njóta notalegrar jólastemningar rétt fyrir jól. 📅 Sunnudagur 20. desember⏰ ...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498168.jpg?v=1797504456",
-  "checked": "2026-12-17"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolamarkadur-og-open-mic-a-granu": {
-  "about": "Notaleg jólastund á Gránu á Sauðárkróki síðasta sunnudag fyrir jól. Á jólamarkaðnum verður hægt að finna einstakar jólagjafir frá listafólki og handverksfólki úr heimabyggð. Northern Mics stendur fyrir opnu sviði þar sem áhugasamir geta komið fram með söng, hljóðfæraleik, ljóð, sögur eða uppistand....",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797505234.jpg?v=1797504456",
-  "checked": "2026-12-17"
- },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/skotuhladbord-a-sauda": {
   "about": "Á Þorláksmessu verður boðið upp á veglegt skötuhlaðborð á Sauðá á Sauðárkróki þar sem íslenskar jólahefðir verða í fyrirrúmi. Á hlaðborðinu verður meðal annars síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauð í forrétt. Í aðalrétt verður skata, tindabikkja, saltfiskur, hamsar og hnoðmö...",
   "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498913.png?v=1797504456",
@@ -848,16 +763,6 @@
   "about": "Á fundinum 1. apríl tökum við fyrir bókina Þar sem hafið glitrar eftir Louise Stömberg.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Lesid-a-milli-linanna-4-1024x536.png",
   "checked": "2026-12-17"
- },
- "https://menning.kopavogur.is/event/jola-tofra-malun/": {
-  "about": "Verið velkomin á skemmtilega listasmiðju fyrir börn og fjölskyldur 19-20 desember kl. 13–17 í Gerðarsafni!Í smiðjunni prófum við spennandi aðferð þar sem við",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/958279569_1521632587698480_3416229540060393484_n.jpg",
-  "checked": "2026-12-18"
- },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/adventuslokun-i-gufubadinu": {
-  "about": "Bernadett Hegyi ætlar að vera með aðventu slökun í gufubaðinu á sunnudaginn 20. des. milli 12:00-13:00 Notaleg stund á aðventunni",
-  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/Adventuslokun.png?v=1797511159",
-  "checked": "2026-12-18"
  },
  "https://mos.is/mannlif/vidburdir/aramotabrenna/": {
   "about": "neðan Holtahverfis við Leirvoginn 16:30:00 Á gamlárskvöld verður áramótabrenna haldin neðan Holtahverfis við Leirvoginn. Kveikt verður í brennunni kl…",
@@ -954,11 +859,6 @@
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797593829",
   "checked": "2026-12-18"
  },
- "https://hafnarfjordur.is/vidburdur/mozart-vid-kertaljos-i-hafnarfjardarkirkju-4/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Mozart-scaled.jpeg",
-  "checked": "2026-12-19"
- },
  "https://nordichouse.is/vidburdur/malthing-ad-hlua-ad-modernismanum/": {
   "about": "Að hlúa að módernismanum Frá verkum Aaltos á heimsminjaskrá UNESCO til Norræna hússins í Reykjavík Hvað felst í því að hlúa að byggingarlist módernismans? Á ...",
   "image": "https://nordichouse.is/wp-content/uploads/2026/12/Ilona-Sagar-Other-Actors-2025-3-1-scaled.jpg",
@@ -973,5 +873,15 @@
   "about": "Exercise, fresh air, and good company – everyone is welcome!",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797673107",
   "checked": "2026-12-19"
+ },
+ "https://hafnarfjordur.is/vidburdur/upplestur-hofunda-i-upplifunarhusinu/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/2R0A7054-scaled.jpg",
+  "checked": "2026-12-20"
+ },
+ "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
+  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
+  "checked": "2026-12-20"
  }
 }
