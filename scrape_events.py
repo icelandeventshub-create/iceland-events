@@ -25,6 +25,8 @@ Church services, prayer meetings and Sunday school are left out; from churches o
 concerts and other music events are listed (see filter_church_events).
 Events with blocked performers (Ingólfur Þórarinsson / Ingó Veðurguð) are never
 listed (see BLOCKED_PEOPLE).
+Events running over several days (markets, festivals) carry date_from / date_to, and
+repeat performances carry last_date, so the site can show their date frame.
 
 Run locally:   pip install -r requirements.txt && python scrape_events.py
 Runs daily via .github/workflows/update-events.yml
@@ -439,6 +441,7 @@ def scrape_tix(now, until):
             "title": (first.get("name") or meta(soup, "og:title") or "").strip(),
             "start": dates[0].isoformat(),
             "more_dates": len(dates) - 1,
+            "last_date": dates[-1].date().isoformat() if len(dates) > 1 else None,
             "venue": loc.get("name", "") if isinstance(loc, dict) else str(loc),
             "price_from": offers.get("price") if isinstance(offers, dict) else None,
             "currency": offers.get("priceCurrency", "ISK") if isinstance(offers, dict) else "ISK",
@@ -716,7 +719,7 @@ def scrape_akureyri(now, until):
         hh, mm = (int(times[0][0]), int(times[0][1])) if times else (0, 0)
         (m1, d1) = dates[0]
         first = datetime(guess_year(m1, now), m1, d1, hh, mm, tzinfo=timezone.utc)
-        subtitle = None
+        subtitle, span = None, {}
         if len(dates) > 1:                       # a date range, e.g. "August 30 - March 7"
             m2, d2 = dates[1]
             last = datetime(guess_year(m2, now), m2, d2, 23, 59, tzinfo=timezone.utc)
@@ -724,6 +727,7 @@ def scrape_akureyri(now, until):
                 last = last.replace(year=last.year + 1)
             if (last - first).days > AKUREYRI_MAX_RANGE_DAYS or last < now:
                 continue
+            span = {"date_from": first.date().isoformat(), "date_to": last.date().isoformat()}
             if first < now:                      # already running: list it for today
                 first = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
                 if first < now - timedelta(hours=3):
@@ -749,6 +753,7 @@ def scrape_akureyri(now, until):
             "region": region_from_text(venue) or NORTH,
             "image": None,
             "url": urljoin(AKUREYRI_WHATS_ON, link["href"]),
+            **span,
         })
     return events
 
@@ -813,6 +818,7 @@ def scrape_hvirfill(now, until):
             "subtitle": None,
             "start": start.isoformat(),
             "more_dates": len(occurrences) - 1,
+            "last_date": occurrences[-1][0].date().isoformat() if len(occurrences) > 1 else None,
             "venue": venue,
             "price_from": None,
             "currency": "ISK",
@@ -1035,6 +1041,7 @@ def scrape_kopavogur(now, until):
             "subtitle": None,
             "start": starts[0].isoformat(),
             "more_dates": len(starts) - 1,
+            "last_date": starts[-1].date().isoformat() if len(starts) > 1 else None,
             "venue": venue or "Kópavogur",
             "price_from": int(price.group(1).replace(".", "")) if price else None,
             "currency": "ISK",
@@ -1138,6 +1145,8 @@ def scrape_idno(now, until):
         show["more_dates"] += 1
         if start.isoformat() < show["start"]:
             show["start"] = start.isoformat()
+        if start.date().isoformat() > (show.get("last_date") or ""):
+            show["last_date"] = start.date().isoformat()
     return list(shows.values())
 
 
@@ -1261,6 +1270,15 @@ def clock_of(text, default=(0, 0)):
     return default
 
 
+class DateRange(str):
+    """An 'Until 7 January' note that also remembers the first and last day, so the
+    event gets date_from / date_to (its date frame) in the feed."""
+    def __new__(cls, text, first, last):
+        s = super().__new__(cls, text)
+        s.first, s.last = first, last
+        return s
+
+
 def listing_start(first, last, hh, mm, now):
     """When to list an event with these dates, plus an 'Until ...' note for runs of
     several days. None when it is over, or is a long exhibition that has already opened."""
@@ -1270,12 +1288,12 @@ def listing_start(first, last, hh, mm, now):
     end = datetime(last.year, last.month, last.day, 23, 59, tzinfo=UTC)
     if end < now:
         return None, None
-    note = f"Until {last.day} {last.strftime('%B')}"
+    note = DateRange(f"Until {last.day} {last.strftime('%B')}", first, last)
     if (last - first).days > MAX_RANGE_DAYS:
         return (start, note) if start >= now - timedelta(hours=3) else (None, None)
     if start < now - timedelta(hours=3):
         start = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
-        if start < now - timedelta(hours=3):
+        if start < now - timedelta(hours=3) and (hh, mm) != (0, 0):   # no time given: stays all day
             start = now.replace(second=0, microsecond=0)
     return start, note
 
@@ -1302,7 +1320,8 @@ def guess_category(text, default="Culture & Learning"):
 
 
 def make_event(source, key, title, start, url, *, venue="", category="Culture & Learning", region=None,
-               subtitle=None, more_dates=0, price=None, image=None, tix_id=None, unplaced_default=None):
+               subtitle=None, more_dates=0, price=None, image=None, tix_id=None, unplaced_default=None,
+               last_date=None):
     """One event in the shape the pages expect."""
     if region is None:
         region = region_from_text(venue)
@@ -1318,6 +1337,10 @@ def make_event(source, key, title, start, url, *, venue="", category="Culture & 
     }
     if tix_id:
         event["tix_id"] = tix_id
+    if isinstance(subtitle, DateRange):          # runs over several days: its date frame
+        event["date_from"], event["date_to"] = subtitle.first.isoformat(), subtitle.last.isoformat()
+    if last_date and more_dates:                 # repeat performances: the last date
+        event["last_date"] = last_date
     return event
 
 
@@ -1334,6 +1357,7 @@ def group_occurrences(items):
         key = (e["title"].lower(), e.get("venue", "").lower())
         if key in shows:
             shows[key]["more_dates"] += 1
+            shows[key]["last_date"] = start.date().isoformat()
         else:
             shows[key] = e
     return list(shows.values())
@@ -1676,7 +1700,7 @@ def scrape_grapevine(now, until):
         events.append(make_event(
             "Grapevine", "grapevine-" + url.rstrip("/").split("/")[-1], title, starts[0], url,
             venue=venue, region=region or region_from_text(venue) or CAPITAL, category=category,
-            more_dates=len(starts) - 1, image=image))
+            more_dates=len(starts) - 1, image=image, last_date=starts[-1].date().isoformat()))
     if fetched >= GRAPEVINE_MAX_PAGES:
         print(f"  Grapevine: read {fetched} event pages this run; the rest get their venue on later runs")
     return events
@@ -2026,6 +2050,22 @@ def load_extra_events(now, until):
             print(f"  extra-events.txt: skipped \"{fields['title']}\" (date must look like 2026-12-05, time like 19:30)")
             continue
         repeat = (fields.get("repeat") or "").lower()
+        # date + until (not weekly) = one event running over several days, e.g. a Christmas
+        # market. Without a time: line it's an all-day event. It shows on every day it runs.
+        span = None
+        if fields.get("until") and repeat != "weekly":
+            try:
+                span_to = datetime.strptime(fields["until"], "%Y-%m-%d").date()
+            except ValueError:
+                span_to = None
+            if span_to and span_to > first.date():
+                if not fields.get("time"):
+                    first = first.replace(hour=0, minute=0)
+                start, note = listing_start(first.date(), span_to, first.hour, first.minute, now)
+                if not start or start > until:
+                    continue
+                span = (first.date(), span_to, note)
+                first = start
         last = until
         if fields.get("until"):
             try:
@@ -2039,7 +2079,7 @@ def load_extra_events(now, until):
             while t + timedelta(days=7) <= last:
                 t += timedelta(days=7)
                 starts.append(t)
-        starts = [t for t in starts if now - timedelta(hours=3) <= t <= until and t <= last]
+        starts = [t for t in starts if (span or now - timedelta(hours=3) <= t) and t <= until and t <= last]
         if not starts:
             continue
         category = fields.get("category") or "Music & Arts"
@@ -2054,7 +2094,8 @@ def load_extra_events(now, until):
                 "id": f"extra-{slug}-{start.strftime('%Y%m%d')}",
                 "source": "Extra events",
                 "title": fields["title"],
-                "subtitle": fields.get("subtitle") or ("Every " + WEEKDAYS[start.weekday()].capitalize() if weekly else None),
+                "subtitle": fields.get("subtitle") or ("Every " + WEEKDAYS[start.weekday()].capitalize() if weekly
+                                                       else (str(span[2]) if span else None)),
                 "start": start.isoformat(),
                 "more_dates": 0,
                 "venue": venue,
@@ -2066,6 +2107,7 @@ def load_extra_events(now, until):
                 "region": fields.get("region") or region_from_text(venue) or region_from_club(fields["title"].split("–")[0]) or None,
                 "image": None,
                 "url": fields.get("link") or "",
+                **({"date_from": span[0].isoformat(), "date_to": span[1].isoformat()} if span else {}),
             })
     return events
 
