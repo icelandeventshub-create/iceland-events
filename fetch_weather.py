@@ -3,7 +3,8 @@
 Weather for the site, from Veðurstofa Íslands (vedur.is).
 
 Reads the station forecasts ("staðaspár") for towns around Iceland from vedur.is's XML
-service and writes them to docs/weather.json. It also works out which town's forecast fits
+service, and its northern lights forecast (activity 0-9 per evening, with the hours of
+darkness), and writes them to docs/weather.json. It also works out which town's forecast fits
 each event in docs/events.json (from the venue or town in the listing, otherwise the event's
 area), so the site can show the weather next to every event.
 
@@ -23,7 +24,8 @@ from pathlib import Path
 
 OUT = Path("docs/weather.json")
 EVENTS = Path("docs/events.json")
-XML_URL = "https://xmlweather.vedur.is/?op_w=xml&type=forec&lang=en&view=xml&ids={ids}"
+XML_URL = "https://xmlweather.vedur.is/?op_w=xml&type=forec&lang=en&view=xml&params=F;D;T;W;N&ids={ids}"
+AURORA_URL = "https://xmlweather.vedur.is/aurora?op=xml&lang=en&type=index"   # northern lights forecast
 USER_AGENT = "IcelandEventsHub/1.0 (+https://www.icelandeventshub.com)"
 BATCH = 8                  # stations per request
 PAUSE = 2                  # seconds between requests (be polite)
@@ -82,15 +84,16 @@ def kind(text):
 
 
 def number(el, tag):
-    v = el.findtext(tag)
+    v = "".join(ch for ch in (el.findtext(tag) or "") if ch.isdigit() or ch in "-.,")
     try:
-        return round(float((v or "").replace(",", ".")))
+        return round(float(v.replace(",", ".")))
     except ValueError:
         return None
 
 
 def fetch(ids):
-    """Station number -> {"name", "f": [[time, temperature, wind m/s, kind], ...]} for those with a forecast."""
+    """Station number -> {"name", "f": [[time, temperature, wind m/s, kind, cloud %], ...]} for those with a forecast.
+    Cloud cover is None when vedur.is doesn't give it; the site then judges it from the weather words."""
     found = {}
     for i in range(0, len(ids), BATCH):
         part = ids[i:i + BATCH]
@@ -109,11 +112,39 @@ def fetch(ids):
                 t = (f.findtext("ftime") or "").strip()
                 temp, wind = number(f, "T"), number(f, "F")
                 if len(t) >= 16 and temp is not None:
-                    rows.append([t[:10] + "T" + t[11:16], temp, wind if wind is not None else 0, kind(f.findtext("W"))])
+                    rows.append([t[:10] + "T" + t[11:16], temp, wind if wind is not None else 0, kind(f.findtext("W")), number(f, "N")])
             if st.get("valid", "1").strip() == "1" and rows:
                 found[sid] = {"name": (st.findtext("name") or "").strip(), "f": rows}
         time.sleep(PAUSE)
     return found
+
+
+def aurora():
+    """The northern lights forecast: [{date, activity 0-9, darkness, dawn, moon}] for the coming evenings."""
+    try:
+        req = urllib.request.Request(AURORA_URL, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            root = ET.fromstring(r.read())
+    except Exception as e:
+        print(f"  northern lights forecast failed ({e})")
+        return []
+    nights = []
+    for n in root.iter("night_data"):
+        d = (n.findtext("evening_date") or "").strip()
+        if len(d) == 8:                                   # older format: 26-12-21
+            d = "20" + d
+        try:
+            act = int((n.findtext("activity_forecast") or "").strip())
+        except ValueError:
+            continue
+        sun = n.find("sun")
+        moon = n.find("moon")
+        nights.append({"date": d[:10], "activity": act,
+                       "darkness": ((sun.findtext("darkness") if sun is not None else "") or "").strip()[:5],
+                       "dawn": ((sun.findtext("dawn") if sun is not None else "") or "").strip()[:5],
+                       "moon": (moon.findtext("age") if moon is not None else "") or ""})
+    print(f"vedur.is: northern lights forecast for {len(nights)} evenings")
+    return nights
 
 
 def main():
@@ -169,6 +200,7 @@ def main():
         "regions": regions,
         "picker": [[town_station[t], t] for t in PICKER if t in town_station],
         "events": event_station,
+        "aurora": aurora(),
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Wrote {OUT}: {len(keep)} towns, {len(event_station)} events matched to their own town")
     return 0
