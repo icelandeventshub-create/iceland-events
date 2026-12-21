@@ -26,7 +26,8 @@ concerts and other music events are listed (see filter_church_events).
 Events with blocked performers (Ingólfur Þórarinsson / Ingó Veðurguð) are never
 listed (see BLOCKED_PEOPLE).
 Events running over several days (markets, festivals) carry date_from / date_to, and
-repeat performances carry last_date, so the site can show their date frame.
+repeat performances carry last_date and dates (every date and time), so the site can show
+their date frame and list them on each day they are on.
 
 Run locally:   pip install -r requirements.txt && python scrape_events.py
 Runs daily via .github/workflows/update-events.yml
@@ -442,6 +443,7 @@ def scrape_tix(now, until):
             "start": dates[0].isoformat(),
             "more_dates": len(dates) - 1,
             "last_date": dates[-1].date().isoformat() if len(dates) > 1 else None,
+            "dates": date_list(dates),
             "venue": loc.get("name", "") if isinstance(loc, dict) else str(loc),
             "price_from": offers.get("price") if isinstance(offers, dict) else None,
             "currency": offers.get("priceCurrency", "ISK") if isinstance(offers, dict) else "ISK",
@@ -819,6 +821,7 @@ def scrape_hvirfill(now, until):
             "start": start.isoformat(),
             "more_dates": len(occurrences) - 1,
             "last_date": occurrences[-1][0].date().isoformat() if len(occurrences) > 1 else None,
+            "dates": date_list([o[0] for o in occurrences]),
             "venue": venue,
             "price_from": None,
             "currency": "ISK",
@@ -1042,6 +1045,7 @@ def scrape_kopavogur(now, until):
             "start": starts[0].isoformat(),
             "more_dates": len(starts) - 1,
             "last_date": starts[-1].date().isoformat() if len(starts) > 1 else None,
+            "dates": date_list(starts),
             "venue": venue or "Kópavogur",
             "price_from": int(price.group(1).replace(".", "")) if price else None,
             "currency": "ISK",
@@ -1143,10 +1147,13 @@ def scrape_idno(now, until):
             "region": CAPITAL, "image": None, "url": urljoin(IDNO_PROGRAM, a["href"]),
             "tix_id": tix.group(1) if tix else None})
         show["more_dates"] += 1
+        show.setdefault("dates", []).append(start)
         if start.isoformat() < show["start"]:
             show["start"] = start.isoformat()
         if start.date().isoformat() > (show.get("last_date") or ""):
             show["last_date"] = start.date().isoformat()
+    for show in shows.values():
+        show["dates"] = date_list(show.get("dates") or [])
     return list(shows.values())
 
 
@@ -1321,7 +1328,7 @@ def guess_category(text, default="Culture & Learning"):
 
 def make_event(source, key, title, start, url, *, venue="", category="Culture & Learning", region=None,
                subtitle=None, more_dates=0, price=None, image=None, tix_id=None, unplaced_default=None,
-               last_date=None):
+               last_date=None, dates=None):
     """One event in the shape the pages expect."""
     if region is None:
         region = region_from_text(venue)
@@ -1341,6 +1348,8 @@ def make_event(source, key, title, start, url, *, venue="", category="Culture & 
         event["date_from"], event["date_to"] = subtitle.first.isoformat(), subtitle.last.isoformat()
     if last_date and more_dates:                 # repeat performances: the last date
         event["last_date"] = last_date
+    if dates and len(dates) > 1:                 # ...and every date, so the site lists it on each
+        event["dates"] = date_list(dates)
     return event
 
 
@@ -1348,6 +1357,12 @@ def price_of(text):
     """'12.900 kr.' -> 12900 (lowest number that looks like a price), else None."""
     nums = [int(n.replace(".", "")) for n in re.findall(r"(\d{1,3}(?:\.\d{3})+|\d{3,6})\s*(?:kr|isk)", (text or "").lower())]
     return min(nums) if nums else None
+
+
+def date_list(starts):
+    """Every date and time of a repeat event (so the site can list it on each of them)."""
+    starts = sorted(set(starts))
+    return [t.isoformat() for t in starts] if len(starts) > 1 else None
 
 
 def group_occurrences(items):
@@ -1358,8 +1373,13 @@ def group_occurrences(items):
         if key in shows:
             shows[key]["more_dates"] += 1
             shows[key]["last_date"] = start.date().isoformat()
+            shows[key]["dates"].append(start.isoformat())
         else:
             shows[key] = e
+            e["dates"] = [start.isoformat()]
+    for e in shows.values():
+        if len(e["dates"]) < 2:
+            e.pop("dates")
     return list(shows.values())
 
 
@@ -1700,7 +1720,7 @@ def scrape_grapevine(now, until):
         events.append(make_event(
             "Grapevine", "grapevine-" + url.rstrip("/").split("/")[-1], title, starts[0], url,
             venue=venue, region=region or region_from_text(venue) or CAPITAL, category=category,
-            more_dates=len(starts) - 1, image=image, last_date=starts[-1].date().isoformat()))
+            more_dates=len(starts) - 1, image=image, last_date=starts[-1].date().isoformat(), dates=starts))
     if fetched >= GRAPEVINE_MAX_PAGES:
         print(f"  Grapevine: read {fetched} event pages this run; the rest get their venue on later runs")
     return events
