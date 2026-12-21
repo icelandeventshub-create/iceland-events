@@ -23,6 +23,8 @@ Every event gets a "region" (Reykjavík area, Reykjanes, West & Westfjords,
 North, East, South) for the Where filter.
 Church services, prayer meetings and Sunday school are left out; from churches only
 concerts and other music events are listed (see filter_church_events).
+Events with blocked performers (Ingólfur Þórarinsson / Ingó Veðurguð) are never
+listed (see BLOCKED_PEOPLE).
 
 Run locally:   pip install -r requirements.txt && python scrape_events.py
 Runs daily via .github/workflows/update-events.yml
@@ -2207,6 +2209,34 @@ def filter_church_events(events):
     return out
 
 
+# ---------------------------------------------------------------- blocked performers
+# Any event whose title, subtitle, venue or description mentions one of these is never
+# listed, from any source (extra-events.txt included). Checked after descriptions are
+# added, so an event is dropped even when the name only appears in its "about" text.
+#   Ingólfur Þórarinsson / Ingó / Veðurguðinn (all case forms: Ingólfs Þórarinssonar,
+#   Veðurguðirnir...). "Ingó" only matches as a whole word, so Ingólfstorg, Ingibjörg
+#   or Ingólfur Arnarson are not affected.
+# To block someone else, add their names with | between them.
+BLOCKED_PEOPLE = re.compile(
+    r"ingólf\w*\s+þórarins|ingolf\w*\s+(?:th|þ)orarins|"
+    r"veðurgu[ðd]|vedurgud|weather\s*god|"
+    r"(?<!\w)ingó(?:s)?(?!\w)",
+    re.I)
+
+
+def filter_blocked(events):
+    out, dropped = [], []
+    for e in events:
+        text = " ".join(str(e.get(k) or "") for k in ("title", "subtitle", "venue", "about"))
+        if BLOCKED_PEOPLE.search(text):
+            dropped.append(e.get("title", ""))
+            continue
+        out.append(e)
+    if dropped:
+        print(f"Left out (blocked performers): {len(dropped)}: " + "; ".join(dropped[:10]))
+    return out
+
+
 # ---------------------------------------------------------------- details (one-liner + picture)
 # Each event's own page is read once for its short description and sharing picture (the
 # same ones a link shows when shared on social media). What's found is remembered in
@@ -2400,7 +2430,7 @@ def main():
         all_events.extend(found)
 
     events = retag_comedy(retag_kids(filter_church_events(dedupe(all_events))))
-    events = add_details(events, now.date().isoformat())
+    events = filter_blocked(add_details(events, now.date().isoformat()))
     for e in events:
         e.pop("tix_id", None)
 
