@@ -1,0 +1,58 @@
+name: Update the happy hours
+
+on:
+  workflow_dispatch:          # "Run workflow" button
+  schedule:
+    - cron: "23 9 * * 1"      # every Monday morning
+  push:
+    branches: [main]
+    paths: [happyhour.txt]    # and whenever the list is edited
+
+permissions:
+  contents: write
+  pages: write             # lets it ask GitHub Pages to republish the website
+
+concurrency:
+  group: happyhour
+  cancel-in-progress: true
+
+jobs:
+  happyhour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Check each bar's own page
+        run: python fetch_happyhour.py
+
+      - name: Save
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/happyhour.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Update the happy hours"
+          # the events or picks update may have saved at the same moment: retry
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Publish the website (ask GitHub Pages to rebuild)
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Couldn't ask GitHub Pages to rebuild; it will update on the next save"
+        env:
+          GH_TOKEN: ${{ github.token }}
