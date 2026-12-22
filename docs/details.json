@@ -279,11 +279,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bokahillur_bokmenntir.avif",
   "checked": "2026-11-26"
  },
- "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-31": {
-  "about": "",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1795615002.png?v=1795669115",
-  "checked": "2026-11-26"
- },
  "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-72/": {
   "about": "Bókmenntaklúbburinn Hananú! hittist í Huldustofu á 3. hæð aðalsafns.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bokahillur_bokmenntir.avif",
@@ -408,11 +403,6 @@
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-11-30"
- },
- "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749": {
-  "about": "",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037382.png?v=1796108745",
-  "checked": "2026-12-01"
  },
  "https://www.west.is/is/thjonusta/vidburdir/bokaklubbur-barnanna": {
   "about": "Safnahús Borgarfjarðar býður upp á ýmsar gæðastundir í aðdraganda jólanna – vonandi eitthvað fyrir alla. Nú er komið að því að kíkja í bókaklúbb barnanna, sem verður þriðjudaginn 8. desember kl. 15:00 – 16:00:Hvaða bækur eru mest spennandi að mati barna í Borgarbyggð fyrir þessi jól ? Verið öll hj...",
@@ -604,11 +594,6 @@
   "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797383396",
   "checked": "2026-12-16"
  },
- "https://www.visitakureyri.is/en/whats-on/mak-1992": {
-  "about": "At this concert, we'll take you back to 1991 – the year that gave us some of the most influential, greatest and most unforgettable rock songs in music history.",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1795616128.png?v=1797384757",
-  "checked": "2026-12-16"
- },
  "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-77/": {
   "about": "Bókmenntaklúbburinn Hananú! hittist í Huldustofu á 3. hæð aðalsafns.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bokahillur_bokmenntir.avif",
@@ -794,11 +779,6 @@
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797673107",
   "checked": "2026-12-19"
  },
- "https://grapevine.is/event/santas-helpers/": {
-  "about": "A special area will be set aside in The Freeshop where you can drop off small toys that would make perfect little gifts from the Yule Lads to leave in children's shoes. Think jigsaw puzzles, PEZ dispensers, small toy cars, teddy bears or decorations to hang on the Christmas tree.",
-  "image": "https://grapevine.is/wp-content/uploads/2026/11/hjalparhellur_jo.fe2ac493.fill-1920x980-c100.format-jpeg-1200x630.webp",
-  "checked": "2026-12-21"
- },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaspilavist-neista-1": {
   "about": "Jólaspilavist Neista verður haldin í Höfðaborg, Hofsósi, mánudaginn 28. desember kl. 20. Okkar margrómaða kaffihlaðborð verður á sínum stað eftir spilin og pakkauppboðið skemmtilega. Aðgangseyrir kr. 3.000. Öll velkomin! P.s. Posi á staðnum.",
   "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797858840",
@@ -814,14 +794,34 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/12/Event_22787-1200x630.webp",
   "checked": "2026-12-21"
  },
- "https://www.visitreykjanes.is/is/ferdalagid/vidburdir/oasis-heidurstonleikar": {
-  "about": "Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir.",
-  "image": "https://www.visitreykjanes.is/static/calendar/images/lg/submit_1796218637.jpg?v=1797858619",
-  "checked": "2026-12-21"
- },
  "https://hafnarfjordur.is/vidburdur/planeta-skynjunarleikstund-2/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-12-21"
+ },
+ "https://www.reykjanesbaer.is/mannlif/vidburdir/valdimar-aramotatonleikar": {
+  "about": "",
+  "image": "https://www.reykjanesbaer.is/media/file/valdimar-aramotatonleikar.png",
+  "checked": "2026-12-22"
+ },
+ "https://www.mulathing.is/is/mannlif/vidburdir/aramotabrennur-i-mulathingi-2026": {
+  "about": "Áramótum verður venju samkvæmt fagnað með áramótabrennum í öllum kjörnum Múlaþings. Þar munu íbúar koma saman, gleðjast, taka jafnvel lagið og þakka fyrir árið sem er að kveðja. Tímasetningar áramótabrenna eru eftirfarandi: Borgarfjörður: Áramótabrenna við norðurenda flugbrautar kl. 20:30. Djúp...",
+  "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1797940553.jpg?v=1797940866",
+  "checked": "2026-12-22"
+ },
+ "https://mos.is/mannlif/vidburdir/the-joy-of-painting-and-teikning-pall-ivan-fra-eidum/": {
+  "about": "Listasalur Listasalur Mosfellsbæjar býður öll hjartanlega velkomin á opnun einkasýningar Páls Ivans frá Eiðum, The Joy of Painting (and teikning)…",
+  "image": "https://mos.is/wp-content/uploads/2026/12/2026_listasalur_pall_ivan.jpg",
+  "checked": "2026-12-22"
+ },
+ "https://menning.kopavogur.is/event/krassandi-krimmar-i-kopavogi/": {
+  "about": "Af hverju er svona mikil gróska í glæpasögum í Kópavogi?",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Krimmakvold.png",
+  "checked": "2026-12-22"
+ },
+ "https://www.reykjanesbaer.is/mannlif/vidburdir/nydonsk": {
+  "about": "",
+  "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
+  "checked": "2026-12-22"
  }
 }

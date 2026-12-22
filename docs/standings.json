@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:02:07.866763+00:00",
+ "generated_at": "2026-12-22T13:19:49.600956+00:00",
  "sports": {
   "Football": [
    {
@@ -576,12 +576,30 @@
      },
      {
       "team": "KR",
-      "played": 10,
+      "played": 11,
       "won": 8,
       "drawn": 0,
-      "lost": 2,
-      "diff": 27,
+      "lost": 3,
+      "diff": 18,
       "points": 16
+     },
+     {
+      "team": "Valur",
+      "played": 11,
+      "won": 7,
+      "drawn": 0,
+      "lost": 4,
+      "diff": 72,
+      "points": 14
+     },
+     {
+      "team": "Njarðvík",
+      "played": 11,
+      "won": 6,
+      "drawn": 0,
+      "lost": 5,
+      "diff": 84,
+      "points": 12
      },
      {
       "team": "Stjarnan",
@@ -593,48 +611,30 @@
       "points": 12
      },
      {
-      "team": "Valur",
-      "played": 10,
+      "team": "Tindastóll",
+      "played": 11,
       "won": 6,
       "drawn": 0,
-      "lost": 4,
-      "diff": 63,
+      "lost": 5,
+      "diff": 16,
       "points": 12
      },
      {
-      "team": "Tindastóll",
-      "played": 10,
-      "won": 5,
-      "drawn": 0,
-      "lost": 5,
-      "diff": -4,
-      "points": 10
-     },
-     {
-      "team": "Njarðvík",
-      "played": 10,
-      "won": 5,
-      "drawn": 0,
-      "lost": 5,
-      "diff": 72,
-      "points": 10
-     },
-     {
       "team": "Keflavík",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 0,
-      "lost": 8,
-      "diff": -68,
+      "lost": 9,
+      "diff": -80,
       "points": 4
      },
      {
       "team": "Fjölnir",
-      "played": 10,
+      "played": 11,
       "won": 1,
       "drawn": 0,
-      "lost": 9,
-      "diff": -282,
+      "lost": 10,
+      "diff": -302,
       "points": 2
      },
      {
