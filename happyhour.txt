@@ -1,0 +1,76 @@
+# HAPPY HOURS ON THE WEBSITE
+#
+# One line for each happy hour:
+#   Days | Time | Bar | Town | What's on offer | The bar's own page about it
+#
+# Days:   Every day,  Mon-Fri,  Sun-Thu,  Sat-Sun,  Wed
+# Offer:  separate the drinks with a semicolon. Leave it empty if the bar doesn't say.
+# To add a bar, add a line. To remove one, delete its line. A line starting with # is ignored.
+#
+# The page can be the bar's Instagram or Facebook. The robot isn't allowed to read those, so it
+# lists them in its report with a link, for you to look at yourself.
+#
+# Every Monday the robot opens each page and checks the time and the prices. If the bar has
+# changed its hours, the website follows the bar's page. If a price is gone from the page,
+# the website stops showing that price until you type in the new one here.
+
+# ---- Reykjavík
+Every day | 12:00-21:00 | The Dubliner | Reykjavík | | https://dubliner.is/
+Every day | 12:00-21:00 | Litli Dubliner | Reykjavík | | https://dubliner.is/
+Every day | 12:00-19:00 | The Irishman Pub | Reykjavík | Beer from 1,100 kr; Wine from 1,100 kr; Prosecco 1,300 kr | https://www.theirishmanpub.is/
+Every day | 14:00-19:35 | Veður | Reykjavík | Beer from 1,050 kr; Wine from 1,200 kr | https://www.vedurbarinn.is/
+Every day | 19:00-21:00 | Veður | Reykjavík | Cocktails 2,300 kr | https://www.vedurbarinn.is/
+Every day | 15:00-20:00 | Kaffibarinn | Reykjavík | Beer from 1,050 kr | https://www.kaffibarinn.is/
+Every day | 15:00-23:00 | Kaffibarinn | Reykjavík | Cocktails from 2,300 kr | https://www.kaffibarinn.is/
+Every day | 15:00-20:00 | Kántrýbarinn | Reykjavík | Beer from 990 kr; Wine 1,090 kr; Cocktails from 1,990 kr | https://kantrybar.is/
+Every day | 00:00-02:00 | Kántrýbarinn | Reykjavík | Beer from 990 kr; Wine 1,090 kr; Cocktails from 1,990 kr | https://kantrybar.is/
+Every day | 15:00-18:00 | Sæta svínið | Reykjavík | Beer from 1,190 kr; Wine 1,290 kr; Cocktails 1,990 kr | https://saetasvinid.is/en/
+Every day | 15:00-17:00 | Fjallkonan | Reykjavík | Beer from 1,190 kr; Wine 1,390 kr; Sparkling wine 990 kr; Cocktails 1,990 kr | https://fjallkona.is/
+Every day | 15:00-18:00 | Grandi | Reykjavík | Beer from 1,100 kr; Wine 1,400 kr; Sparkling wine 1,400 kr | https://www.grandireykjavik.com/en/happyhour-1
+Every day | 15:00-18:00 | Eiriksson Brasserie | Reykjavík | Beer; Wine; Sparkling wine | https://brasserie.is/barinn/
+Every day | 15:00-18:00 | Bastard Brew & Food | Reykjavík | | https://www.bastard.is/en
+Every day | 15:00-18:00 | Jörgensen Kitchen & Bar | Reykjavík | | https://www.centerhotels.com/en/jorgensen-food
+Every day | 16:00-18:00 | Geiri Smart | Reykjavík | Beer 1,000 kr; Wine 1,290 kr; Prosecco 1,290 kr; Selected cocktails 1,990 kr | https://www.geirismart.is/en-gb/happy-hour
+Every day | 21:30-22:30 | Geiri Smart | Reykjavík | Beer 1,000 kr; Wine 1,290 kr; Prosecco 1,290 kr; Selected cocktails 1,990 kr | https://www.geirismart.is/en-gb/happy-hour
+Every day | 16:00-18:00 | SKÝ Lounge & Bar | Reykjavík | Beer; Wine | https://www.dineout.is/en/sky
+Sun-Thu | 20:00-23:00 | SKÝ Lounge & Bar | Reykjavík | | https://www.dineout.is/en/sky
+Fri-Sat | 20:00-00:00 | SKÝ Lounge & Bar | Reykjavík | | https://www.dineout.is/en/sky
+Every day | 16:00-18:00 | The Laundromat Café | Reykjavík | Beer 1,199 kr; Wine 1,199 kr; Sparkling wine 1,199 kr | https://www.thelaundromatcafe.is/happyhour
+Every day | 16:00-18:00 | Fröken Reykjavík | Reykjavík | Champagne | https://www.frokenrvk.is/
+Every day | 16:00-18:00 | Slippbarinn | Reykjavík | Beer from 990 kr | https://www.slippbarinn.is/en
+Every day | 16:00-19:00 | Lebowski Bar | Reykjavík | Beer; Wine | https://www.lebowskibar.is/en
+Sun-Thu | 22:00-01:00 | Lebowski Bar | Reykjavík | Beer 1,200 kr; Mulled wine 2,000 kr; White Rudolf cocktail 2,000 kr | https://www.lebowskibar.is/en
+Every day | 16:00-19:00 | The English Pub | Reykjavík | Beer; Wine | https://www.enskibarinn.is/en
+Every day | 16:00-19:00 | American Bar | Reykjavík | | https://www.ferdalag.is/en/food/pubs-clubs
+Every day | 16:00-19:00 | Jungle Cocktail Bar | Reykjavík | Beer 1,200 kr; Wine 1,200 kr; Cocktails 2,400 kr | https://jungle.is/
+Every day | 16:00-19:00 | RVK Brewing Austurvöllur | Reykjavík | | https://www.rvkbrewing.com/
+Every day | 16:00-19:00 | Uppi | Reykjavík | | https://www.uppi.is/
+Sun-Thu | 17:00-18:00 | Sushi Social | Reykjavík | | https://www.dineout.is/sushisocial?lng=is
+Every day | 12:00-19:00 | Dillon | Reykjavík | Beer 1,100 kr | https://www.dillon.is/ https://www.dillon.is/drinks
+Sun-Mon | 18:00-20:00 | Röntgen | Reykjavík | Beer from 1,000 kr; Wine from 1,200 kr; Spritz 1,800 kr; Gin & tonic 1,800 kr | https://rontgenbar.is/
+Tue-Sat | 16:00-20:00 | Röntgen | Reykjavík | Beer from 1,000 kr; Wine from 1,200 kr; Spritz 1,800 kr; Gin & tonic 1,800 kr | https://rontgenbar.is/
+Every day | 16:00-19:00 | Bingo Drinkery | Reykjavík | Beer; Wine; Cocktails | https://www.bingobar.is/en
+Every day | 16:00-19:00 | Tipsý | Reykjavík | 50% off Tipsý cocktails | https://tipsybar.is/en/tipsy-english/
+Every day | 15:00-18:00 | Satt | Reykjavík | | https://www.sattrestaurant.com/en-gb/happy-hour
+Every day | 12:00-18:00 | Hús Máls og Menningar | Reykjavík | | https://www.instagram.com/husmalsogmenningar/
+Every day | 15:00-19:00 | Loft Hostel | Reykjavík | | https://www.facebook.com/LoftHostel/
+
+# ---- Akureyri
+Every day | 16:00-18:00 | Múlaberg | Akureyri | Beer from 1,000 kr; Wine 1,200 kr; Prosecco 1,200 kr; Cocktails from 1,990 kr | https://www.mulaberg.is/en/happyhour
+Every day | 16:00-18:00 | Strikið | Akureyri | Cocktails 1,990 kr; Gin & tonic 1,500 kr | https://strikid.is/en/happy-hour-2/
+Every day | 16:00-18:00 | Aurora | Akureyri | | https://www.aurorarestaurant.is/
+
+# ---- Around the country
+Every day | 16:00-18:00 | Lyng | Egilsstaðir | | https://www.lyngrestaurant.is/
+Every day | 21:00-22:00 | Lyng | Egilsstaðir | | https://www.lyngrestaurant.is/
+Every day | 16:00-18:00 | Salt Café & Bistro | Egilsstaðir | | https://www.east.is/is/samfelog/mulathing/egilsstadir/veitingastadir
+Every day | 16:00-19:00 | Hótel Valaskjálf | Egilsstaðir | | https://www.ferdalag.is/is/gisting/utaf-fyrir-thig/hotel
+Every day | 14:00-17:00 | Fröken Selfoss | Selfoss | | https://www.frokenselfoss.is/en
+Wed-Fri | 16:00-18:00 | Tryggvaskáli | Selfoss | | https://www.dineout.is/tryggvaskali?lng=en
+Sat-Sun | 11:30-18:00 | Tryggvaskáli | Selfoss | | https://www.dineout.is/tryggvaskali?lng=en
+Every day | 15:00-19:00 | LiBRARY bistro/bar | Keflavík | Beer; Wine; Cocktails | https://www.visitreykjanes.is/en/service/library-bistro-bar
+Every day | 16:00-17:00 | Hótel Vesturland | Borgarnes | | https://www.hotelvesturland.is/
+Every day | 16:00-18:00 | Logn | Ísafjörður | | https://www.visiticeland.com/things-to-do/dining/restaurants/3/
+Every day | 16:00-18:00 | Hótel Vík í Mýrdal | Vík | Selected beers; Selected wines; Selected cocktails | https://www.stayinvik.is/menus
+Every day | 16:00-18:00 | Hótel Kría | Vík | | https://www.ferdalag.is/is/veitingar/barir-og-skemmtistadir
+Every day | 16:00-18:00 | Hótel Grímsborgir | Grímsnes | | https://www.keahotels.is/is/hotel-grimsborgir
