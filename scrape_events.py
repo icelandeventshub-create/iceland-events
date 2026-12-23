@@ -166,6 +166,8 @@ ACCUMULATE_SOURCES = {"Vísir"}
 session = requests.Session()
 session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en"})
 _robots = {}
+PROBLEMS = []        # pages that couldn't be read this time; saved in events.json under "report"
+GONE = set()         # pages that answered "not found"
 
 
 def allowed(url):
@@ -173,9 +175,15 @@ def allowed(url):
     host = "{0.scheme}://{0.netloc}".format(urlparse(url))
     if host not in _robots:
         rp = robotparser.RobotFileParser(host + "/robots.txt")
-        try:
-            rp.read()
-        except Exception:
+        try:                                   # asked for under our own name, like every other page
+            a = session.get(host + "/robots.txt", timeout=30)
+            if a.status_code in (401, 403):
+                rp.disallow_all = True
+            elif a.status_code == 200:
+                rp.parse(a.text.splitlines())
+            else:
+                rp = None                      # no rules published
+        except requests.RequestException:
             rp = None
         _robots[host] = rp
     rp = _robots[host]
@@ -208,6 +216,7 @@ def get(url, data=None):
     """GET a page (or POST `data` to it) and return its text, or None."""
     if not allowed(url):
         print(f"  skipped (robots.txt): {url}")
+        PROBLEMS.append(f"not allowed: {url}")
         return None
     time.sleep(crawl_delay(url))
     for attempt, wait in enumerate((5, 20, None), 1):   # up to 3 tries for flaky connections
@@ -220,6 +229,10 @@ def get(url, data=None):
         except requests.RequestException as e:
             if wait is None or (getattr(e, "response", None) is not None and 400 <= e.response.status_code < 429):
                 print(f"  failed: {url} ({e})")
+                status = getattr(getattr(e, "response", None), "status_code", None)
+                if status in (404, 410):
+                    GONE.add(url)
+                PROBLEMS.append(f"{status or type(e).__name__}: {url}")
                 return None
             print(f"  retrying in {wait}s (attempt {attempt} failed: {e})")
             time.sleep(wait)
@@ -405,7 +418,25 @@ def tix_event_links():
             m = re.search(r"/event/(\d+)", a["href"])
             if m and m.group(1) not in links:
                 links[m.group(1)] = (urljoin(page_url, a["href"]), TIX_CATEGORIES[label])
+
+    # Some shows are only on Tix's front page, and some drop off its pages while still on sale.
+    skip = set()
+    for a in soup.find_all("a", href=True):        # courses, matches and gift cards aren't for this list
+        if a.get_text(strip=True) in TIX_SKIP:
+            page = get(urljoin(TIX_HOME, a["href"]))
+            skip.update(re.findall(r"/event/(\d+)", page or ""))
+            TIX_SKIP.discard(a.get_text(strip=True))
+    more = [urljoin(TIX_HOME, a["href"]) for a in soup.find_all("a", href=re.compile(r"/event/\d+/"))]
+    more += [e["url"] for e in PREVIOUS_BY_URL.values() if e.get("source") == "Tix.is"] + TIX_ALSO
+    for url in more:
+        m = re.search(r"/event/(\d+)", url)
+        if m and m.group(1) not in links and m.group(1) not in skip:
+            links[m.group(1)] = (url, (PREVIOUS_BY_URL.get(url) or {}).get("category"))
     return links
+
+
+TIX_SKIP = {"Sports", "Courses", "Services", "Giftcards"}
+TIX_ALSO = ["https://tix.is/en/event/22753/grisk-tonlistarveisla"]     # on sale, but not on any of Tix's lists
 
 
 TIX_LABELS = {"sold out": "sold", "uppselt": "sold", "few left": "few", "few tickets left": "few", "örfá sæti": "few", "fáir miðar": "few"}
@@ -450,6 +481,9 @@ def scrape_tix(now, until):
     for event_id, (url, category) in list(links.items())[:MAX_TIX_EVENT_PAGES]:
         html = get(url)
         if not html:
+            old = PREVIOUS_BY_URL.get(url)         # couldn't be read just now: keep what we had
+            if old and url not in GONE and (parse_dt(old.get("last_date") or "") or parse_dt(old["start"])) >= now:
+                events.append(old)
             continue
         objs, soup = find_ld_events(html)
         shows = tix_shows(soup, event_id, now)
@@ -472,6 +506,8 @@ def scrape_tix(now, until):
         about = BeautifulSoup(first.get("description") or meta(soup, "og:description")
                               or meta(soup, "description") or "", "html.parser").get_text(" ")[:600]
         name = (first.get("name") or meta(soup, "og:title") or "")
+        if not category:                           # only on the front page: Tix gives no category there
+            category = guess_category(f"{name} {about}", "Arts & Theatre")
         if category not in ("Family", "Music") and re.search(COMEDY_WORDS, f"{name} {about}", re.I):
             category = "Comedy"        # Tix files stand-up under Theater
         events.append({
@@ -1331,6 +1367,8 @@ def listing_start(first, last, hh, mm, now):
     several days. None when it is over, or is a long exhibition that has already opened."""
     start = datetime(first.year, first.month, first.day, hh, mm, tzinfo=UTC)
     if not last or last <= first:
+        if (hh, mm) == (0, 0) and first == now.date():         # today, time not known (yet): listed all day
+            return start, None
         return (start, None) if start >= now - timedelta(hours=3) else (None, None)
     end = datetime(last.year, last.month, last.day, 23, 59, tzinfo=UTC)
     if end < now:
@@ -2605,7 +2643,8 @@ def main():
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(json.dumps(
-        {"generated_at": now.isoformat(), "count": len(events), "events": events},
+        {"generated_at": now.isoformat(), "count": len(events),
+         "report": {"found": {k: len(v) for k, v in results.items()}, "problems": PROBLEMS[:60]}, "events": events},
         ensure_ascii=False, indent=2))
     print(f"Wrote {len(events)} events to {OUTPUT_FILE}")
 
