@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "bars": [
   {
    "days": [
@@ -17,7 +17,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://dubliner.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -35,7 +35,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://dubliner.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -57,7 +57,7 @@
     "Prosecco 1,300 kr"
    ],
    "url": "https://www.theirishmanpub.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -78,7 +78,7 @@
     "Wine from 1,200 kr"
    ],
    "url": "https://www.vedurbarinn.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -98,7 +98,7 @@
     "Cocktails 2,300 kr"
    ],
    "url": "https://www.vedurbarinn.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -135,10 +135,10 @@
    "name": "Kaffibarinn",
    "town": "Reykjavík",
    "offer": [
-    "Cocktails from 2,300 kr"
+    "Cocktails"
    ],
    "url": "https://www.kaffibarinn.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -204,7 +204,7 @@
     "Cocktails 1,990 kr"
    ],
    "url": "https://saetasvinid.is/en/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -227,7 +227,7 @@
     "Cocktails 1,990 kr"
    ],
    "url": "https://fjallkona.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -249,7 +249,7 @@
     "Sparkling wine 1,400 kr"
    ],
    "url": "https://www.grandireykjavik.com/en/happyhour-1",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -271,7 +271,7 @@
     "Sparkling wine"
    ],
    "url": "https://brasserie.is/barinn/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -289,7 +289,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.bastard.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -307,7 +307,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.centerhotels.com/en/jorgensen-food",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -330,7 +330,7 @@
     "Selected cocktails 1,990 kr"
    ],
    "url": "https://www.geirismart.is/en-gb/happy-hour",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -353,7 +353,7 @@
     "Selected cocktails 1,990 kr"
    ],
    "url": "https://www.geirismart.is/en-gb/happy-hour",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -374,7 +374,7 @@
     "Wine"
    ],
    "url": "https://www.dineout.is/en/sky",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -390,7 +390,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.dineout.is/en/sky",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -425,7 +425,7 @@
     "Sparkling wine 1,199 kr"
    ],
    "url": "https://www.thelaundromatcafe.is/happyhour",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -445,7 +445,7 @@
     "Champagne"
    ],
    "url": "https://www.frokenrvk.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -465,7 +465,7 @@
     "Beer from 990 kr"
    ],
    "url": "https://www.slippbarinn.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -486,7 +486,7 @@
     "Wine"
    ],
    "url": "https://www.lebowskibar.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -527,7 +527,7 @@
     "Wine"
    ],
    "url": "https://www.enskibarinn.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -545,7 +545,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.ferdalag.is/en/food/pubs-clubs",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -567,7 +567,7 @@
     "Cocktails 2,400 kr"
    ],
    "url": "https://jungle.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -585,7 +585,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.rvkbrewing.com/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -603,7 +603,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.uppi.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -639,7 +639,7 @@
     "Beer 1,100 kr"
    ],
    "url": "https://www.dillon.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -700,7 +700,7 @@
     "Cocktails"
    ],
    "url": "https://www.bingobar.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -720,7 +720,7 @@
     "50% off Tipsý cocktails"
    ],
    "url": "https://tipsybar.is/en/tipsy-english/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -738,7 +738,7 @@
    "town": "Reykjavík",
    "offer": [],
    "url": "https://www.sattrestaurant.com/en-gb/happy-hour",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -797,7 +797,7 @@
     "Cocktails from 1,990 kr"
    ],
    "url": "https://www.mulaberg.is/en/happyhour",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -818,7 +818,7 @@
     "Gin & tonic 1,500 kr"
    ],
    "url": "https://strikid.is/en/happy-hour-2/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -836,7 +836,7 @@
    "town": "Akureyri",
    "offer": [],
    "url": "https://www.aurorarestaurant.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -854,7 +854,7 @@
    "town": "Egilsstaðir",
    "offer": [],
    "url": "https://www.lyngrestaurant.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -872,7 +872,7 @@
    "town": "Egilsstaðir",
    "offer": [],
    "url": "https://www.lyngrestaurant.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -908,7 +908,7 @@
    "town": "Egilsstaðir",
    "offer": [],
    "url": "https://www.ferdalag.is/is/gisting/utaf-fyrir-thig/hotel",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -926,7 +926,7 @@
    "town": "Selfoss",
    "offer": [],
    "url": "https://www.frokenselfoss.is/en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -940,7 +940,7 @@
    "town": "Selfoss",
    "offer": [],
    "url": "https://www.dineout.is/tryggvaskali?lng=en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -953,7 +953,7 @@
    "town": "Selfoss",
    "offer": [],
    "url": "https://www.dineout.is/tryggvaskali?lng=en",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -975,7 +975,7 @@
     "Cocktails"
    ],
    "url": "https://www.visitreykjanes.is/en/service/library-bistro-bar",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -993,7 +993,7 @@
    "town": "Borgarnes",
    "offer": [],
    "url": "https://www.hotelvesturland.is/",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -1033,7 +1033,7 @@
     "Selected cocktails"
    ],
    "url": "https://www.stayinvik.is/menus",
-   "checked": false
+   "checked": true
   },
   {
    "days": [
@@ -1069,7 +1069,7 @@
    "town": "Grímsnes",
    "offer": [],
    "url": "https://www.keahotels.is/is/hotel-grimsborgir",
-   "checked": false
+   "checked": true
   }
  ]
 }
