@@ -429,11 +429,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/dog-g418ae9ac2_1920.avif",
   "checked": "2026-12-05"
  },
- "https://grapevine.is/event/harpa-guided-tour-2026/": {
-  "about": "An unforgettable excursion in Harpa. Harpa's guides will go over the design, Ólaf Elíasson's unique glass facade and everything else that makes Harpa the unique building it is.",
-  "image": "https://grapevine.is/wp-content/uploads/2026/08/Event_19354-1200x630.webp",
-  "checked": "2026-12-06"
- },
  "https://www.reykjanesbaer.is/mannlif/vidburdir/pink-floyd-60-ara-afmaelistonleikar": {
   "about": "Pink Floyd í allri sinni dýrð – nú í meiri nálægð við áhorfendur!",
   "image": "https://www.reykjanesbaer.is/media/file/pink-floyd-60-ara-afmaelistonleikar.png",
@@ -1015,10 +1010,6 @@
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1017/1024/3904a609-4ddd-4e36-bbb1-ec1b27f93e94.jpg",
   "checked": "2026-12-23"
  },
- "https://checkout.tix.is/en/buyingflow/tickets/21721/116747/": {
-  "failed": true,
-  "checked": "2026-12-23"
- },
  "https://bioparadis.is/mynd/1023_the-green-mile/": {
   "about": "Kraftaverk. Dauðadómur. Tom Hanks. Og ekki eitt þurrt auga í salnum. Paul Edgecomb hefur upplifað ýmislegt á dauðadeildinni - en þegar mildur risi verður á vegi hans breytist allt. THE GREEN MILE er þriggja tíma tilfinningalegur rússibani sem á einfaldlega heima á hvíta tjaldinu. Gríptu poppið. Taktu með þér vasaklút.…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1023/1024/6293ddf3-b1b8-4f27-ab10-e79ef098950a.jpg",
@@ -1064,6 +1055,16 @@
  },
  "https://checkout.tix.is/en/buyingflow/tickets/21651/116613/": {
   "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://www.icelandeventshub.com/new-year": {
+  "about": "",
+  "image": "",
+  "checked": "2026-12-23"
+ },
+ "https://grapevine.is/event/camera-insularis/": {
+  "about": "Volcanoes, fishmeal factories, black sands, music, geothermal power plants, medieval literature, and pickled ram’s testicles—Iceland is known for many wonders, but until now, experimental cinema has not been counted among them. That is about to change. The National Gallery of Iceland and the National Film Archive of…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/kh7h11Y05ye_1ic6_Untitleddesign-14-.webp",
   "checked": "2026-12-23"
  }
 }
