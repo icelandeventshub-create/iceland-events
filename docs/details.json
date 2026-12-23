@@ -299,11 +299,6 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/048b5cfe6641e27dd75a9e198bf92097ddb9556f-2084x1251.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-27"
  },
- "https://grapevine.is/event/mulholland-drive-christmas-party-screening/": {
-  "about": "Join us for David Lynch’s hypnotic, seductive and haunting masterpiece, where dreams turn into nightmares and nothing is quite as it seems. One of the most acclaimed films of the 21st century – an unforgettable cinematic experience best enjoyed on the big screen! Boxing day, December 26 at 9 PM – See you at Bíó…",
-  "image": "https://grapevine.is/wp-content/uploads/2026/11/mulholland-drive-christmas-party-screening-1.webp",
-  "checked": "2026-11-28"
- },
  "https://menning.kopavogur.is/event/sogufelag-kopavogs-myndgreining-17/": {
   "about": "Þekkirðu ljósmyndina?Myndgreining með Símoni Hjalta Sverrissyni.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2025/01/sogufelag-myndgreining.avif",
@@ -452,11 +447,6 @@
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/gamlarshlaup-2026": {
   "about": "Hið árlega Gamlárshlaup á Sauðárkróki hefst við íþróttahúsið kl. 12:30 á Gamlársdag.",
   "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796728937.png?v=1796749411",
-  "checked": "2026-12-08"
- },
- "https://grapevine.is/event/the-lord-of-the-rings-new-years-marathon/": {
-  "about": "Join us for the Lord of the Rings Trilogy New Years Marathon on January 2nd 2027 at Bíó Paradís! A cosy Christmas and New Years atmosphere in our café & cinema bar, there will be intermissions during each movie and possible to buy drinks and pizza slices between shows. You can buy a Marathon-Pass for all 3 screenings…",
-  "image": "https://grapevine.is/wp-content/uploads/2026/12/the-lord-of-the-rings-new-years-marathon-1.webp",
   "checked": "2026-12-08"
  },
  "https://menning.kopavogur.is/event/hinseginleikinn/": {
@@ -754,11 +744,6 @@
   "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
   "checked": "2026-12-22"
  },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/skotuhladbord-a-sauda": {
-  "about": "Skötuhlaðborð á Sauðá á Þorláksmessu frá kl. 11:30-13:30Forréttir:Síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauðAðalréttir: Skata, tindabikkja, saltfiskur, hamsar og hnoðmörEftirréttir:Kaffi, smákökur og konfekt6.990 kr. ...",
-  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796227725.png?v=1798017359",
-  "checked": "2026-12-23"
- },
  "https://menning.kopavogur.is/event/leslyndi-satu-ramo/": {
   "about": "Gestur Leslyndis í janúar er glæpasagnahöfundurinn Satu Rämö. Satu fæddist í Finnlandi árið 1980 en hefur búið á Íslandi um árabil og þar af undanfarin ár á",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/mynd-1024x683.jpg",
@@ -767,11 +752,6 @@
  "https://www.visitakureyri.is/en/whats-on/skilabodaskjodan-heimsaekir-sogustund": {
   "about": "Would you like to meet Maddamamma and Dreitill the forest dwarf?Maddamamma and Dreitill the forest dwarf are traveling from the Fairytale Forest to read from Skilaboðaskjóðan at Amtsbókasafnið on Thursday, January 7th, at 16:30.We look forward to sharing a magical time with you. Everyone is warmly w...",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797936444.png?v=1798019018",
-  "checked": "2026-12-23"
- },
- "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
-  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
   "checked": "2026-12-23"
  },
  "https://www.visitakureyri.is/en/whats-on/foreldrafraedslumorgunn-2": {
@@ -787,6 +767,303 @@
  "https://www.visitreykjanes.is/is/ferdalagid/vidburdir/oasis-heidurstonleikar": {
   "about": "Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir.",
   "image": "https://www.visitreykjanes.is/static/calendar/images/lg/submit_1796218637.jpg?v=1798017162",
+  "checked": "2026-12-23"
+ },
+ "https://www.arborg.is/vidburdadagatal/jolatrjaasala-a-snaefoksstodum-i-grimsnesi-1": {
+  "about": "Skemmtileg samverustund fjölskyldunnar, markaður í skemmunni þar sem ýmislegt handverk er til sölu og í boði eru kakó og lummur.",
+  "image": "https://www.arborg.is/media/jol-i-arborg/share/_jol-i-arborg-2026-30-x-20-cm-4-.png",
+  "checked": "2026-12-23"
+ },
+ "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/fersk-skata-a-lyst": {
+  "about": "Þorláksmessuskata á LYST 🎄 Njóttu notalegrar stundar í Lystigarðinum á Akureyri á Þorláksmessu! Í hádeginu verður boðið upp á ferska skötu á LYST. Skatan er ekki kæst og því tilvalinn kostur fyrir þau sem vilja njóta þessarar jólahefðar án skötulyktarinnar. Venjulegur matseðill verður einnig í bo...",
+  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498756.jpg?v=1798023111",
+  "checked": "2026-12-23"
+ },
+ "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/skotuhladbord-a-sauda": {
+  "about": "Á Þorláksmessu verður boðið upp á veglegt skötuhlaðborð á Sauðá á Sauðárkróki þar sem íslenskar jólahefðir verða í fyrirrúmi. Á hlaðborðinu verður meðal annars síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauð í forrétt. Í aðalrétt verður skata, tindabikkja, saltfiskur, hamsar og hnoðmö...",
+  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498913.png?v=1798023111",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/922_f-urlandi-fatherland-/": {
+  "about": "Nýjasta mynd Óskarsverðlaunaleikstjórans Paweł Pawlikowski (Cold War, Ida), með Söndru Hüller og Hanns Zischler í aðalhlutverkum. Árið er 1949 og Nóbelsverðlaunahafinn Thomas Mann snýr aftur til Þýskalands eftir áralanga útlegð með dóttur sinni Eriku. Saman ferðast þau um um stríðshrjáð land, frá Frankfurt í vestri…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/922/1024/9dd5914d-aaa4-413e-9e04-8f4566433609.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1088_ink/": {
+  "about": "Hneyksli, valdabarátta og ósvífin blaðamennska! Árið 1969 taka Rupert Murdoch og ritstjórinn Larry Lamb yfir breska dagblaðið The Sun og breyta fjölmiðlaheiminum til frambúðar. Mögnuð stórmynd frá Óskarsverðlaunaleikstjóranum Danny Boyle (Trainspotting, Slumdog Millionaire) með Guy Pearce, Jack O’Connell og Claire Foy…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1088/1024/086e60a3-afb3-40f4-ba8d-cbef3ee755e5.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1089_wildwood/": {
+  "about": "Þegar krákuger rænir litla bróður Prue heldur hún inn í dularfullan skóg þar sem talandi dýr, göldróttar verur og óvæntar hættur leynast við hvert fótmál. Sjónræn veisla frá hinu rómaða teiknimyndaveri LAIKA (Coraline) og stórbrotið ævintýri þar sem töfrar og stórkostlegt handverk fara saman! English From the creators…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1089/1024/99e194cc-3977-480a-b32d-fb124ae77ab1.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/946_biturleg-j-l-amarga-navidad-/": {
+  "about": "Kvikmyndaleikstjóri fær kvíðakast, pakkar í tösku og flýr til Kanaríeyja - þar sem ný kvikmynd bíður að sjálfsögðu handan við hornið. Litrík, gáskafull og dásamlega sjálfsmeðvituð saga um sköpunarkraft, krísur og ruglið sem fylgir því að gera bíó. Almodóvar eins og við elskum hann! English Master filmmaker Pedro…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/946/1024/c370df24-b9fa-4058-a345-fe1d91833e37.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/902_fj-r-ur-fjord-/": {
+  "about": "Nýjasta mynd Cristian Mungiu (4 mánuðir, 3 vikur og 2 dagar) með Renate Reinsve (The Worst Person in the World, Sentimental Value) og Sebastian Stan (The Apprentice, Captain America) í aðalhlutverkum. Rúmensk-norsk fjölskylda flytur til afskekkts þorps við norskan fjörð í leit að nýju upphafi. Þegar dóttir þeirra…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/902/1024/70de4531-f82c-4d59-85d2-6d100159949d.webp",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/914_-stk-r-the-beloved-/": {
+  "about": "Óskarsverðlaunahafinn Javier Bardem fer með hlutverk kvikmyndaleikstjóra sem býður dóttur sinni að leika í nýjustu mynd sinni. Á tökustað tekur við náin samvera sem rifjar upp gömul sár. 'Javier Bardem turns in a career-scariest performance ' - The Guardian English The acclaimed film director Esteban Martínez (Javier…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/914/1024/a907b247-b740-440e-a91f-0bf17c8e1834.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/851_parad-s/": {
+  "about": "Dönsk fjölskylda nýtur lífsins í fríi í sannkallaðri orlofsparadís. En utan við hótelið þeirra blasir önnur veröld við, flóttamannastraumur fólks og átakanlegur veruleiki. En kvöld eitt þegar þau eru nýlega komin keyra þau óvart á ókunnan mann. Þá breytist allt ... Myndin hlaut Dragon-verðlaunin árið 2026, á…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/851/1024/757adcb0-992e-4ca3-82a7-6538c23803bd.webp",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1090_hotel-amor/": {
+  "about": "Þegar hótelið þar sem Catarina hefur helgað sig starfi sínu skiptir um eigendur reynir fyrir alvöru á stjórnunarhæfileika hennar. Hún þarf að halda óstýrilátu starfsfólki í skefjum, sinna sérvitringum í hópi hótelgesta og horfast í augu við drauga fortíðarinnar þegar gamall vinur birtist óvænt. English When the hotel…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1090/1024/49d6c9da-ac83-4743-9899-23e9616841a2.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1035_allt-fyrir-stina-la-bola-negra-/": {
+  "about": "Örlög þriggja manna fléttast saman í djörfu og kynþokkafullu kvikmyndaverki þvert á kynslóðir þar sem mörkin milli ástar, girndar og skammar verða sífellt óljósari. Óskarsframlag Spánar þar sem Penélope Cruz og Glenn Close fara með hlutverk, en myndin hlaut verðlaun fyrir bestu leikstjórn á kvikmyndahátíðinni Cannes.…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1035/1024/fc8560aa-cb7b-491d-aeba-08ea6919d6af.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1062_wild-horse-nine/": {
+  "about": "CIA-fulltrúarnir Chris og Lee takast á við verkefni sem á að sanna að þeir séu traustsins verðir, í höfuðborg Chile, Santiago, og á Páskaeyju árið 1973. Kolsvört spennukómedía frá Martin McDonagh (In Bruges, The Banshees of Inisherin) þar sem ekkert er eins og það sýnist. English CIA agents Chris and Lee face a…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1062/1024/1232e42c-b311-4635-a6f2-f83151f82292.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/977_fuglar-og-menn-/": {
+  "about": "Í Loðmundarfirði er sérstætt bæjarfélag í umsjá hjónanna Ólafs og Jóhönnu. Bæjarbúar eru æðarfuglar sem leggja í langt ferðalag til þess eins að ala upp afkvæmi sín í þessari öruggu náttúruparadís. Það skiptast á skin og skúrir í lífi fuglanna en samlífið með hjónunum er einstakt fyrir alla aðila. English Understated…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/977/1024/a424ce30-4afc-4d14-b502-ba747c43c085.jpeg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/923_minotaur/": {
+  "about": "Pólitískur spennutryllir eftir leikstjórann Andrey Zvyagintsev. Sagan gerist árið 2022 og fjallar um ríkan forstjóra í Rússlandi sem stendur frammi fyrir því að þurfa að senda starfsmenn sína í stríðið í Úkraínu. Myndin hlaut dómnefndarverðlaunin á kvikmyndahátíðinni Cannes 2026! English When Gleb, a successful…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/923/1024/a704f3b8-2f3c-47fd-952b-fa4fcdeca207.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1118_you-can-see-everything/": {
+  "about": "Hvað gerist þegar ein umdeildasta persóna Silicon Valley býður einum óútreiknanlegasta kvikmyndagerðarmanni samtímans inn á heimili sitt? Aðeins 34 dögum áður en Elizabeth Holmes hefur afplánun fangelsisdóms mætir Nathan Fielder með myndavélarnar. Myndin var valin besta kvikmynd ársins af samtökum kvikmyndagagnrýnenda…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1118/1024/b5b004ce-baf8-43f5-8331-54eeb8637e5e.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/911_um-t-mann-og-vatni-time-and-water-/": {
+  "about": "Á meðan jöklarnir bráðna og afar og ömmur hverfa yfir móðuna miklu, breytir Andri Snær kvikmyndasafni fjölskyldunnar í tímahylki til að varðveita það sem er óðum að hverfa. Minningar, sögur, tímann og vatnið. Um tímann og vatnið er óður til lands og jökla og hvað það þýðir að lifa á tímum umbreytinga. Myndin er úr…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/911/1024/7e57e30d-3e72-4fec-bb69-d94fa7989da6.jpeg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1026_sense-and-sensibility/": {
+  "about": "Þegar Elinor og Marianne Dashwood missa heimili sitt standa þær frammi fyrir tveimur kostum: Að giftast til fjár eða verða fátækar. Hvorugur kosturinn hljómar sérstaklega spennandi, en ástin lætur auðvitað ekki segja sér fyrir verkum! Önnur systirin reynir að halda reisninni, hin missir sig í rómantíkinni og…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1026/1024/5e6b1d2d-4701-47a5-af2d-e2fd55052d47.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1061_digger/": {
+  "about": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything. English Valdamesti maður í heimi leggur upp í örvæntingarfullan leiðangur til að sanna að hann sé frelsari mannkyns áður en hörmungarnar sem hann leysti úr læðingi…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1061/1024/9134c889-2f4a-49b7-9045-61a11ed2c090.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1025_the-last-boy-scout/": {
+  "about": "Byssubardagar, sprengingar, kolsvartur húmor og Bruce Willis! Eitursvöl 90s-hasarveisla með öllu því sem við viljum sjá á hvíta tjaldinu! Hvílík byrjun á árinu 2027! Föstudagspartísýning á nýársdag 1. janúar kl 21:00! English A private detective's protected female witness is murdered, prompting him and the victim's…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1025/1024/f4f69c7c-bb76-4dc5-9d42-ed52a218c8ae.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/vidburdir/the-lord-of-the-rings-marathon/": {
+  "about": "",
+  "image": "https://bioparadis.is/wp-content/uploads/2021/11/LOTR-Trilogy2-1200x630.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/151_lotr-the-fellowship-of-the-ring/": {
+  "about": "Fyrsti hlutinn í þessum epíska og margverðlaunaða þríleik sem byggður er á meistaraverkum J.R.R. Tolkien. Sagan segir frá magnþrunginni ferð hobbitans Frodo að eldfjallinu hjá Mordor til að eyða hring sem að gæti dregið að sér illsku frá öllum heimshornum. Við ætlum að koma saman á nýju ári, mæta í kósígallanum og…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/151/1024/ef497e0b-da4f-4938-8602-25012176d5d5.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/153_lotr-the-two-towers/": {
+  "about": "Miðkaflinn í þessum margverðlaunaða þríleik. Frodo og Sam halda áfram för sinni til Mordor meðan að aðrir bandamenn berjast við alla þá ógn sem að stefnir að þeim. Þeir félagar taka Gollum til fanga og halda áfram til Mordor með það að markmiði að eyða hringnum. Við ætlum að koma saman á nýju ári, mæta í kósígallanum…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/153/1024/e35043e0-b70d-4eb5-a508-31f820c8407d.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/152_lotr-the-return-of-the-king/": {
+  "about": "Lokakaflinn í þríleiknum sem segir frá hinni æsispennandi baráttu gegn illskunni frá Mordor. Frodo þarf að ganga í gegnum erfiði, bæði andlega og líkamlega ef hann ætlar að eyða hringnum áður en of seint verður. Við ætlum að koma saman á nýju ári, mæta í kósígallanum og horfa saman á THE LORD OF THE RINGS þríleikinn á…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/152/1024/1bc2b844-21d9-4562-995c-05275e06038f.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1013_harakiri/": {
+  "about": "Heiður er frábær. Þangað til hann drepur þig. Svartir Sunnudagar hefja árið á HARAKIRI Myndin fjallar um uppgjör við hræsni, vald og blinda undirgefni - hér er um að ræða eitt magnaðasta meistaraverk japanskrar kvikmyndasögu. Gleðilegt nýtt ár! English Honor. Loyalty. Tradition. All beautiful words until someone…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1013/1024/d2362d19-88e3-47f3-923f-ebd8fba1a852.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/229_the-room/": {
+  "about": "The Room er þekkt fyrir að vera ein versta mynd sem gerð hefur verið! Og við ætlum að horfa saman á nýju ári þann 8. janúar á sannkallaðri föstudagspartísýningu saman kl 21:00! ENGLISH The Room is waiting for you! You are tearing me apart Lisa! Friday Night Party Screening, January 8th at 9PM!",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/229/1024/b4827b29-0792-4886-8b20-20abbd84273e.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1065_the-greasy-strangler/": {
+  "about": "BULLSHIT ARTIST! Gleymdu nýársátakinu, janúarlægðunum og vanabundna hversdagsleikanum – það er komið að undarlegustu, mest költ og algjörlega klikkuðustu partísýningu ársins! Þann laugardaginn 9. janúar kl 21:00 ætlum við að smyrja stemninguna í feiti og horfa á The Greasy Strangler! English Forget your New Year's…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1065/1024/a07ca9cd-39ab-49bb-883f-d9543d1cedf3.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/vidburdir/franska-kvikmyndahatidin-2027/": {
+  "about": "",
+  "image": "",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1038_the-big-blue/": {
+  "about": "Mon dieu! Tveir franskir töffarar, botnlaust Miðjarðarhaf, ástir og afbrýðissemi! Ómótstæðileg költperla Luc Besson frá 1988, þar sem vinátta, ástríða og keppnisskap fara langt út fyrir öll skynsamleg mörk. Við skálum fyrir franskri kvikmyndagerð á sannkallaðri föstudagspartísýningu, 15. janúar kl 21:00! English Mon…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1038/1024/17a4d1ac-412d-471c-9cde-8e1da114b726.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://www.facebook.com/events/1842770810315586": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1015_diva/": {
+  "about": "Ópera, morð og upptaka sem allir vilja komast yfir! Ungur sendill tekur í laumi upp tónleika óperudívunnar sem hann dýrkar - og áður en langt um líður er hann flæktur inn í atburðarás sem hann ræður ekkert við. Hér er um að ræða svalan kokteil af glæpum, rómantík, óperu og París að næturlagi. Sannkölluð költperla sem…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1015/1024/5201d891-18ce-43f5-bbd6-997dacf47b75.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://www.facebook.com/events/994501960154314": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1042_persepolis/": {
+  "about": "Ung írönsk stúlka neitar að láta kúgun, trúarofstæki og strangar samfélagsreglur þagga niður í sér. Með húmor, óbilandi uppreisnaranda og Iron Maiden í eyrunum tekst hún á við lífið í skugga írönsku byltingarinnar. Pönk, pólitík og frelsi! Ógleymanlegt meistaraverk Marjane Satrapi er sannkölluð uppreisnarveisla og því…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1042/1024/4a50cf01-b201-41f6-967a-ade6c449eac8.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1019_jim-queen/": {
+  "about": "Dularfull veira gengur laus í París og hún hefur aðeins eitt skotmark: homma. Smitaðir veikjast þó ekki. Þeir verða… gagnkynhneigðir. JIM QUEEN er tryllt, kolsvört og stórkostlega camp frönsk hinsegin gamanmynd sem verður sýnd eins og henni sæmir: í MIDNIGHT MADNESS LAUGARDAGSPARTÍSÝNINGU á Franskri kvikmyndahátíð!…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1019/1024/93c1d864-4067-452f-bf22-0b5cdc2d30a6.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://www.harpa.is/vidburdir/22726": {
+  "about": "Hátíðarpassi á alla tónleika Myrkra músíkdaga 2027. Athugið að það þarf að sækja miða á tónleika Sinfóníuhljómsveitar Íslands. Miðarnir eru innifaldir í hátíðarpassanum en miða í númeruð sæti þarf að sækja sérstaklega. Almennt verð hátíðarpassa er kr. 18.000, en námsmönnum og öryrkjum býðst að kaupa passann á kr.…",
+  "image": "https://cdn.sanity.io/images/ieq3wokz/production/cc3589a7ebeeb0376148dd714ab41a9a16563c3a-1920x1080.jpg?w=1200&q=80&fm=jpg&fit=max",
+  "checked": "2026-12-23"
+ },
+ "https://www.facebook.com/events/4092000747774645": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1004_sister-act-2-back-in-the-habit/": {
+  "about": "Nunnurnar eru mættar aftur í framhaldsmyndinni hinni ógleymanlegu Sister Act 2 þar sem þær ná að sannfæra Delores (Whoopi Goldberg) til að koma aftur í klaustrið til að stjórna hópi nemenda í skóla sem stendur á tímamótum, þar sem það stendur til að loka honum. Hæfileikarík söngkona í nemendahópnum (Lauryn Hill) ætlar…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1004/1024/c816dd4c-184a-40e9-85d2-68223bcf6a33.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/22783/130306/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/22359/123223/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1059_a-girl-walks-home-alone-at-night/": {
+  "about": "Dáleiðandi, svarthvít vampírurómantík úr smiðju Ana Lily Amirpour - blóðug ástarjátning til einmanaleikans, forboðinnar ástar og alls þess sem leynist í skjóli nætur. Við horfum á stúlkuna sem gengur ein heim að næturlagi saman á Svörtum Sunnudegi, 31. janúar kl 21:00! English In the Iranian ghost-town Bad City, a…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1059/1024/d8e37056-7639-4dc9-8f08-6617eadfdcd3.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21698/116684/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1003_the-x-files/": {
+  "about": "Mulder, Scully og þú á skemmtilegustu föstudagspartísýningunni í manna minnum! Nostalgískt samsærispartí þar sem að geimverur, vænissýki og svartir jakkar ráða ríkjum! TRUST NO ONE. THE TRUTH IS OUT THERE. Föstudaginn 5. febrúar kl 21:00! English Mulder and Scully have been waiting for you. We are going to party hard…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1003/1024/7c61fdd5-d293-461f-8239-5a4c9c155756.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21656/116618/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/165_akira/": {
+  "about": "Neo-Tokyo er á barmi glötunar þegar leynileg hernaðartilraun breytir ungum mótorhjólatöffara í óstöðvandi afl með yfirnáttúrulega krafta. AKIRA er tímamótaverk í sögu teiknimynda, tryllt, stórbrotin og algjör klassík! FÖSTUDAGSPARTÍSÝNING 12. FEBRÚAR kl 21:00! English Experience the groundbreaking anime classic AKIRA…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/165/1024/17c6cf1b-95b3-401c-adc4-53b01d53c3bd.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/is/buyingflow/tickets/21703/116689/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1036_teenage-sex-and-death-at-camp-miasma/": {
+  "about": "Hannah Einbinder (Hacks) og Gillian Anderson (The X Files, Sex Education) fara á kostum í trylltum, kynþokkafullum hryllingi þar sem ungur leikstjóri ætlar að endurvekja gamla slasher-seríu en verður heltekin af dularfullri stjörnu upprunalegu myndarinnar. Þráhyggja og blóð þetta getur ekki klikkað! Jane Schoenbrun er…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1036/1024/a7a8f8a7-2758-4cbc-9889-900e7f1485ca.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/991_my-bloody-valentine/": {
+  "about": "Rósir eru rauðar. Blóð líka. Ást, afbrýðisemi og morðingi með haka. Hvað meira þarf á Valentínusardaginn? Sjáumst á Svörtum Sunnudegi, 24. febrúar kl 21:00! English „Nothing says I love you like a pickaxe to the heart' Celebrate Valentine’s Day the Black Sunday way with the ultimate slasher date movie: MY BLOODY…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/991/1024/7b47314c-d62f-4bea-8d12-659062ab6648.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/315_little-shop-of-horrors/": {
+  "about": "Ekki gefa plöntunum að borða. Syngjandi planta. Djörf hetja. Ljúf stelpa. Heilabilaður tannlæknir. Þú ætlar að mæta á geggjaða FÖSTUDAGSPARTÍSÝNINGU, 19. febrúar kl 21:00! English below A nerdy florist finds his chance for success and romance with the help of a giant man-eating plant who demands to be fed. Screened on…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/315/1024/a64ad349-c95a-4412-9411-12d35dedb01d.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/is/buyingflow/tickets/21781/116888/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1024_the-game/": {
+  "about": "Hvað ef allt í kringum þig er hluti af leiknum? Nicholas Van Orton lifir í allsnægtum. Einn daginn berst honum dularfull afmælisgjöf, honum er boðið að taka þátt í leik þar sem engin leið er að vita hvað er raunverulegt. David Fincher og Michael Douglas eru mættastir í einni trylltustu paranoiu-mynd tíunda…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1024/1024/714a98f0-aab8-4106-aa45-2498cee1b005.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1017_perfect-blue/": {
+  "about": "Draugur fortíðar sækir á poppstjörnu sem sest er í helgan stein. PERFECT BLUE sýnd á SVÖRTUM SUNNUDEGI 28. febrúar- sýnd á japönsku með enskum texta! English A retired pop singer turned actress’ sense of reality is shaken when she is stalked by an obsessed fan and seemingly a ghost of her past. PERFECT BLUE screened…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1017/1024/3904a609-4ddd-4e36-bbb1-ec1b27f93e94.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21721/116747/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1023_the-green-mile/": {
+  "about": "Kraftaverk. Dauðadómur. Tom Hanks. Og ekki eitt þurrt auga í salnum. Paul Edgecomb hefur upplifað ýmislegt á dauðadeildinni - en þegar mildur risi verður á vegi hans breytist allt. THE GREEN MILE er þriggja tíma tilfinningalegur rússibani sem á einfaldlega heima á hvíta tjaldinu. Gríptu poppið. Taktu með þér vasaklút.…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1023/1024/6293ddf3-b1b8-4f27-ab10-e79ef098950a.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/375_muriel-s-wedding/": {
+  "about": "Muriel (Toni Collette) er með ABBA á heilanum og eitt markmið í lífinu: AÐ GIFTAST! Abbalögin, glimmer, brúðkaupsbrjálæði og dúndrandi föstudagspartí, 12. mars kl 21:00! English “You're terrible, Muriel!” Muriel (Toni Collette) is obsessed with ABBA, wedding dresses and finding her Prince Charming. FRIDAY PARTY…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/375/1024/eb3443c1-3ec0-43a7-a3ca-db0a3749b60e.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1070_possession/": {
+  "about": "Svartir Sunnudagar kynna hrollvekjuna: Possession eftir Andrzej Zulawski frá 1981. Ung hjón, Mark og Anna, eiga í hjónabandsörðugleikum. Mark grunar Önnu um að eiga í framhjáhaldi með öðrum manni, og upplifir furðulega hegðun og stórkostlega ógnvekjandi atburðarás sem gefur vísbendingar um það að um sé að ræða…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1070/1024/a93ac2b4-ec39-4d53-92ae-3ad96732cf22.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1040_the-fifth-element/": {
+  "about": "Í litríkri og stórkostlega klikkaðri framtíðarveröld Luc Besson flækist ósköp venjulegur leigubílstjóri í kosmískt ævintýri þar sem örlög mannkyns eru í húfi! The Fifth Element (1997) er ódauðleg vísindaskáldsöguperla með Bruce Willis, Milla Jovovich og Gary Oldman í aðalhlutverkum en myndin hlaut BAFTA-verðlaun fyrir…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1040/1024/afecfd7b-5bd8-481d-b132-35ef9edeea17.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/223_stop-making-sense/": {
+  "about": "Stop Making Sense er af mörgum talin ein besta tónleikamynd allra tíma - og við ætlum að horfa á hana saman á föstudaginn langa! Ekki missa af hljómsveitinni taka sín allra bestu lög! Talking Heads og þú í Bíó Paradís, 26. mars kl 21:00! English Stop Making Sense stars core band members David Byrne, Tina Weymouth…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/223/1024/43d8f69a-1080-402f-aa98-2dc3cc7ea6f8.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21779/116839/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/1048_bridget-jones-the-edge-of-reason/": {
+  "about": "Renée Zellweger er mætt aftur sem okkar eina sanna Bridget, sem er hefur loks nælt í draumaprinsinn! En, það er kominn tími til að skála fyrir slæmum ákvörðunum, ómögulegum karlmönnum og eilífri leit að ástinni! Kampavínið á loft, dagbækurnar ofan í skúffu við horfum saman á sannkallaðri FÖSTUDAGSPARTÍSÝNINGU 2. apríl…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1048/1024/1828ea79-59b2-4914-bb19-3cdbb592b8cf.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://bioparadis.is/mynd/392_the-night-of-the-hunter/": {
+  "about": "Trúarofstækismaður giftist trúgjarnri ekkju, en börn hennar eru treg til þess að segja honum hvar faðir þeirra faldi 10. þúsund dollara sem að hann hafði stolið í ráni. Sérstaklega spennandi og taugaæsandi byggð á samnefndri skáldsögu eftir David Grubb! Svartur Sunnudagur, 4. apríl kl 21:00! English In Depression-era…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/392/1024/16347b29-a1a8-464b-8334-2e0a151f919c.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/22480/123671/": {
+  "failed": true,
+  "checked": "2026-12-23"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21651/116613/": {
+  "failed": true,
   "checked": "2026-12-23"
  }
 }
