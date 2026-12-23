@@ -313,13 +313,13 @@ def region_from_postcode(code):
 # endings change: Akureyri / Akureyrar / Akureyrarkirkja). Towns come before venues.
 PLACE_WORDS = [
     (REYKJANES, ["reykjanesb", "keflav", "njarðv", "grindav", "sandgerð", "suðurnesjab",
-                 "vogum", "hljómahöll", "hvalsnes", "frumleikhús", "stapasafn", "duus", "reykjanesbær"]),
+                 "vogum", "hljómahöll", "icemar", "hvalsnes", "frumleikhús", "stapasafn", "duus", "reykjanesbær"]),
     (WEST, ["akranes", "borgarn", "stykkish", "grundarfj", "ólafsvík", "snæfells", "búðardal",
             "reykholt", "ísafj", "bolungarv", "patreksfj", "þingeyr", "flateyr", "súðav",
             "hólmav", "tálknafj", "bíldudal", "westfjord", "vestfj", "edinborgarhús",
             "landnámssetr", "grímshús", "hellissand", "dalabygg"]),
     (NORTH, ["akureyr", "menningarhúsið hof", "græni hatt", "freyvang", "samkomuhúsið",
-             "lystigarð", "múlaberg", "dalvík", "ólafsfj", "siglufj", "húsav", "mývatn",
+             "lystigarð", "sjallinn", "sjallan", "múlaberg", "dalvík", "ólafsfj", "siglufj", "húsav", "mývatn",
              "dimmubor", "jarðböð", "sauðárkr", "blönduós", "skagastr", "hvammstang",
              "varmahl", "hrísey", "grenivík", "eyjafj", "þórshöfn", "kópasker", "raufarh"]),
     (EAST, ["egilsst", "seyðisfj", "neskaupst", "reyðarfj", "eskifj", "fáskrúðsfj",
@@ -342,7 +342,7 @@ PLACE_WORDS = [
                "hlégarð", "elissa", "nordic house", "lemmy", "nasa", "kolaport", "röntgen",
                "12 tónar", "smekkleysa", "lucky records", "austurbæjarbí", "gerðuberg",
                "árbæjarsafn", "árbær open", "landakot", "listasafn reykjav", "petersen",
-               "stóra svið", "kassinn", "kjallarinn", "hafnarborg", "gerðarsafn", "bókasafn kópav"]),
+               "fantasía", "exit nightclub", "smáratorg", "guðríðarkirkj", "stóra svið", "kassinn", "kjallarinn", "hafnarborg", "gerðarsafn", "bókasafn kópav"]),
 ]
 
 # Sports clubs -> region, for matches whose venue is a sponsor's name.
@@ -608,6 +608,8 @@ def hsi_event(m, label, national=False):
     except ValueError:
         return None
     home, away = (m.get("HOME") or "").strip(), (m.get("GUESTS") or "").strip()
+    if not (home and away):          # cup rounds that haven't been drawn yet
+        return None
     return {
         "id": f"hsi-{m.get('MATCH_ID')}",
         "source": "HSÍ",
@@ -2627,6 +2629,9 @@ def main():
         all_events.extend(found)
 
     events = retag_comedy(retag_kids(filter_church_events(dedupe(all_events))))
+    for e in events:                 # a ticket site sometimes leaves its Christmas label on a show after the holidays
+        if e.get("category") == "Christmas" and "01-08" <= str(e["start"])[5:10] <= "10-01":
+            e["category"] = "Music"
     events = filter_blocked(add_details(filter_meetings(events), now.date().isoformat()))
     for e in events:
         e.pop("tix_id", None)
