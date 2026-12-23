@@ -209,11 +209,6 @@
   "image": "https://mos.is/wp-content/uploads/2026/11/Jolatre-i-pottum-3-banner.jpg",
   "checked": "2026-11-21"
  },
- "https://mos.is/mannlif/vidburdir/skotuhladbord-i-hlegardi/": {
-  "about": "Hið margrómaða skötuhlaðborð Vignis verður í Hlégarði á Þorláksmessu. Matreiðslumeistarinn og Mosfellingurinn Vignir Kristjánsson töfrar fram glæsilegt…",
-  "image": "https://mos.is/wp-content/uploads/2025/11/2025_hlegardur_skotuhladbord.jpg",
-  "checked": "2026-11-21"
- },
  "https://mos.is/mannlif/vidburdir/seigla-og-sjalfstraust-barna-fyrir-foreldra-nemenda-i-5-bekkjum-grunnskola/": {
   "about": "Hlégarður 19:30:00 21:00:00 Fimmtudaginn 28. janúar kl. 19:30-21:00 verður Ársæll Már Arnarsson, prófessor við menntavísindasvið Háskóla Íslands, með…",
   "image": "https://mos.is/wp-content/uploads/2026/03/kids_snow.jpg",
@@ -1065,6 +1060,11 @@
  "https://grapevine.is/event/camera-insularis/": {
   "about": "Volcanoes, fishmeal factories, black sands, music, geothermal power plants, medieval literature, and pickled ram’s testicles—Iceland is known for many wonders, but until now, experimental cinema has not been counted among them. That is about to change. The National Gallery of Iceland and the National Film Archive of…",
   "image": "https://grapevine.is/wp-content/uploads/2026/12/kh7h11Y05ye_1ic6_Untitleddesign-14-.webp",
+  "checked": "2026-12-23"
+ },
+ "https://grapevine.is/event/organ-midi-aki-asgeirsson/": {
+  "about": "The latest on culture, music and life in Iceland from the country's biggest and most widely read English-language publication.",
+  "image": "https://grapevine.is/wp-content/uploads/2017/07/althjodleg-orgel-2017-1024x683.jpg",
   "checked": "2026-12-23"
  }
 }

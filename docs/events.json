@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T13:40:15.244291+00:00",
-  "count": 724,
+  "generated_at": "2026-12-23T15:20:42.112597+00:00",
+  "count": 721,
   "report": {
     "found": {
       "Tix.is": 151,
       "Harpa": 0,
       "Visit Akureyri": 38,
       "Reykjavík city": 69,
-      "HSÍ": 173,
+      "HSÍ": 169,
       "KSÍ": 1,
       "BLÍ": 32,
       "KKÍ": 87,
@@ -22,13 +22,13 @@
       "Iceland Airwaves": 0,
       "Reykjavík Pride": 0,
       "Garðabær": 1,
-      "Mosfellsbær": 10,
+      "Mosfellsbær": 9,
       "Reykjanesbær": 4,
       "Árborg": 1,
       "Vestmannaeyjar": 5,
-      "Regional calendars": 37,
+      "Regional calendars": 36,
       "Visit Reykjavík": 60,
-      "Grapevine": 20,
+      "Grapevine": 21,
       "Vísir": 0,
       "Extra events": 1
     },
@@ -117,42 +117,6 @@
       "about": "Jólatónleikaröð í Hólskirkju í Bolungarvík, Flateyrarkirkju, Þingeyrarkirkju og Ísafjarðarkirkju"
     },
     {
-      "id": "rvk-e7109792-8f3e-480a-b4f2-e9861b4da414",
-      "source": "Reykjavík city",
-      "title": "The Icelandic Yule Lads visit the museum 12-24 December [Icelandic]",
-      "subtitle": null,
-      "start": "2026-12-23T11:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2026-12-24",
-      "dates": [
-        "2026-12-23T11:00:00+00:00",
-        "2026-12-24T11:00:00+00:00"
-      ],
-      "venue": "Þjóðminjasafn Íslands",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728357",
-      "about": "Starting on 12 December, the Icelandic Yule Lads will arrive in town one by one, greeting visitors at the National Museum of Iceland every day at 11 AM, up to and including 24 December. Each Yule Lad will visit the museum on the day he traditionally leaves gifts in children's shoes. They will meet the children, tell…"
-    },
-    {
-      "id": "mos-skotuhladbord-i-hlegardi",
-      "source": "Mosfellsbær",
-      "title": "Skötuhlaðborð í Hlégarði",
-      "subtitle": null,
-      "start": "2026-12-23T11:30:00+00:00",
-      "more_dates": 0,
-      "venue": "Hlégarður, Mosfellsbæ",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "Reykjavík area",
-      "image": "https://mos.is/wp-content/uploads/2025/11/2025_hlegardur_skotuhladbord.jpg",
-      "url": "https://mos.is/mannlif/vidburdir/skotuhladbord-i-hlegardi/",
-      "about": "Hið margrómaða skötuhlaðborð Vignis verður í Hlégarði á Þorláksmessu. Matreiðslumeistarinn og Mosfellingurinn Vignir Kristjánsson töfrar fram glæsilegt…"
-    },
-    {
       "id": "moya-northiceland-fersk-skata-a-lyst",
       "source": "North Iceland",
       "title": "Fersk Skata á LYST!",
@@ -183,34 +147,6 @@
       "image": "https://static.stefna.is/moya/images/1.png",
       "url": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/skotuhladbord-a-sauda",
       "about": "Á Þorláksmessu verður boðið upp á veglegt skötuhlaðborð á Sauðá á Sauðárkróki þar sem íslenskar jólahefðir verða í fyrirrúmi. Á hlaðborðinu verður meðal annars síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauð í forrétt. Í aðalrétt verður skata, tindabikkja, saltfiskur, hamsar og hnoðmö..."
-    },
-    {
-      "id": "rvk-0210409c-2d80-4717-9d2f-8c220831807a",
-      "source": "Reykjavík city",
-      "title": "The Christmas Ice Rink at Ingólfstorg ✨",
-      "subtitle": null,
-      "start": "2026-12-23T12:00:00+00:00",
-      "more_dates": 9,
-      "last_date": "2027-01-03",
-      "dates": [
-        "2026-12-23T12:00:00+00:00",
-        "2026-12-26T12:00:00+00:00",
-        "2026-12-27T12:00:00+00:00",
-        "2026-12-28T12:00:00+00:00",
-        "2026-12-29T12:00:00+00:00",
-        "2026-12-30T12:00:00+00:00",
-        "2026-12-31T12:00:00+00:00",
-        "2027-01-01T12:00:00+00:00",
-        "2027-01-02T12:00:00+00:00",
-        "2027-01-03T12:00:00+00:00"
-      ],
-      "venue": "Ingólfstorg",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728017",
-      "about": "An ice-skating rink in the heart of downtown Reykjavík, open daily from November 20 to January 3. Opening hours: Daily: 12:00–22:00 Closed December 24 and 25. Skating Sessions Each session lasts 50 minutes. Book in advance at sinna.is/jolasvellid. Groups Workplaces, schools, groups of friends and families can book…"
     },
     {
       "id": "rvk-d23b4f85-6be1-4af8-afcb-454a2308d344",
@@ -352,78 +288,13 @@
       "about": "The guide takes guests to all the main houses of the museum and tells their stories. The guided tour is in English and takes just over an hour."
     },
     {
-      "id": "akureyri-httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4",
-      "source": "Visit Akureyri",
-      "title": "Christmas Holidays in Akureyri",
-      "subtitle": "Until 23 December",
-      "start": "2026-12-23T13:40:00+00:00",
-      "more_dates": 0,
-      "venue": "Ráðhústorg, Akureyri",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "North",
-      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1756739867.png?v=1794141273",
-      "url": "https://www.visitakureyri.is/en/whats-on/httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4",
-      "date_from": "2026-11-29",
-      "date_to": "2026-12-23",
-      "about": "Visitors can enjoy the cultural festive celebrations of the holidays along with colorful Christmas lights & decorations"
-    },
-    {
-      "id": "tix-22586",
-      "about": "A Magical Christmas Adventure for the Whole Family What does it take to melt the heart of a man who has forgotten how to love? In London, more than a century ago, lives Ebenezer Scrooge — a wealthy but terribly miserly man with little patience for Christmas and even less for the people around him. But on Christmas…",
-      "source": "Tix.is",
-      "title": "A Christmas Carol",
-      "start": "2026-12-23T14:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2026-12-26",
-      "dates": [
-        "2026-12-23T14:00:00+00:00",
-        "2026-12-26T14:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Salurinn",
-      "price_from": 4900,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22586.jpg?cacheKey=1797695803",
-      "url": "https://tix.is/en/event/22586/jolanott-scrooge"
-    },
-    {
-      "id": "tix-22624",
-      "about": "Skautasvell í Jólabænum Hafnarfirði frá 13. nóvember til 23. desember 2026 Í nóvember og desember mun Hafnarfjarðarbær í samvinnu við Bæjarbíó starfrækja Hjartasvellið, 200 fermetra skautasvell fyrir fólk á öllum aldri. Svellið var fyrst opnað á aðventunni árið 2021 og hefur aldeilis slegið í gegn hjá unga fólkinu.…",
-      "source": "Tix.is",
-      "title": "Hjartasvellið 2026",
-      "start": "2026-12-23T14:00:00+00:00",
-      "more_dates": 6,
-      "last_date": "2026-12-23",
-      "dates": [
-        "2026-12-23T14:00:00+00:00",
-        "2026-12-23T15:00:00+00:00",
-        "2026-12-23T16:00:00+00:00",
-        "2026-12-23T17:00:00+00:00",
-        "2026-12-23T18:00:00+00:00",
-        "2026-12-23T19:00:00+00:00",
-        "2026-12-23T20:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Bæjarbíó (hjartasvellið)",
-      "price_from": 1500,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22624.jpg?cacheKey=1793721594",
-      "url": "https://tix.is/en/event/22624/hjartasvellid-2026"
-    },
-    {
       "id": "rvk-519ca264-38e7-4ffb-aa71-c238294b4fa4",
       "source": "Reykjavík city",
       "title": "Mini Tour on Exhibitions | Hafnarhús",
       "subtitle": null,
       "start": "2026-12-23T14:00:00+00:00",
-      "more_dates": 115,
-      "last_date": "2027-04-21",
+      "more_dates": 116,
+      "last_date": "2027-04-22",
       "dates": [
         "2026-12-23T14:00:00+00:00",
         "2026-12-26T14:00:00+00:00",
@@ -540,7 +411,8 @@
         "2027-04-18T14:00:00+00:00",
         "2027-04-19T14:00:00+00:00",
         "2027-04-20T14:00:00+00:00",
-        "2027-04-21T14:00:00+00:00"
+        "2027-04-21T14:00:00+00:00",
+        "2027-04-22T14:00:00+00:00"
       ],
       "venue": "Hafnarhús",
       "price_from": null,
@@ -654,6 +526,24 @@
       "about": "The Trio will walk around Downtown Reykjavík between 15.00 and 17.00 on 23.of Desember. They want to sing several Christmas Songs."
     },
     {
+      "id": "akureyri-httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4",
+      "source": "Visit Akureyri",
+      "title": "Christmas Holidays in Akureyri",
+      "subtitle": "Until 23 December",
+      "start": "2026-12-23T15:20:00+00:00",
+      "more_dates": 0,
+      "venue": "Ráðhústorg, Akureyri",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "North",
+      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1756739867.png?v=1794141273",
+      "url": "https://www.visitakureyri.is/en/whats-on/httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4",
+      "date_from": "2026-11-29",
+      "date_to": "2026-12-23",
+      "about": "Visitors can enjoy the cultural festive celebrations of the holidays along with colorful Christmas lights & decorations"
+    },
+    {
       "id": "bioparadis-film-946",
       "source": "Bíó Paradís",
       "title": "Biturleg jól (Amarga Navidad)",
@@ -673,6 +563,30 @@
         "2026-12-27T14:00:00+00:00"
       ],
       "about": "Kvikmyndaleikstjóri fær kvíðakast, pakkar í tösku og flýr til Kanaríeyja - þar sem ný kvikmynd bíður að sjálfsögðu handan við hornið. Litrík, gáskafull og dásamlega sjálfsmeðvituð saga um sköpunarkraft, krísur og ruglið sem fylgir því að gera bíó. Almodóvar eins og við elskum hann! English Master filmmaker Pedro…"
+    },
+    {
+      "id": "tix-22624",
+      "about": "Skautasvell í Jólabænum Hafnarfirði frá 13. nóvember til 23. desember 2026 Í nóvember og desember mun Hafnarfjarðarbær í samvinnu við Bæjarbíó starfrækja Hjartasvellið, 200 fermetra skautasvell fyrir fólk á öllum aldri. Svellið var fyrst opnað á aðventunni árið 2021 og hefur aldeilis slegið í gegn hjá unga fólkinu.…",
+      "source": "Tix.is",
+      "title": "Hjartasvellið 2026",
+      "start": "2026-12-23T16:00:00+00:00",
+      "more_dates": 4,
+      "last_date": "2026-12-23",
+      "dates": [
+        "2026-12-23T16:00:00+00:00",
+        "2026-12-23T17:00:00+00:00",
+        "2026-12-23T18:00:00+00:00",
+        "2026-12-23T19:00:00+00:00",
+        "2026-12-23T20:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Bæjarbíó (hjartasvellið)",
+      "price_from": 1500,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22624.jpg?cacheKey=1793721594",
+      "url": "https://tix.is/en/event/22624/hjartasvellid-2026"
     },
     {
       "id": "rvk-e4461fae-1daf-4021-be63-53785a451dde",
@@ -1286,6 +1200,23 @@
       "about": "There’s a wonderful festive atmosphere at the House of Collections on Hverfisgata these days, where the Icelandic Yule Lads have made themselves at home in the reading room as part of the exhibition The Yule Lads Are Coming! Here, familiar characters from Brian C. Pilkington’s imaginative world step out of the pages…"
     },
     {
+      "id": "rvk-e7109792-8f3e-480a-b4f2-e9861b4da414",
+      "source": "Reykjavík city",
+      "title": "The Icelandic Yule Lads visit the museum 12-24 December [Icelandic]",
+      "subtitle": null,
+      "start": "2026-12-24T11:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "venue": "Þjóðminjasafn Íslands",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728358",
+      "about": "Starting on 12 December, the Icelandic Yule Lads will arrive in town one by one, greeting visitors at the National Museum of Iceland every day at 11 AM, up to and including 24 December. Each Yule Lad will visit the museum on the day he traditionally leaves gifts in children's shoes. They will meet the children, tell…"
+    },
+    {
       "id": "tix-19354",
       "about": "An unforgettable excursion in Harpa. Harpa's guides will go over the design, Ólaf Elíasson's unique glass facade and everything else that makes Harpa the unique building it is. The tour lasts 45-60 minutes and is guided in English. The price for the tour is 5,200 ISK and it is free for 12 years and younger. Students…",
       "source": "Tix.is",
@@ -1336,6 +1267,33 @@
       "about": "Guess what? There's a new story trail at Sólheimar Library! The new trail is called Story Worlds. More friends of the children, from the books they read, have now moved into the library. They live here and there on the shelves of the adult section, just like last time. The houses and places you need to look for are…"
     },
     {
+      "id": "rvk-0210409c-2d80-4717-9d2f-8c220831807a",
+      "source": "Reykjavík city",
+      "title": "The Christmas Ice Rink at Ingólfstorg ✨",
+      "subtitle": null,
+      "start": "2026-12-26T12:00:00+00:00",
+      "more_dates": 8,
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-26T12:00:00+00:00",
+        "2026-12-27T12:00:00+00:00",
+        "2026-12-28T12:00:00+00:00",
+        "2026-12-29T12:00:00+00:00",
+        "2026-12-30T12:00:00+00:00",
+        "2026-12-31T12:00:00+00:00",
+        "2027-01-01T12:00:00+00:00",
+        "2027-01-02T12:00:00+00:00",
+        "2027-01-03T12:00:00+00:00"
+      ],
+      "venue": "Ingólfstorg",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "url": "https://reykjavik.is/borginokkar/vidburdir#/event/728018",
+      "about": "An ice-skating rink in the heart of downtown Reykjavík, open daily from November 20 to January 3. Opening hours: Daily: 12:00–22:00 Closed December 24 and 25. Skating Sessions Each session lasts 50 minutes. Book in advance at sinna.is/jolasvellid. Groups Workplaces, schools, groups of friends and families can book…"
+    },
+    {
       "id": "tix-21466",
       "about": "Þegar Trölli stal jólunum sem frumsýndur verður á Stóra sviði Borgarleikhússins í nóvember 2026. Þegar Trölli stal jólunum er frábær söngleikur fyrir alla fjölskylduna og hentar vel börnum frá 4-5 ára aldri. Sýningin verður 2 tímar með hléi og er sýnd á Stóra sviðinu. Jólahátíðin er tími samveru, söngs… og…",
       "source": "Tix.is",
@@ -1374,6 +1332,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21466.jpg?cacheKey=1797622889",
       "url": "https://tix.is/en/event/21466/thegar-trolli-stal-jolunum-songleikur"
+    },
+    {
+      "id": "tix-22586",
+      "about": "A Magical Christmas Adventure for the Whole Family What does it take to melt the heart of a man who has forgotten how to love? In London, more than a century ago, lives Ebenezer Scrooge — a wealthy but terribly miserly man with little patience for Christmas and even less for the people around him. But on Christmas…",
+      "source": "Tix.is",
+      "title": "A Christmas Carol",
+      "start": "2026-12-26T14:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Salurinn",
+      "price_from": 4900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22586.jpg?cacheKey=1797695803",
+      "url": "https://tix.is/en/event/22586/jolanott-scrooge"
     },
     {
       "id": "bioparadis-film-977",
@@ -1522,7 +1498,7 @@
       "price_from": 6490,
       "currency": "ISK",
       "category": "Music",
-      "region": null,
+      "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22729.jpg?cacheKey=1796129145",
       "url": "https://tix.is/en/event/22729/heimkoman-i-sjallanum-26-des"
     },
@@ -1919,7 +1895,7 @@
       "venue": "Reykjavík City Theatre",
       "price_from": 14500,
       "currency": "ISK",
-      "category": "Music",
+      "category": "Arts & Theatre",
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1797952690",
       "url": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn"
@@ -2382,6 +2358,29 @@
       "url": "https://tix.is/en/event/22330/sirkusmolar-ii"
     },
     {
+      "id": "tix-19657",
+      "about": "Draumaeldhúsið er dýru verði keypt Stórskemmtilegt verk um hjónabandið, verkaskiptingu á heimilinu og karlmennsku á 21. öldinni Daníel á sér draum um nýja eldhúsinnréttingu en þarf að yfirstíga margar hindranir til að hann rætist. Kona Daníels, Soffía, er honum ósammála um útfærslu framkvæmdarinnar, auk þess sem…",
+      "source": "Tix.is",
+      "title": "Nýtt eldhús eftir máli",
+      "start": "2026-12-29T20:00:00+00:00",
+      "more_dates": 3,
+      "last_date": "2027-01-14",
+      "dates": [
+        "2026-12-29T20:00:00+00:00",
+        "2027-01-07T20:00:00+00:00",
+        "2027-01-10T16:00:00+00:00",
+        "2027-01-14T20:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Þjóðleikhúsið",
+      "price_from": 0,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19657.jpg?cacheKey=1796908021",
+      "url": "https://tix.is/en/event/19657/nytt-eldhus-eftir-mali"
+    },
+    {
       "id": "tix-21715",
       "about": "Margverðlaunað, kraftmikið og einstaklega áhrifamikið nýtt leikrit sem á brýnt erindi Högg er meistaralega skrifað glænýtt leikrit sem hefur hlotið einstakar viðtökur, meðal annars á West End og á Broadway, eftir hið margverðlaunaða breska leikskáld James Graham. Verkið er byggt á sannri sögu, frásögn ungs manns…",
       "source": "Tix.is",
@@ -2405,29 +2404,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21715.jpg?cacheKey=1796382621",
       "url": "https://tix.is/en/event/21715/hogg"
-    },
-    {
-      "id": "tix-19657",
-      "about": "Draumaeldhúsið er dýru verði keypt Stórskemmtilegt verk um hjónabandið, verkaskiptingu á heimilinu og karlmennsku á 21. öldinni Daníel á sér draum um nýja eldhúsinnréttingu en þarf að yfirstíga margar hindranir til að hann rætist. Kona Daníels, Soffía, er honum ósammála um útfærslu framkvæmdarinnar, auk þess sem…",
-      "source": "Tix.is",
-      "title": "Nýtt eldhús eftir máli",
-      "start": "2026-12-29T20:00:00+00:00",
-      "more_dates": 3,
-      "last_date": "2027-01-14",
-      "dates": [
-        "2026-12-29T20:00:00+00:00",
-        "2027-01-07T20:00:00+00:00",
-        "2027-01-10T16:00:00+00:00",
-        "2027-01-14T20:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Þjóðleikhúsið",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19657.jpg?cacheKey=1796908021",
-      "url": "https://tix.is/en/event/19657/nytt-eldhus-eftir-mali"
     },
     {
       "id": "rvk-9af81f02-706a-4fc2-8987-5abd3ff2fab1",
@@ -2551,24 +2527,6 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153520"
     },
     {
-      "id": "tix-22650",
-      "about": "Hátíðartónleikar Gjallanda´ Verið velkomin á Hátíðartónleika Gjallanda! Þegar jólin eru gengin í garð og fólkið bíður óþreyjufullt eftir nýju ári, vill Gjallandi framlengja jólaandann með hátíðlegum tónleikum í Neskirkju. Samhljómur hörpu og radda mun færa birtu og friðsæld inn í myrkasta skammdegið. Prógram…",
-      "source": "Tix.is",
-      "title": "Hátíðartónleikar Gjallanda",
-      "start": "2026-12-30T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Neskirkja",
-      "price_from": 4500,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22650.jpg?cacheKey=1794306544",
-      "url": "https://tix.is/en/event/22650/hatidartonleikar-gjallanda"
-    },
-    {
       "id": "tix-19617",
       "about": "Hvað gerir mann að hetju? Ung skáld takast á í glænýjum og kraftmiklum stórsöngleik þar sem ekkert er gefið eftir „Ekki er mark að draumum.“ Ormstunga er glænýr og ferskur íslenskur söngleikur byggður á Gunnlaugs sögu Ormstungu, sígildri sögu sem er í senn spennandi, fyndin og hjartnæm. Höfundarnir eru af yngstu…",
       "source": "Tix.is",
@@ -2594,7 +2552,7 @@
       "tickets": {
         "2026-12-30T20:00": "few",
         "2027-01-02T20:00": "few",
-        "2027-01-08T20:00": "few",
+        "2027-01-08T20:00": "sold",
         "2027-01-15T20:00": "few"
       },
       "venue": "Þjóðleikhúsið",
@@ -2604,6 +2562,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19617.jpg?cacheKey=1797859481",
       "url": "https://tix.is/en/event/19617/ormstunga"
+    },
+    {
+      "id": "tix-22650",
+      "about": "Hátíðartónleikar Gjallanda´ Verið velkomin á Hátíðartónleika Gjallanda! Þegar jólin eru gengin í garð og fólkið bíður óþreyjufullt eftir nýju ári, vill Gjallandi framlengja jólaandann með hátíðlegum tónleikum í Neskirkju. Samhljómur hörpu og radda mun færa birtu og friðsæld inn í myrkasta skammdegið. Prógram…",
+      "source": "Tix.is",
+      "title": "Hátíðartónleikar Gjallanda",
+      "start": "2026-12-30T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Neskirkja",
+      "price_from": 4500,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22650.jpg?cacheKey=1794306544",
+      "url": "https://tix.is/en/event/22650/hatidartonleikar-gjallanda"
     },
     {
       "id": "rnb-valdimar-aramotatonleikar",
@@ -2716,7 +2692,7 @@
       "price_from": 6990,
       "currency": "ISK",
       "category": "Music",
-      "region": null,
+      "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22690.jpg?cacheKey=1795038302",
       "url": "https://tix.is/en/event/22690/aramotin-med-herra-hnetusmjor-i-sjallanum"
     },
@@ -5044,8 +5020,8 @@
       "venue": "Fantasía",
       "price_from": 3900,
       "currency": "ISK",
-      "category": "Christmas",
-      "region": null,
+      "category": "Music",
+      "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22753.jpg?cacheKey=1796897227",
       "url": "https://tix.is/en/event/22753/grisk-tonlistarveisla"
     },
@@ -5505,6 +5481,24 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153534"
     },
     {
+      "id": "tix-22410",
+      "about": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español (*Uppistandssýning á spænsku) Por primera vez, España y México se unen en un mismo escenario en Islandia. Chadmax y Adrián Lima, dos artistas con años de trayectoria internacional, comparten tarima en una noche pensada para hacerte…",
+      "source": "Tix.is",
+      "title": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español",
+      "start": "2027-01-15T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Exit Nightclub",
+      "price_from": 6000,
+      "currency": "ISK",
+      "category": "Comedy",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22410.jpg?cacheKey=1794841690",
+      "url": "https://tix.is/en/event/22410/mexiko-og-spann-a-islandi-chadmax-adrian-lima-grin-og-tofrasyning-a-spaensku"
+    },
+    {
       "id": "tix-21607",
       "about": "Bergur Ebbi mætir til leiks í Borgarleikhúsið með glænýtt uppistand. Lífsorka fjallar um stóru málin með linsu hversdagsleikans. Til umfjöllunar eru tæknibreytingar, lífsgæðakapphlaupið, barnauppeldi, skemmtanalíf og allir litlu þræðirnir sem fléttast saman og eru uppistaðan í tilverunni. Aðdáendur Bergs Ebba og góðs…",
       "source": "Tix.is",
@@ -5539,26 +5533,8 @@
       "currency": "ISK",
       "category": "Comedy",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21607.jpg?cacheKey=1797622817",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21607.jpg?cacheKey=1798037151",
       "url": "https://tix.is/en/event/21607/lifsorka-bergur-ebbi-uppistand"
-    },
-    {
-      "id": "tix-22410",
-      "about": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español (*Uppistandssýning á spænsku) Por primera vez, España y México se unen en un mismo escenario en Islandia. Chadmax y Adrián Lima, dos artistas con años de trayectoria internacional, comparten tarima en una noche pensada para hacerte…",
-      "source": "Tix.is",
-      "title": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español",
-      "start": "2027-01-15T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Exit Nightclub",
-      "price_from": 6000,
-      "currency": "ISK",
-      "category": "Comedy",
-      "region": null,
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22410.jpg?cacheKey=1794841690",
-      "url": "https://tix.is/en/event/22410/mexiko-og-spann-a-islandi-chadmax-adrian-lima-grin-og-tofrasyning-a-spaensku"
     },
     {
       "id": "tix-22143",
@@ -5598,7 +5574,7 @@
       "price_from": 5900,
       "currency": "ISK",
       "category": "Comedy",
-      "region": null,
+      "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22463.jpg?cacheKey=1795619407",
       "url": "https://tix.is/en/event/22463/asi-gudna-frumburdur-skyldmenna"
     },
@@ -5809,7 +5785,7 @@
       "currency": "ISK",
       "category": "Basketball",
       "sport": true,
-      "region": null,
+      "region": "Reykjanes",
       "national": false,
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156243"
     },
@@ -6743,7 +6719,7 @@
       "price_from": 4200,
       "currency": "ISK",
       "category": "Music",
-      "region": null,
+      "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22794.jpg?cacheKey=1797697179",
       "url": "https://tix.is/en/event/22794/litadyrd-vocal-project"
     },
@@ -6861,7 +6837,7 @@
       "price_from": 7990,
       "currency": "ISK",
       "category": "Comedy",
-      "region": null,
+      "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22654.jpg?cacheKey=1796982474",
       "url": "https://tix.is/en/event/22654/saga-gardarsdottir-uppistand"
     },
@@ -7702,33 +7678,6 @@
       "url": "https://tix.is/en/event/22778/carolin-widmann-einleikstonleikar"
     },
     {
-      "id": "tix-22744",
-      "about": "Í tilefni af 130 ára afmæli Leikfélags Reykjavíkur sláum við til leikhúsveislu! Toi Toi! er söng, skemmti- og sketsasýning þar sem saga Leikfélags Reykjavíkur er rifjuð upp af óvægnum heiðarleika, leikgleði og húmor. Þar mætast tónlist, sketsar, sögur og slúður í litríku ferðalagi um eina merkustu menningarsögu…",
-      "source": "Tix.is",
-      "title": "Toi toi",
-      "start": "2027-01-29T20:00:00+00:00",
-      "more_dates": 5,
-      "last_date": "2027-02-21",
-      "dates": [
-        "2027-01-29T20:00:00+00:00",
-        "2027-01-30T20:00:00+00:00",
-        "2027-02-06T20:00:00+00:00",
-        "2027-02-07T20:00:00+00:00",
-        "2027-02-14T20:00:00+00:00",
-        "2027-02-21T20:00:00+00:00"
-      ],
-      "tickets": {
-        "2027-01-29T20:00": "sold"
-      },
-      "venue": "Reykjavík City Theatre",
-      "price_from": 8200,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22744.jpg?cacheKey=1797622733",
-      "url": "https://tix.is/en/event/22744/toi-toi"
-    },
-    {
       "id": "tix-22268",
       "about": "Blóðbönd er nýjasta tónleikaröð Salarins þar sem einstaklingar tengdir blóðböndum stíga saman á svið. Ólíkar stefnur, ólíkar kynslóðir - sameiginleg rót. Hér eru á ferðinni einlægir tónleikar sem snúast um samspil, fjölskyldubönd og tónlist sem verður aðeins til á milli þeirra sem eiga sameiginlegan hljóðheim.…",
       "source": "Tix.is",
@@ -7750,6 +7699,33 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22268.jpg?cacheKey=1792060135",
       "url": "https://tix.is/en/event/22268/blodbond-asgeir-trausti-steini"
+    },
+    {
+      "id": "tix-22744",
+      "about": "Í tilefni af 130 ára afmæli Leikfélags Reykjavíkur sláum við til leikhúsveislu! Toi Toi! er söng, skemmti- og sketsasýning þar sem saga Leikfélags Reykjavíkur er rifjuð upp af óvægnum heiðarleika, leikgleði og húmor. Þar mætast tónlist, sketsar, sögur og slúður í litríku ferðalagi um eina merkustu menningarsögu…",
+      "source": "Tix.is",
+      "title": "Toi toi",
+      "start": "2027-01-29T20:00:00+00:00",
+      "more_dates": 5,
+      "last_date": "2027-02-21",
+      "dates": [
+        "2027-01-29T20:00:00+00:00",
+        "2027-01-30T20:00:00+00:00",
+        "2027-02-06T20:00:00+00:00",
+        "2027-02-07T20:00:00+00:00",
+        "2027-02-14T20:00:00+00:00",
+        "2027-02-21T20:00:00+00:00"
+      ],
+      "tickets": {
+        "2027-01-29T20:00": "sold"
+      },
+      "venue": "Reykjavík City Theatre",
+      "price_from": 8200,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22744.jpg?cacheKey=1797622733",
+      "url": "https://tix.is/en/event/22744/toi-toi"
     },
     {
       "id": "gamlabio-pernille2027",
@@ -8896,6 +8872,22 @@
       "url": "https://menning.kopavogur.is/event/lesid-fyrir-hunda-39/"
     },
     {
+      "id": "grapevine-organ-midi-aki-asgeirsson",
+      "source": "Grapevine",
+      "title": "Organ & Midi – Áki Ásgeirsson",
+      "subtitle": null,
+      "start": "2027-02-06T12:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hallgrímskirkja, Reykjavík",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Music & Arts",
+      "region": "Reykjavík area",
+      "image": "https://grapevine.is/wp-content/uploads/2017/07/althjodleg-orgel-2017-1024x683.jpg",
+      "url": "https://grapevine.is/event/organ-midi-aki-asgeirsson/",
+      "about": "The latest on culture, music and life in Iceland from the country's biggest and most widely read English-language publication."
+    },
+    {
       "id": "tix-21786",
       "about": "Afi er bestur! Hinn eini sanni Afi er loks mættur í leikhúsið Glæný og fjörug fjölskyldusýning þar sem Afi, sem fyrst birtist sjónvarpsáhorfendum fyrir réttum 40 árum, snýr aftur í töfrandi og ævintýralegri sýningu fyrir börn frá 3ja ára aldri og fjölskyldur. Við sláumst í för með Afa í æsispennandi ferðalag um…",
       "source": "Tix.is",
@@ -9778,24 +9770,6 @@
       "about": "Dominic Halpin is an exceptionally charismatic singer who comes to Hof with his talented band"
     },
     {
-      "id": "tix-22604",
-      "about": "1991 árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að nefna…",
-      "source": "Tix.is",
-      "title": "1991",
-      "start": "2027-02-13T21:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Háskólabíó",
-      "price_from": 8990,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22604.jpg?cacheKey=1793356655",
-      "url": "https://tix.is/en/event/22604/1991"
-    },
-    {
       "id": "tix-22725",
       "about": "OASIS heiðurstónleikar X977 kynnir: OASIS Heiðurstónleikar á Sviðinu 13. febrúar 2027. Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir. Breska hljómsveitin OASIS fagnaði 35 ára starfsafmæli…",
       "source": "Tix.is",
@@ -9812,6 +9786,24 @@
       "region": "South",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22725.jpg?cacheKey=1796043364",
       "url": "https://tix.is/en/event/22725/oasis-heidurstonleikar"
+    },
+    {
+      "id": "tix-22604",
+      "about": "1991 árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að nefna…",
+      "source": "Tix.is",
+      "title": "1991",
+      "start": "2027-02-13T21:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Háskólabíó",
+      "price_from": 8990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22604.jpg?cacheKey=1793356655",
+      "url": "https://tix.is/en/event/22604/1991"
     },
     {
       "id": "gamlabio-ostr-dj-haem-2027",
@@ -12707,22 +12699,6 @@
       "url": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703281000"
     },
     {
-      "id": "hsi-113384",
-      "source": "HSÍ",
-      "title": " – ",
-      "subtitle": "Powerade bikar kvenna 2027",
-      "start": "2027-03-31T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": null,
-      "national": false,
-      "url": "https://www.hsi.is/match/113384"
-    },
-    {
       "id": "kop-35676",
       "source": "Kópavogur",
       "title": "Bókmenntaklúbburinn Hananú!",
@@ -12791,22 +12767,6 @@
       "about": "Á fundinum 1. apríl tökum við fyrir bókina Þar sem hafið glitrar eftir Louise Stömberg."
     },
     {
-      "id": "hsi-113385",
-      "source": "HSÍ",
-      "title": " – ",
-      "subtitle": "Powerade bikar kvenna 2027",
-      "start": "2027-04-02T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": null,
-      "national": false,
-      "url": "https://www.hsi.is/match/113385"
-    },
-    {
       "id": "vrvk-music-hisaishi-stjórnar-hisaishi-sinfóníuhljóm-20270402",
       "source": "Visit Reykjavík",
       "title": "Hisaishi stjórnar Hisaishi - Sinfóníuhljómsveit Íslands",
@@ -12855,22 +12815,6 @@
       "about": "Renée Zellweger er mætt aftur sem okkar eina sanna Bridget, sem er hefur loks nælt í draumaprinsinn! En, það er kominn tími til að skála fyrir slæmum ákvörðunum, ómögulegum karlmönnum og eilífri leit að ástinni! Kampavínið á loft, dagbækurnar ofan í skúffu við horfum saman á sannkallaðri FÖSTUDAGSPARTÍSÝNINGU 2. apríl…"
     },
     {
-      "id": "hsi-113102",
-      "source": "HSÍ",
-      "title": " – ",
-      "subtitle": "Powerade bikar karla 2027",
-      "start": "2027-04-03T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Handball",
-      "sport": true,
-      "region": null,
-      "national": false,
-      "url": "https://www.hsi.is/match/113102"
-    },
-    {
       "id": "kop-35698",
       "source": "Kópavogur",
       "title": "Lesið fyrir hunda",
@@ -12885,24 +12829,6 @@
       "category": "Culture & Learning",
       "region": "Reykjavík area",
       "url": "https://menning.kopavogur.is/event/lesid-fyrir-hunda-41/"
-    },
-    {
-      "id": "tix-22660",
-      "about": "Á Móti Sól fagnar 30 ára ferli með stórtónleikum í Hofi. Ein vinsælasta og langlífasta hljómsveit landsins, Á Móti Sól, á 30 ára starfsafmæli – og það verður fagnað með stórkostlegri skemmtun. Frá fyrstu skrefum hefur Á Móti Sól verið órjúfanlegur hluti af íslenskri tónlistarsögu. Lög eins og \"Flottur\", \"Spenntur\"…",
-      "source": "Tix.is",
-      "title": "Á Móti Sól 30 ára",
-      "start": "2027-04-03T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Menningarfélag Akureyrar",
-      "price_from": 9990,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22660.jpg?cacheKey=1794571718",
-      "url": "https://tix.is/en/event/22660/a-moti-sol-30-ara"
     },
     {
       "id": "tix-22357",
@@ -12924,6 +12850,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22357.jpg?cacheKey=1791472023",
       "url": "https://tix.is/en/event/22357/baksvid"
+    },
+    {
+      "id": "tix-22660",
+      "about": "Á Móti Sól fagnar 30 ára ferli með stórtónleikum í Hofi. Ein vinsælasta og langlífasta hljómsveit landsins, Á Móti Sól, á 30 ára starfsafmæli – og það verður fagnað með stórkostlegri skemmtun. Frá fyrstu skrefum hefur Á Móti Sól verið órjúfanlegur hluti af íslenskri tónlistarsögu. Lög eins og \"Flottur\", \"Spenntur\"…",
+      "source": "Tix.is",
+      "title": "Á Móti Sól 30 ára",
+      "start": "2027-04-03T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 9990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22660.jpg?cacheKey=1794571718",
+      "url": "https://tix.is/en/event/22660/a-moti-sol-30-ara"
     },
     {
       "id": "akureyri-tokum-skrefid-9-202512071002-202704041000",
