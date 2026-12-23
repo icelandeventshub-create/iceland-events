@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:14:09Z",
+  "updated": "2026-12-23T09:00:18Z",
   "heading": "This week's picks",
   "base": "https://icelandeventshub-create.github.io/iceland-events/",
   "items": [
@@ -10,6 +10,7 @@
       "date": "",
       "venue": "Þjóðleikhúsið",
       "why": "These shows are weekly and always very entertaining. A super talented group with a guest star. Definitely recommend checking it out!",
+      "by": "",
       "button": "",
       "image": "featured/f48abcd5b4aa7205.jpg"
     },
@@ -20,6 +21,7 @@
       "date": "",
       "venue": "Salurinn",
       "why": "Ragga Gísla is a national icon, you do not want to miss this!",
+      "by": "",
       "button": "",
       "image": "featured/b732f4cb78cc9bd8.jpg"
     },
@@ -30,16 +32,18 @@
       "date": "",
       "venue": "Harpa",
       "why": "Comedic golden duo celebrating their 30th birthday!",
+      "by": "",
       "button": "",
       "image": "featured/0c9e7357bece6d05.jpg"
     },
     {
       "link": "https://tix.is/en/event/21580/vitringarnir-3-2026",
-      "title": "Vitringarnir 3",
-      "start": "2026-12-21T20:00:00.000Z",
+      "title": "Vitringarnir 3 - 2026",
+      "start": "2026-12-22T19:00:00+00:00",
       "date": "",
       "venue": "Harpa",
       "why": "Super funny, entertaining, and everyone is very talented",
+      "by": "",
       "button": "",
       "image": "featured/089a1eca4d71ea49.jpg"
     },
@@ -50,6 +54,7 @@
       "date": "",
       "venue": "Sykursalurinn",
       "why": "Killer lineup of Iceland's best comedians that will guarantee a good time.",
+      "by": "",
       "button": "",
       "image": "featured/0cff6c0ce15f6ab2.jpg"
     },
@@ -60,6 +65,7 @@
       "date": "",
       "venue": "Tjarnarbíó",
       "why": "Birna is one of the best in the game, she is always super entertaining and we cannot recommend this enough!",
+      "by": "",
       "button": "",
       "image": "featured/89040f3e7e4b217d.jpg"
     },
@@ -70,8 +76,9 @@
       "date": "",
       "venue": "Reykjavík City Theatre",
       "why": "There is a reason why this show is always sold out. The actors are phenomenal, the music and story are beautiful. You won't want to miss out on this!",
+      "by": "",
       "button": "",
-      "image": "featured/2114b02856fb41c3.jpg"
+      "image": "featured/1e22e8df90875815.jpg"
     },
     {
       "link": "https://www.harpa.is/en/events/22700",
@@ -80,6 +87,7 @@
       "date": "",
       "venue": "Hörpuhorn, Harpa, Reykjavík",
       "why": "Christmas caroling season is starting :)",
+      "by": "",
       "button": "",
       "image": "featured/c2777fe95fb04f47.jpg"
     }
