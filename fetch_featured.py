@@ -45,7 +45,7 @@ TIMEOUT = 25
 
 
 # ---------------------------------------------------------------- featured.txt
-FIELDS = {"link", "url", "why", "title", "date", "venue", "image", "button", "place", "where"}
+FIELDS = {"link", "url", "why", "title", "date", "venue", "image", "button", "place", "where", "by"}
 
 
 def read_source(path):
@@ -305,6 +305,7 @@ def main():
             "date": p.get("date", ""),
             "venue": val("venue") or prev.get("venue") or "",
             "why": p.get("why", ""),
+            "by": p.get("by", ""),
             "button": p.get("button", ""),
             "image": "",
         }
