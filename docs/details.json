@@ -9,11 +9,6 @@
   "image": "https://www.northiceland.is/static/calendar/images/lg/yule-lads-3581.png?v=1794137081",
   "checked": "2026-11-08"
  },
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-146/": {
-  "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
-  "checked": "2026-11-08"
- },
  "https://menning.kopavogur.is/event/hannyrdaklubburinn-kadlin-224/": {
   "about": "Hannyrðaklúbburinn Kaðlín hittist alla miðvikudaga á 2. hæð aðalsafns. Heitt á könnunni og öll velkomin!",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Kadlin_Sigga_2026-1024x683.avif",
@@ -224,29 +219,14 @@
   "image": "https://mos.is/wp-content/uploads/2026/03/kids_snow.jpg",
   "checked": "2026-11-24"
  },
- "https://www.harpa.is/en/events/22599": {
-  "about": "International Festival in a unique venue The Reykjavík Early Music Festival is Reykjavík's first international festival dedicated to early music and historically informed performance. Launched in March 2024 at the iconic Harpa Concert Hall, the festival has quickly established itself as a vibrant meeting place for…",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/d184054ea508985ba111e35f18c77f19c49157fd-1920x1080.png?w=1200&q=80&fm=jpg&fit=max",
-  "checked": "2026-11-24"
- },
  "https://www.harpa.is/en/events/22600": {
   "about": "The Bachcelona Festival continues its complete cycle of J.S. Bach’s cantatas, which has featured renowned conductors such as Ton Koopman, Shunske Sato, Václav Luks, and Masaaki Suzuki. On this occasion, we present a program featuring the soloists of the Salvat Foundation, accompanied by the Bachcelona Consort. The…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/0b514092af5a3b820de7834853fb998f5ce07114-1920x1080.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-24"
  },
- "https://menning.kopavogur.is/event/nattfatakosi-2/": {
-  "about": "Bergrún og Tindur bjóða krökkum að koma í náttfatakósí og upplestur á bókasafninu. Komið í uppáhalds náttfötunum ykkar.",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/Nattfata_22des-1.jpg",
-  "checked": "2026-11-25"
- },
  "https://menning.kopavogur.is/event/aevintyrajoga/": {
   "about": "Þóra Rós jógakennari og höfundur barnabókarinnar Viltu koma með í ævintýri? verður gestur okkar á bókasafninu.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/11/AEvintyrajoga.png",
-  "checked": "2026-11-25"
- },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-8": {
-  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
-  "image": "",
   "checked": "2026-11-25"
  },
  "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/thorrablot-ibv": {
@@ -384,21 +364,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-11-29"
  },
- "https://www.south.is/is/ferdaupplysingar/vidburdir/tengsl-ii-konur": {
-  "about": "TENGSL II konur Brú yfir haf og meginlönd – tengir menningarheima, mótar frásagnir Verk Birgit Graschopf, Kristínar Gunnlaugsdóttur, Sigríðar Rut Marrow, Tönju Prušnik, Ramonu Schnekenburger og Huldu Vilhjálmsdóttur eiga sér sameiginlegan snertiflöt í næmi fyrir því sem verður til á mörkum ólíkra h...",
-  "image": "https://www.south.is/static/calendar/images/lg/submit_1787318104.jpg?v=1796018489",
-  "checked": "2026-11-30"
- },
- "https://www.south.is/is/ferdaupplysingar/vidburdir/halldor-ragnarsson-true-untrue": {
-  "about": "Núna, kannski meira en nokkru sinni fyrr í sögunni, eru mörkin milli sannleika og skáldskapar – og framsetning þeirra – orðin óljós. Yngri kynslóðir meta ljósmyndina nú með þeirri viðbótarsíu að þurfa að greina hvort hún hafi verið búin til með gervigreind eða ekki, á meðan eldri kynslóðir litu á he...",
-  "image": "https://www.south.is/static/calendar/images/lg/submit_1787318596.jpg?v=1796018489",
-  "checked": "2026-11-30"
- },
- "https://www.south.is/is/ferdaupplysingar/vidburdir/weronika-balcerak-lukas-bury-the-golden-circle": {
-  "about": "Opnun sýningarinnar Gullni hringurinn eftir Austur-Íslendinga – Weroniku Balcerak og Lukas Bury – fer fram í LÁ Listasafni Árnesinga laugardaginn 12. september.Á opnunardeginum verður gjörningur listamannanna í beinni útsendingu frá rútu á Gullna hringnum til safnsins. Rútan kemur síðan að safninu þ...",
-  "image": "https://www.south.is/static/calendar/images/lg/submit_1787318894.jpg?v=1796018489",
-  "checked": "2026-11-30"
- },
  "https://hafnarfjordur.is/vidburdur/planeta-skynjunarleikstund-3/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
@@ -412,11 +377,6 @@
  "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1750": {
   "about": "",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796037518.png?v=1796108745",
-  "checked": "2026-12-01"
- },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-9": {
-  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
-  "image": "",
   "checked": "2026-12-01"
  },
  "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-76/": {
@@ -449,29 +409,14 @@
   "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1796221416.png?v=1796283830",
   "checked": "2026-12-03"
  },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-10": {
-  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
-  "image": "",
-  "checked": "2026-12-03"
- },
  "https://hafnarfjordur.is/vidburdur/jolasveinarnir-og-trollin/": {
   "about": "",
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/leikhopurinn-Jolagledi.jpg",
   "checked": "2026-12-04"
  },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuaevintyri-a-akureyri-1": {
-  "about": "Aðventuævintýri Aðventuævintýri á Akureyri hefst með því að ljósin eru tendruð á jólatrénu á Ráðhústorgi Njótum töfra aðventunnar Aðventuævintýri á Akureyri hefst 29. nóvember 2026 með því að ljósin eru tendruð á jólatrénu á Ráðhústorgi en tréð er gjöf frá Randers vinabæ Akureyrar í Danmö...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1786700884.jpg?v=1796479163",
-  "checked": "2026-12-05"
- },
  "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember": {
   "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins.",
   "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796379659.png?v=1796480039",
-  "checked": "2026-12-05"
- },
- "https://idno.is/vidburdur/rokkad-jolaball-abbadis-i-idno": {
-  "about": "Rífandi stemmning og mikið fjör Abbadís býður upp á rífandi stemningu og mikið fjör í hinu víðfræga Iðnó! Öllu verður tjaldað til, rokkið verður þungt, t",
-  "image": "https://idno.is/__l5e/assets-v1/30861083-d525-4e4e-997a-237d2ee6ecb7/abbadis-jolaball.jpeg",
   "checked": "2026-12-05"
  },
  "https://www.visitakureyri.is/en/whats-on/mak-nykveikt-tungl-kammerkor-nordurlands-undir-stjorn-gudmundar-ola-gunnarssonar-1": {
@@ -522,11 +467,6 @@
  "https://menning.kopavogur.is/event/fra-jadri-til-synileika/": {
   "about": "Saga hinsegin baráttunnar á Íslandi er saga fólks sem krafðist sýnileika, virðingar og jafnra réttinda. En hvernig hófst sú vegferð? Hverjir stóðu í fremstu",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
-  "checked": "2026-12-08"
- },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/baejarstjornarfundur-11": {
-  "about": "Bæjarstjórnarfundur í Ráðhúsi Vestmannaeyja",
-  "image": "",
   "checked": "2026-12-08"
  },
  "https://hafnarfjordur.is/vidburdur/jokullinn-kristbergur-o-petursson/": {
@@ -623,16 +563,6 @@
   "about": "Á árunum 1912 til 1924 urðu miklar breytingar í stefnum vestrænnar tónlistar.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-05-Fra-helgisidum-til-rapsodiu-1920x1080-A-1024x576.avif",
   "checked": "2026-12-16"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/skotuhladbord-a-sauda": {
-  "about": "Á Þorláksmessu verður boðið upp á veglegt skötuhlaðborð á Sauðá á Sauðárkróki þar sem íslenskar jólahefðir verða í fyrirrúmi. Á hlaðborðinu verður meðal annars síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauð í forrétt. Í aðalrétt verður skata, tindabikkja, saltfiskur, hamsar og hnoðmö...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498913.png?v=1797504456",
-  "checked": "2026-12-17"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/fersk-skata-a-lyst": {
-  "about": "Þorláksmessuskata á LYST 🎄 Njóttu notalegrar stundar í Lystigarðinum á Akureyri á Þorláksmessu! Í hádeginu verður boðið upp á ferska skötu á LYST. Skatan er ekki kæst og því tilvalinn kostur fyrir þau sem vilja njóta þessarar jólahefðar án skötulyktarinnar. Venjulegur matseðill verður einnig í bo...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498756.jpg?v=1797504456",
-  "checked": "2026-12-17"
  },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolakviss-a-holtinu": {
   "about": "Safnaðu saman góðu liði og taktu þátt í skemmtilegu jólakvissi á Holtinu annan í jólum! Húsið opnar kl. 20:00 og verður bæði bar og barmatseðill í boði. Kvissið hefst kl. 21:00. 📅 26. desember⏰ Kl. 21:00📍 Holtið Kitchen Bar🎟️ Þátttökugjald: 1.000 kr. Fjórir til sex þátttakendur í hverju liði. Ti...",
@@ -823,5 +753,40 @@
   "about": "",
   "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
   "checked": "2026-12-22"
+ },
+ "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/skotuhladbord-a-sauda": {
+  "about": "Skötuhlaðborð á Sauðá á Þorláksmessu frá kl. 11:30-13:30Forréttir:Síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauðAðalréttir: Skata, tindabikkja, saltfiskur, hamsar og hnoðmörEftirréttir:Kaffi, smákökur og konfekt6.990 kr. ...",
+  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796227725.png?v=1798017359",
+  "checked": "2026-12-23"
+ },
+ "https://menning.kopavogur.is/event/leslyndi-satu-ramo/": {
+  "about": "Gestur Leslyndis í janúar er glæpasagnahöfundurinn Satu Rämö. Satu fæddist í Finnlandi árið 1980 en hefur búið á Íslandi um árabil og þar af undanfarin ár á",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/mynd-1024x683.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://www.visitakureyri.is/en/whats-on/skilabodaskjodan-heimsaekir-sogustund": {
+  "about": "Would you like to meet Maddamamma and Dreitill the forest dwarf?Maddamamma and Dreitill the forest dwarf are traveling from the Fairytale Forest to read from Skilaboðaskjóðan at Amtsbókasafnið on Thursday, January 7th, at 16:30.We look forward to sharing a magical time with you. Everyone is warmly w...",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797936444.png?v=1798019018",
+  "checked": "2026-12-23"
+ },
+ "https://menning.kopavogur.is/event/odur-til-songleiksins-2/": {
+  "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR!",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/10/Odur-til-songleiksins-1920x1080-1.jpg",
+  "checked": "2026-12-23"
+ },
+ "https://www.visitakureyri.is/en/whats-on/foreldrafraedslumorgunn-2": {
+  "about": "Understanding a Child’s Play – Schema-based Behavior and Sensory Play",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797936828.png?v=1798019018",
+  "checked": "2026-12-23"
+ },
+ "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749": {
+  "about": "",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797936626.png?v=1798019018",
+  "checked": "2026-12-23"
+ },
+ "https://www.visitreykjanes.is/is/ferdalagid/vidburdir/oasis-heidurstonleikar": {
+  "about": "Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir.",
+  "image": "https://www.visitreykjanes.is/static/calendar/images/lg/submit_1796218637.jpg?v=1798017162",
+  "checked": "2026-12-23"
  }
 }
