@@ -54,6 +54,12 @@
       who.addEventListener("change", function () { before = null; }); var cl = root.querySelector(".ie-clear"); if (cl) cl.addEventListener("click", function () { before = null; });
     }
 
+    /* a new sport starts fresh: teams, dates, places and men/women chosen for the last one are cleared first */
+    var bar = root.querySelector(".ie-cats");
+    if (bar) bar.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"), c = root.querySelector(".ie-clear"); if (b && c && !c.hidden && b.getAttribute("aria-selected") !== "true") c.click();
+    }, true);
+
     /* until a sport is chosen there's no table, so say how to get one */
     var catBar = root.querySelector(".ie-cats"), tip = document.createElement("p"); tip.className = "iet-tip";
     function hint() {
