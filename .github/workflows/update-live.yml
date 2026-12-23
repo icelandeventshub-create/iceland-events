@@ -3,7 +3,7 @@ name: Update tickets, free events and today's line
 on:
   workflow_dispatch:          # "Run workflow" button
   schedule:
-    - cron: "47 */2 * * *"    # every two hours, at 47 minutes past
+    - cron: "9,39 * * * *"    # asks twice an hour; it does the work about every other hour
 
 permissions:
   contents: write
@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: live
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   live:
@@ -20,16 +20,36 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # GitHub often starts scheduled runs hours late, so this asks several times and skips when it's already done.
+      - name: Is there anything to do?
+        id: fresh
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timezone
+          try:
+              t = datetime.fromisoformat(json.load(open("docs/live.json"))["updated"].replace("Z", "+00:00"))
+              age = (datetime.now(timezone.utc) - t).total_seconds() / 3600
+          except Exception:
+              age = 999
+          skip = os.environ["GITHUB_EVENT_NAME"] == "schedule" and age < 1.6
+          print("skip=" + ("yes" if skip else "no"))
+          PY
+
       - uses: actions/setup-python@v5
+        if: steps.fresh.outputs.skip != 'yes'
         with:
           python-version: "3.12"
 
       - run: pip install "requests>=2.31" "beautifulsoup4>=4.12" "lxml>=5.0"
+        if: steps.fresh.outputs.skip != 'yes'
 
       - name: Read the ticket labels and choose today's main event
+        if: steps.fresh.outputs.skip != 'yes'
         run: python fetch_live.py
 
       - name: Save
+        if: steps.fresh.outputs.skip != 'yes'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
@@ -47,6 +67,7 @@ jobs:
           exit 1
 
       - name: Publish the website (ask GitHub Pages to rebuild)
+        if: steps.fresh.outputs.skip != 'yes'
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Couldn't ask GitHub Pages to rebuild; it will update on the next save"
         env:
           GH_TOKEN: ${{ github.token }}

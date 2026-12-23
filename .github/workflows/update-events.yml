@@ -2,7 +2,12 @@ name: Update Iceland events
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # every day at 05:17 Reykjavik time (UTC)
+    - cron: "11 1 * * *"     # GitHub can be hours late, so ask several times through the night;
+    - cron: "37 3 * * *"     # whichever starts first does the work and the rest skip
+    - cron: "52 4 * * *"
+    - cron: "23 6 * * *"
+    - cron: "41 8 * * *"
+    - cron: "19 14 * * *"    # and once more in the afternoon
   workflow_dispatch:        # adds a "Run workflow" button for manual runs
   push:
     paths:
@@ -22,34 +27,58 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # GitHub often starts scheduled runs hours late, so this asks several times and skips when it's already done.
+      - name: Is there anything to do?
+        id: fresh
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import datetime, timezone
+          try:
+              t = datetime.fromisoformat(json.load(open("docs/events.json"))["generated_at"].replace("Z", "+00:00"))
+              age = (datetime.now(timezone.utc) - t).total_seconds() / 3600
+          except Exception:
+              age = 999
+          skip = os.environ["GITHUB_EVENT_NAME"] == "schedule" and age < 9
+          print("skip=" + ("yes" if skip else "no"))
+          PY
+
       - uses: actions/setup-python@v5
+        if: steps.fresh.outputs.skip != 'yes'
         with:
           python-version: "3.12"
 
       - run: pip install -r requirements.txt
+        if: steps.fresh.outputs.skip != 'yes'
 
       - name: Install the hidden browser (for KKÍ basketball pages)
+        if: steps.fresh.outputs.skip != 'yes'
         run: python -m playwright install --with-deps chromium
         continue-on-error: true   # if this fails, everything except basketball still updates
 
       - name: Collect events
+        if: steps.fresh.outputs.skip != 'yes'
         run: python scrape_events.py
 
       - name: Collect league tables (sports page)
+        if: steps.fresh.outputs.skip != 'yes'
         run: python fetch_standings.py
         continue-on-error: true   # if a table can't be read, yesterday's copy stays
 
       - name: Collect match results (sports page History)
+        if: steps.fresh.outputs.skip != 'yes'
         run: python fetch_results.py
         continue-on-error: true   # if a site can't be read, the results already saved stay
 
       - name: Collect cinema showtimes
+        if: steps.fresh.outputs.skip != 'yes'
         run: python fetch_movies.py
         continue-on-error: true
         env:
           KVIKMYNDIR_API_KEY: ${{ secrets.KVIKMYNDIR_API_KEY }}
 
       - name: Commit updated feeds
+        if: steps.fresh.outputs.skip != 'yes'
         run: |
           git config user.name "events-bot"
           git config user.email "events-bot@users.noreply.github.com"
@@ -59,6 +88,7 @@ jobs:
           git push
 
       - name: Publish the website (ask GitHub Pages to rebuild)
+        if: steps.fresh.outputs.skip != 'yes'
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Couldn't ask GitHub Pages to rebuild; it will update on the next save"
         env:
           GH_TOKEN: ${{ github.token }}
