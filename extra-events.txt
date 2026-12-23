@@ -44,3 +44,14 @@
 # repeat: weekly
 # until: 2027-02-28
 # link: https://example.is/
+
+
+title: New Year's Eve bonfires in Reykjavík
+date: 2026-12-31
+time: 20:30
+venue: Ten places around Reykjavík
+region: Reykjavík area
+category: Outdoors
+subtitle: Usually lit around 20:30, if the wind allows
+price: 0
+link: https://www.icelandeventshub.com/new-year
