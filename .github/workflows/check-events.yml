@@ -1,0 +1,45 @@
+name: Check the events for mistakes
+
+on:
+  schedule:
+    - cron: "23 7 * * *"     # every morning at 07:23, after the event list has updated
+  workflow_dispatch:         # adds a "Run workflow" button
+
+permissions:
+  contents: read
+  issues: write              # keeps one issue called "Things to check on the site"
+
+concurrency:
+  group: check-events
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 80    # enough history to compare with yesterday
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Look for mistakes
+        run: python check_events.py
+
+      - name: Update the to-do list
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          TITLE="Things to check on the site"
+          NUM=$(gh issue list --state open --limit 100 --json number,title,author --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          if [ -s check-report.md ]; then
+            { echo "This list is rewritten every morning. Things disappear from it once they're fixed."; echo; cat check-report.md; } > body.md
+            if [ -n "$NUM" ]; then gh issue edit "$NUM" --body-file body.md
+            else gh issue create --title "$TITLE" --body-file body.md --assignee "${{ github.repository_owner }}" || gh issue create --title "$TITLE" --body-file body.md; fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "Nothing looks wrong today."
+          fi
