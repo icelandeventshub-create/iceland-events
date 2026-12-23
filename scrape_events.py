@@ -150,7 +150,7 @@ MOYA_CALENDARS = [
     ("Akranes", "https://www.akranes.is/mannlif/afthreying/vidburdadagatal", "West & Westfjords"),
     ("Skagafjörður", "https://www.skagafjordur.is/is/mannlif/vidburdir", "North"),
 ]
-MOYA_DETAIL_PAGES = 12           # new event pages read per site per run (start time, venue); later runs do the rest
+MOYA_DETAIL_PAGES = 20           # new event pages read per site per run (start time, venue); later runs do the rest
 MAX_RANGE_DAYS = 31              # multi-day listings longer than this (exhibitions) are only shown on opening day
 
 # ---- Other town calendars
@@ -408,6 +408,41 @@ def tix_event_links():
     return links
 
 
+TIX_LABELS = {"sold out": "sold", "uppselt": "sold", "few left": "few", "few tickets left": "few", "örfá sæti": "few", "fáir miðar": "few"}
+NOT_EVENTS = re.compile(r"festival pass|hátíðarpass|season ticket|áskriftarkort|gjafabréf|gift card", re.I)
+
+
+def tix_shows(soup, event_id, now):
+    """{start: "sold" | "few" | None} for every performance on a Tix event page.
+
+    The page's own summary only has the first night, so each performance is read from its
+    ticket link (.../tickets/<event>/<performance>/), which holds its month, day, time and label.
+    Some give the year; the rest are in date order, so each is the first such date after the last."""
+    shows, earliest = {}, (now - timedelta(days=1)).date()
+    for a in soup.find_all("a", href=re.compile(rf"/tickets/{event_id}/\d+")):
+        parts = [t.strip() for t in a.stripped_strings]
+        text = " ".join(parts)
+        clock = re.search(r"\b(\d{1,2}):(\d{2})\s*([AP]M)\b", text)
+        full = re.search(r"\b([A-Z][a-z]+) (\d{1,2}), (\d{4})\b", text)
+        month = month_no(full.group(1)) if full else next((month_no(p) for p in parts if re.fullmatch(r"[A-Z][a-z]{2,8}", p) and month_no(p)), None)
+        day = int(full.group(2)) if full else next((int(p) for p in parts if re.fullmatch(r"\d{1,2}", p)), None)
+        if not (clock and month and day):
+            continue
+        hour = int(clock.group(1)) % 12 + (12 if clock.group(3) == "PM" else 0)
+        for year in ([int(full.group(3))] if full else [earliest.year, earliest.year + 1]):
+            try:
+                d = datetime(year, month, day, hour, int(clock.group(2)), tzinfo=timezone.utc)
+            except ValueError:                     # 29 February in an ordinary year
+                continue
+            if d.date() >= earliest:
+                earliest = d.date()
+                label = next((TIX_LABELS[p.lower()] for p in parts if p.lower() in TIX_LABELS), None)
+                rank = [None, "few", "sold"].index  # two halls at the same time: the better one counts
+                shows[d] = min(shows[d], label, key=rank) if d in shows else label
+                break
+    return shows
+
+
 def scrape_tix(now, until):
     events = []
     links = tix_event_links()
@@ -417,10 +452,14 @@ def scrape_tix(now, until):
         if not html:
             continue
         objs, soup = find_ld_events(html)
-        dates = sorted(d for d in (parse_dt(o.get("startDate")) for o in objs) if d and now <= d <= until)
-        if not dates:
+        shows = tix_shows(soup, event_id, now)
+        summary = {d for d in (parse_dt(o.get("startDate")) for o in objs) if d}
+        dates = sorted(d for d in (set(shows) or summary) if now <= d <= until)
+        if not dates or not objs:
             continue
-        first = next(o for o in objs if parse_dt(o.get("startDate")) == dates[0])
+        first = next((o for o in objs if parse_dt(o.get("startDate")) == dates[0]), objs[0])
+        if NOT_EVENTS.search(first.get("name") or ""):
+            continue
         loc = first.get("location") or {}
         if isinstance(loc, list):
             loc = loc[0] if loc else {}
@@ -444,7 +483,8 @@ def scrape_tix(now, until):
             "more_dates": len(dates) - 1,
             "last_date": dates[-1].date().isoformat() if len(dates) > 1 else None,
             "dates": date_list(dates),
-            "venue": loc.get("name", "") if isinstance(loc, dict) else str(loc),
+            "tickets": {d.isoformat()[:16]: shows[d] for d in dates if shows.get(d)} or None,
+            "venue": (loc.get("name") or "").strip() if isinstance(loc, dict) else str(loc).strip(),
             "price_from": offers.get("price") if isinstance(offers, dict) else None,
             "currency": offers.get("priceCurrency", "ISK") if isinstance(offers, dict) else "ISK",
             "category": category,
@@ -814,7 +854,7 @@ def scrape_hvirfill(now, until):
         tickets = ((e.get("media") or {}).get("tickets") or "")
         tix = re.search(r"tix\.is/.*?(\d{4,})", tickets)
         events.append({
-            "id": f"rvk-{e.get('id')}",
+            "id": f"rvk-{e.get('parent') or e.get('id')}",       # stays the same, so saved events and invites keep working
             "source": "Reykjavík city",
             "title": title,
             "subtitle": None,
@@ -1494,8 +1534,43 @@ def bioparadis_showtimes(html, now):
     return out
 
 
+def bioparadis_programme(html, now, until):
+    """One event per film, with every showing in the days on Bíó Paradís's front page."""
+    films = {}
+    for box in soup_of(html).select("div.shows[id^='shows_']"):
+        try:
+            day = datetime.fromisoformat(box["id"][6:]).replace(tzinfo=UTC)
+        except ValueError:
+            continue
+        for li in box.select("ul > li"):
+            link = li.select_one("h4 a[href]")
+            if not link:
+                continue
+            for t in li.select(".top-showtime"):
+                hh, mm = clock_of(text_of(t), (None, None))
+                if hh is None:
+                    continue
+                start = day.replace(hour=hh, minute=mm)
+                if not now - timedelta(hours=3) <= start <= until:
+                    continue
+                f = films.setdefault(link["href"], {"title": text_of(link), "starts": set(), "img": None})
+                f["starts"].add(start)
+                img = li.select_one("img[src^='http']")
+                f["img"] = f["img"] or (img["src"] if img else None)
+    out = []
+    for href, f in films.items():
+        starts = sorted(f["starts"])
+        out.append(make_event("Bíó Paradís", "bioparadis-film-" + href.strip("/").split("/")[-1].split("_")[0], f["title"], starts[0],
+                              urljoin(BIOPARADIS_SITE, href), venue="Bíó Paradís", region=CAPITAL, category="Arts & Theatre",
+                              image=f["img"], dates=starts, more_dates=len(starts) - 1, last_date=starts[-1].date().isoformat()))
+    return out
+
+
 def scrape_bioparadis(now, until):
     events = []
+    front = get(BIOPARADIS_SITE)
+    if front:
+        events.extend(bioparadis_programme(front, now, until))
     html = get(urljoin(BIOPARADIS_SITE, "vidburdir/"))
     if html:                                       # festivals, marathons: a few days each
         for li in soup_of(html).select("li.film"):
@@ -1832,6 +1907,9 @@ def moya_detail(url, fallback_venue):
     hh, mm = clock_of(text_of(s.select_one(".entry__view--top .date, .entryIntro .date, span.date")), (None, None))
     loc = s.select_one(".item.location, .location")
     venue = re.sub(r"^\s*(Staðsetning|Location)\s*", "", text_of(loc), flags=re.I) if loc else ""
+    if not venue:                                  # many write it in the text, after a pin
+        pin = re.search(r"📍\s*([^\n📅⏰🎟🍴🕚]{3,80})", s.get_text("\n"))
+        venue = pin.group(1).strip(" .,") if pin else ""
     return hh, mm, venue or fallback_venue
 
 
@@ -1865,14 +1943,19 @@ def scrape_moya_site(name, url, default_region, now, until):
         start, note = listing_start(span[0], span[1], hh or 0, mm or 0, now)
         if not start or start > until:
             continue
-        if hh is None and urlparse(href).netloc == urlparse(url).netloc:
-            prev = PREVIOUS_BY_URL.get(href)
-            if prev and prev.get("start", "")[:10] == f"{start:%Y-%m-%d}":
-                hh, mm = int(prev["start"][11:13]), int(prev["start"][14:16])
+        if (hh is None or not venue) and urlparse(href).netloc == urlparse(url).netloc:
+            prev = PREVIOUS_BY_URL.get(href) or {}
+            same = prev.get("start", "")[:10] == f"{start:%Y-%m-%d}"
+            known = same and prev.get("venue") and (hh is not None or prev["start"][11:16] != "00:00")
+            if known or details >= MOYA_DETAIL_PAGES:      # read before (or enough pages for today)
+                if same and hh is None and prev["start"][11:16] != "00:00":
+                    hh, mm = int(prev["start"][11:13]), int(prev["start"][14:16])
                 venue = venue or prev.get("venue", "")
-            elif details < MOYA_DETAIL_PAGES and not note:
+            else:                                  # something is missing: look on the event's own page
                 details += 1
-                hh, mm, venue = moya_detail(href, venue)
+                h2, m2, venue = moya_detail(href, venue or prev.get("venue", ""))
+                if hh is None and not note:
+                    hh, mm = h2, m2
             if hh is not None:
                 start = start.replace(hour=hh, minute=mm)
         category = next((c for c, pat in MOYA_CODES if re.search(pat, codes)), None)
@@ -1965,7 +2048,8 @@ def scrape_mosfellsbaer(now, until):
         if not title:                              # card has no heading: take the line before the date
             i = strings.index(full) if full in strings else 0
             title = strings[i - 1] if i > 0 else href.rstrip("/").split("/")[-1].replace("-", " ").capitalize()
-        venue = labels[-1] if labels else ""
+        after = strings[strings.index(full) + 1:]    # the date, then the time, then the place
+        venue = next((x for x in after if not CLOCK.search(x)), "")
         events.append(make_event("Mosfellsbær", "mos-" + href.rstrip("/").split("/")[-1], title, start, href,
                                  venue=f"{venue}, Mosfellsbæ" if venue else "Mosfellsbær", region=CAPITAL,
                                  subtitle=note, category=guess_category(title + " " + " ".join(labels))))
@@ -2136,6 +2220,10 @@ def load_extra_events(now, until):
 COMMON_WORDS = set()             # words in many titles ("jólatónleikar", "airwaves"): no help in matching
 
 
+def days_listed(o):
+    return {d[:10] for d in (o.get("dates") or [o["start"]])}
+
+
 def similar_listed(e, listed):
     """True when another source already lists an event on the same day whose title shares
     most of this one's distinctive words (half or more of the shorter title's), in the same region."""
@@ -2143,7 +2231,7 @@ def similar_listed(e, listed):
     if not words:
         return False
     for o in listed:
-        if o["start"][:10] != day or o["source"] == e["source"] or o.get("sport"):
+        if day not in days_listed(o) or o["source"] == e["source"] or o.get("sport"):
             continue
         if e.get("region") and o.get("region") and e["region"] != o["region"]:
             continue
@@ -2172,7 +2260,8 @@ def dedupe(events):
             continue   # already listed (the city calendar often links to the same Tix event)
         if prefix in ("sena", "idno", "kop", "hfj"):
             day, words = e["start"][:10], _words(e["title"])
-            if any(o["start"][:10] == day and words & _words(o["title"]) for o in out):
+            words -= COMMON_WORDS
+            if any(day in days_listed(o) and words & _words(o["title"]) and (not e.get("region") or not o.get("region") or e["region"] == o["region"]) for o in out):
                 continue   # same show already listed from Tix or another source
         elif not e.get("sport") and e["source"] not in ("Tix.is", "Extra events") and similar_listed(e, out):
             continue       # same event already listed by a venue or another calendar
@@ -2284,6 +2373,14 @@ BLOCKED_PEOPLE = re.compile(
     r"veðurgu[ðd]|vedurgud|weather\s*god|"
     r"(?<!\w)ingó(?:s)?(?!\w)",
     re.I)
+
+
+# Town council meetings and the like are in the towns' calendars, but nobody goes there for a night out.
+MEETINGS = re.compile(r"(bæjarstjórnar|sveitarstjórnar|bæjarráðs|byggðarráðs|byggðaráðs|hreppsnefndar|nefndar)fund|(council|board) meeting", re.I)
+
+
+def filter_meetings(events):
+    return [e for e in events if not MEETINGS.search(e.get("title") or "") and not NOT_EVENTS.search(e.get("title") or "")]
 
 
 def filter_blocked(events):
@@ -2492,7 +2589,7 @@ def main():
         all_events.extend(found)
 
     events = retag_comedy(retag_kids(filter_church_events(dedupe(all_events))))
-    events = filter_blocked(add_details(events, now.date().isoformat()))
+    events = filter_blocked(add_details(filter_meetings(events), now.date().isoformat()))
     for e in events:
         e.pop("tix_id", None)
 
