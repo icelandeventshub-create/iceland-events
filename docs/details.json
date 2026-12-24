@@ -1,19 +1,4 @@
 {
- "https://www.visitakureyri.is/en/whats-on/httpswwwvisitakureyriisissee-and-dohatidir-vidburdirchirstmas-holidays-in-akureyri-december-january-4": {
-  "about": "Visitors can enjoy the cultural festive celebrations of the holidays along with colorful Christmas lights & decorations",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1756739867.png?v=1794141273",
-  "checked": "2026-11-08"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolasveinarnir-i-dimmuborgum-1": {
-  "about": "Komdu og heimsæktu Jólsveinana í Dimmuborgum.",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/yule-lads-3581.png?v=1794137081",
-  "checked": "2026-11-08"
- },
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-kadlin-224/": {
-  "about": "Hannyrðaklúbburinn Kaðlín hittist alla miðvikudaga á 2. hæð aðalsafns. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Kadlin_Sigga_2026-1024x683.avif",
-  "checked": "2026-11-08"
- },
  "https://www.visitakureyri.is/en/whats-on/killer-queen-12": {
   "about": "Killer Queen takes the stage at Græni Hatturinn, performing the greatest and most popular hits of the legendary rock band Queen!",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1791799601.png?v=1794141273",
@@ -169,20 +154,10 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/9abf159f7f119f30c30d73652b0a590d725c0912-1920x1080.jpg",
   "checked": "2026-11-12"
  },
- "https://www.isafjardarbaer.is/is/vidburdir/jolakossar-jolatonleikarod-songhopsins-kossa": {
-  "about": "Jólatónleikaröð í Hólskirkju í Bolungarvík, Flateyrarkirkju, Þingeyrarkirkju og Ísafjarðarkirkju",
-  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1794428979.png?v=1794551679",
-  "checked": "2026-11-13"
- },
  "https://gamlabio.is/vidburdir/shrekrave": {
   "about": "Shrek Rave snýr aftur — DJ-ar spila Shrek-smelli og partílög alla nóttina.",
   "image": "https://gamlabio.is/images/events/shrek-rave.jpg",
   "checked": "2026-11-13"
- },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/adventugardurinn": {
-  "about": "Aðventugarðurinn í Reykjanesbæ verður opinn fyrstu þrjár helgarnar í desember, laugardaga kl. 15–18 og sunnudaga kl. 13–16, auk Þorláksmessu kl. 18–21. Í Aðventugarðinum geta íbúar og gestir átt saman notalegar stundir í aðdraganda jóla, notið jólaljósanna og stemningarinnar, yljað sér við eldstæðin og gætt sér á…",
-  "image": "https://www.reykjanesbaer.is/media/file/adventugardurinn-billboard.png",
-  "checked": "2026-11-17"
  },
  "https://gamlabio.is/vidburdir/ostr-dj-haem-2027": {
   "about": "Ein stærsta stjarna pólsks hiphops, O.S.T.R., stígur á svið í Gamla bíói ásamt DJ HAEM.",
@@ -203,11 +178,6 @@
   "about": "It's not every day that a performance of J. S. Bach's great feat, the St. Matthew Passion, is undertaken, but in 2027 it will be 300 years since its premiere. The Iceland Symphony Orchestra will perform this masterpiece of Western music, accompanied by a number of soloists and choirs under the direction of Benedikt…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/043c160cae08732c25616bbef7bae9845a5b0633-1920x1080.jpg",
   "checked": "2026-11-19"
- },
- "https://mos.is/mannlif/vidburdir/jolaskogurinn-i-hamrahlid/": {
-  "about": "SkógMos mælir með heimsókn í Hamrahlíðina á aðventunni til að kaupa stuttflutt íslenskt jólatré úr heimabyggð. Hægt er að velja úr trjám sem bíða á…",
-  "image": "https://mos.is/wp-content/uploads/2026/11/Jolatre-i-pottum-3-banner.jpg",
-  "checked": "2026-11-21"
  },
  "https://mos.is/mannlif/vidburdir/seigla-og-sjalfstraust-barna-fyrir-foreldra-nemenda-i-5-bekkjum-grunnskola/": {
   "about": "Hlégarður 19:30:00 21:00:00 Fimmtudaginn 28. janúar kl. 19:30-21:00 verður Ársæll Már Arnarsson, prófessor við menntavísindasvið Háskóla Íslands, með…",
@@ -399,11 +369,6 @@
   "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1796221416.png?v=1796283830",
   "checked": "2026-12-03"
  },
- "https://hafnarfjordur.is/vidburdur/jolasveinarnir-og-trollin/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/leikhopurinn-Jolagledi.jpg",
-  "checked": "2026-12-04"
- },
  "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember": {
   "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins.",
   "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796379659.png?v=1796480039",
@@ -412,11 +377,6 @@
  "https://www.visitakureyri.is/en/whats-on/mak-nykveikt-tungl-kammerkor-nordurlands-undir-stjorn-gudmundar-ola-gunnarssonar-1": {
   "about": "The North Iceland Chamber Choir (Kammerkór Norðurlands), conducted by Guðmundur Óli Gunnarsson, will perform a concert in Hamrar at Hof Cultural House.",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796376060.png?v=1796476426",
-  "checked": "2026-12-05"
- },
- "https://www.visitakureyri.is/en/whats-on/mak-a-country-night-in-nashville-1": {
-  "about": "Dominic Halpin is an exceptionally charismatic singer who comes to Hof with his talented band",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788954495.png?v=1796476426",
   "checked": "2026-12-05"
  },
  "https://menning.kopavogur.is/event/lesid-fyrir-hunda-41/": {
@@ -448,11 +408,6 @@
   "about": "Saga hinsegin baráttunnar á Íslandi er saga fólks sem krafðist sýnileika, virðingar og jafnra réttinda. En hvernig hófst sú vegferð? Hverjir stóðu í fremstu",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
   "checked": "2026-12-08"
- },
- "https://hafnarfjordur.is/vidburdur/jokullinn-kristbergur-o-petursson/": {
-  "about": "",
-  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/myndlistarmidstod-1.jpg",
-  "checked": "2026-12-09"
  },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-i-hofdaborg-1": {
   "about": "Hið árlega Jólaball í Höfðaborg á Hofsósi verður haldið þriðjudaginn 29. desember kl. 15:00.",
@@ -709,11 +664,6 @@
   "image": "https://hafnarfjordur.is/wp-content/uploads/2026/09/planeta-litil.jpg",
   "checked": "2026-12-21"
  },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/valdimar-aramotatonleikar": {
-  "about": "",
-  "image": "https://www.reykjanesbaer.is/media/file/valdimar-aramotatonleikar.png",
-  "checked": "2026-12-22"
- },
  "https://www.mulathing.is/is/mannlif/vidburdir/aramotabrennur-i-mulathingi-2026": {
   "about": "Áramótum verður venju samkvæmt fagnað með áramótabrennum í öllum kjörnum Múlaþings. Þar munu íbúar koma saman, gleðjast, taka jafnvel lagið og þakka fyrir árið sem er að kveðja. Tímasetningar áramótabrenna eru eftirfarandi: Borgarfjörður: Áramótabrenna við norðurenda flugbrautar kl. 20:30. Djúp...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1797940553.jpg?v=1797940866",
@@ -727,11 +677,6 @@
  "https://menning.kopavogur.is/event/krassandi-krimmar-i-kopavogi/": {
   "about": "Af hverju er svona mikil gróska í glæpasögum í Kópavogi?",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Krimmakvold.png",
-  "checked": "2026-12-22"
- },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/nydonsk": {
-  "about": "",
-  "image": "https://www.reykjanesbaer.is/media/file/nydonsk.webp",
   "checked": "2026-12-22"
  },
  "https://menning.kopavogur.is/event/leslyndi-satu-ramo/": {
@@ -757,21 +702,6 @@
  "https://www.visitreykjanes.is/is/ferdalagid/vidburdir/oasis-heidurstonleikar": {
   "about": "Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir.",
   "image": "https://www.visitreykjanes.is/static/calendar/images/lg/submit_1796218637.jpg?v=1798017162",
-  "checked": "2026-12-23"
- },
- "https://www.arborg.is/vidburdadagatal/jolatrjaasala-a-snaefoksstodum-i-grimsnesi-1": {
-  "about": "Skemmtileg samverustund fjölskyldunnar, markaður í skemmunni þar sem ýmislegt handverk er til sölu og í boði eru kakó og lummur.",
-  "image": "https://www.arborg.is/media/jol-i-arborg/share/_jol-i-arborg-2026-30-x-20-cm-4-.png",
-  "checked": "2026-12-23"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/fersk-skata-a-lyst": {
-  "about": "Þorláksmessuskata á LYST 🎄 Njóttu notalegrar stundar í Lystigarðinum á Akureyri á Þorláksmessu! Í hádeginu verður boðið upp á ferska skötu á LYST. Skatan er ekki kæst og því tilvalinn kostur fyrir þau sem vilja njóta þessarar jólahefðar án skötulyktarinnar. Venjulegur matseðill verður einnig í bo...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498756.jpg?v=1798023111",
-  "checked": "2026-12-23"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/skotuhladbord-a-sauda": {
-  "about": "Á Þorláksmessu verður boðið upp á veglegt skötuhlaðborð á Sauðá á Sauðárkróki þar sem íslenskar jólahefðir verða í fyrirrúmi. Á hlaðborðinu verður meðal annars síld, tvíreykt hangikjöt, reyktur lax, rúgbrauð og laufabrauð í forrétt. Í aðalrétt verður skata, tindabikkja, saltfiskur, hamsar og hnoðmö...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797498913.png?v=1798023111",
   "checked": "2026-12-23"
  },
  "https://bioparadis.is/mynd/922_f-urlandi-fatherland-/": {
@@ -807,11 +737,6 @@
  "https://bioparadis.is/mynd/851_parad-s/": {
   "about": "Dönsk fjölskylda nýtur lífsins í fríi í sannkallaðri orlofsparadís. En utan við hótelið þeirra blasir önnur veröld við, flóttamannastraumur fólks og átakanlegur veruleiki. En kvöld eitt þegar þau eru nýlega komin keyra þau óvart á ókunnan mann. Þá breytist allt ... Myndin hlaut Dragon-verðlaunin árið 2026, á…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/851/1024/757adcb0-992e-4ca3-82a7-6538c23803bd.webp",
-  "checked": "2026-12-23"
- },
- "https://bioparadis.is/mynd/1090_hotel-amor/": {
-  "about": "Þegar hótelið þar sem Catarina hefur helgað sig starfi sínu skiptir um eigendur reynir fyrir alvöru á stjórnunarhæfileika hennar. Hún þarf að halda óstýrilátu starfsfólki í skefjum, sinna sérvitringum í hópi hótelgesta og horfast í augu við drauga fortíðarinnar þegar gamall vinur birtist óvænt. English When the hotel…",
-  "image": "https://web.iceland.mycloudcinema.com/media/stills/1090/1024/49d6c9da-ac83-4743-9899-23e9616841a2.jpg",
   "checked": "2026-12-23"
  },
  "https://bioparadis.is/mynd/1035_allt-fyrir-stina-la-bola-negra-/": {
@@ -1066,5 +991,15 @@
   "about": "The latest on culture, music and life in Iceland from the country's biggest and most widely read English-language publication.",
   "image": "https://grapevine.is/wp-content/uploads/2017/07/althjodleg-orgel-2017-1024x683.jpg",
   "checked": "2026-12-23"
+ },
+ "https://www.reykjanesbaer.is/mannlif/vidburdir/ljos-og-aevintyri-a-threttandanum": {
+  "about": "Álfar, púkar, Grýla, jólasveinar og alls kyns kynjaverur verða á kreiki þegar við kveðjum jólin saman á árlegri þrettándagleði Reykjanesbæjar miðvikudaginn 6. janúar. Börnin eru sérstaklega hvött til að mæta í luktarsmiðjuna, útbúa sínar eigin luktir og lýsa upp blysförina í fylgd álfakóngs og álfadrottningar.",
+  "image": "https://www.reykjanesbaer.is/media/file/ljos-og-aevintyri-a-threttandanum.jpg",
+  "checked": "2026-12-24"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/hlomey-2027": {
+  "about": "Hljómey er tónlistarhátíð í Vestmannaeyjum þar sem tónlistarfólk kemur fram í heimahúsum og öðrum húsakynnum í miðbænum. Hátíðin var fyrst haldin árið 2023 og byggist hún á því að íbúar opna heimili sín fyrir tónleikagestum og fólk gengur á milli húsa til að hlusta á þá listamenn sem það velur sér.",
+  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/Monthly-planner-2.png?v=1790867426",
+  "checked": "2026-12-24"
  }
 }
