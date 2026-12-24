@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-23T22:07:35+00:00",
+ "updated": "2026-12-24T02:29:46+00:00",
  "main": {
-  "2026-12-23": {
-   "id": "tix-22417",
-   "title": "GDRN og Magnús Jóhann Jólatónleikar á Þorláksmessu",
-   "venue": "Háskólabíó",
-   "start": "2026-12-23T20:00",
-   "url": "https://tix.is/en/event/22417/gdrn-og-magnus-johann-jolatonleikar-a-thorlaksmessu"
-  },
   "2026-12-26": {
    "id": "tix-22729",
    "title": "HEIMKOMAN Í SJALLANUM 26.DES!",
@@ -35,6 +28,13 @@
    "venue": "Reykjavík City Theatre",
    "start": "2026-12-29T20:00",
    "url": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn"
+  },
+  "2026-12-30": {
+   "id": "tix-11917",
+   "title": "How to become Icelandic in 60 minutes",
+   "venue": "Harpa",
+   "start": "2026-12-30T19:00",
+   "url": "https://tix.is/en/event/11917/how-to-become-icelandic-in-60-minutes"
   }
  },
  "free": [
@@ -48,24 +48,8 @@
   "grapevine-singing-for-the-animals-harpa-family-programme"
  ],
  "tickets": {
-  "tix-22624": {
-   "checked": "2026-12-23T17:31",
-   "days": {},
-   "times": {
-    "2026-12-23T17:00": "sold"
-   }
-  },
-  "tix-22260": {
-   "checked": "2026-12-23T22:07",
-   "days": {
-    "2026-12-23": "sold"
-   },
-   "times": {
-    "2026-12-23T22:00": "sold"
-   }
-  },
   "tix-21466": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-26": "sold",
     "2026-12-27": "sold",
@@ -89,7 +73,7 @@
    }
   },
   "tix-21716": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-26": "few"
    },
@@ -98,7 +82,7 @@
    }
   },
   "tix-22418": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-27": "sold"
    },
@@ -108,7 +92,7 @@
    }
   },
   "tix-22341": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {},
    "times": {
     "2026-12-27T16:40": "sold",
@@ -139,7 +123,7 @@
    }
   },
   "tix-22147": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-27": "sold",
     "2026-12-28": "few",
@@ -157,7 +141,7 @@
    }
   },
   "tix-22189": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-30": "sold",
     "2027-01-08": "sold"
@@ -172,7 +156,7 @@
    }
   },
   "tix-21715": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-29": "few"
    },
@@ -181,7 +165,7 @@
    }
   },
   "tix-19617": {
-   "checked": "2026-12-23T22:07",
+   "checked": "2026-12-24T02:29",
    "days": {
     "2026-12-30": "few",
     "2027-01-02": "few",
