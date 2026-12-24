@@ -44,11 +44,6 @@
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/cc39385caad6e939ef7b463f8efc7cade7c0a358-1920x1080.png",
   "checked": "2026-11-09"
  },
- "https://www.visitakureyri.is/en/whats-on/mak-i-tunglsljosi-a-is-1": {
-  "about": "New Year’s Concert by the North Iceland Symphony Orchestra & Akureyri School of Music",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788953952.png?v=1794206150",
-  "checked": "2026-11-09"
- },
  "https://menning.kopavogur.is/event/skyndihjalp-foreldramorgunn-3/": {
   "about": "Ólafur Ingi Grettisson, slökkviliðsmaður og skyndihjálparkennari, kennir foreldrum helstu atriði í skyndihjálp.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bangsi_med_plastur.avif",
@@ -1000,6 +995,20 @@
  "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/hlomey-2027": {
   "about": "Hljómey er tónlistarhátíð í Vestmannaeyjum þar sem tónlistarfólk kemur fram í heimahúsum og öðrum húsakynnum í miðbænum. Hátíðin var fyrst haldin árið 2023 og byggist hún á því að íbúar opna heimili sín fyrir tónleikagestum og fólk gengur á milli húsa til að hlusta á þá listamenn sem það velur sér.",
   "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/Monthly-planner-2.png?v=1790867426",
+  "checked": "2026-12-24"
+ },
+ "https://grapevine.is/event/mini-tour-on-exhibitions-kjarvalsstadir-6/": {
+  "about": "This summer, two exciting exhibitions are on view at Kjarvalsstaðir: Big little City – Reykjavík in View West Gallery, and Kjarval and the 20th Century. During the tours, visitors have the opportunity to pause, look closer, and gain deeper insight into selected works — brief, focused, and enriching.",
+  "image": "https://grapevine.is/wp-content/uploads/2026/08/Gunnlaugur_Blond.4f8133d2.fill-1920x980-c100.format-jpeg_ioAohnE.webp",
+  "checked": "2026-12-24"
+ },
+ "https://grapevine.is/event/bjarni-h-thorarinsson/": {
+  "about": "A retrospective exhibition of the life’s work of Bjarni H. Þórarinsson (1947–2025). Bjarni developed his art in various ways, working across a range of media. He based his work on a scientific system encompassing nature and behavior, mind and soul, emotion, form, and material, which opens up diverse paths to…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/bjarni_cover_suchacollection-rwtp3zy26ywcsr3sredyq7df0gneewm9oq0w0592ry-1200x630.avif",
+  "checked": "2026-12-24"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21775/116835/": {
+  "failed": true,
   "checked": "2026-12-24"
  }
 }
