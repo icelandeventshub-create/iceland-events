@@ -169,11 +169,6 @@
   "image": "https://fixr-cdn.fixr.co/images/event/2026-10/87c91463c3e74c13b03347cd55cb3cfa.webp",
   "checked": "2026-11-19"
  },
- "https://www.harpa.is/en/events/21778": {
-  "about": "It's not every day that a performance of J. S. Bach's great feat, the St. Matthew Passion, is undertaken, but in 2027 it will be 300 years since its premiere. The Iceland Symphony Orchestra will perform this masterpiece of Western music, accompanied by a number of soloists and choirs under the direction of Benedikt…",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/043c160cae08732c25616bbef7bae9845a5b0633-1920x1080.jpg",
-  "checked": "2026-11-19"
- },
  "https://mos.is/mannlif/vidburdir/seigla-og-sjalfstraust-barna-fyrir-foreldra-nemenda-i-5-bekkjum-grunnskola/": {
   "about": "Hlégarður 19:30:00 21:00:00 Fimmtudaginn 28. janúar kl. 19:30-21:00 verður Ársæll Már Arnarsson, prófessor við menntavísindasvið Háskóla Íslands, með…",
   "image": "https://mos.is/wp-content/uploads/2026/03/kids_snow.jpg",
@@ -378,11 +373,6 @@
   "about": "Bókasafn Kópavogs ásamt Vigdísi, vinum gæludýra á Íslandi, býður börnum að lesa fyrir hunda sem hafa fengið sérstaka þjálfun í að hlusta á upplestur.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/dog-g418ae9ac2_1920.avif",
   "checked": "2026-12-05"
- },
- "https://www.reykjanesbaer.is/mannlif/vidburdir/pink-floyd-60-ara-afmaelistonleikar": {
-  "about": "Pink Floyd í allri sinni dýrð – nú í meiri nálægð við áhorfendur!",
-  "image": "https://www.reykjanesbaer.is/media/file/pink-floyd-60-ara-afmaelistonleikar.png",
-  "checked": "2026-12-06"
  },
  "https://menning.kopavogur.is/event/franska-salonid/": {
   "about": "Ný dagsetning fyrir tónleikana er miðvikudagur 31. mars 2027",
@@ -692,11 +682,6 @@
  "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749": {
   "about": "",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797936626.png?v=1798019018",
-  "checked": "2026-12-23"
- },
- "https://www.visitreykjanes.is/is/ferdalagid/vidburdir/oasis-heidurstonleikar": {
-  "about": "Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir.",
-  "image": "https://www.visitreykjanes.is/static/calendar/images/lg/submit_1796218637.jpg?v=1798017162",
   "checked": "2026-12-23"
  },
  "https://bioparadis.is/mynd/922_f-urlandi-fatherland-/": {
@@ -1010,5 +995,10 @@
  "https://checkout.tix.is/en/buyingflow/tickets/21775/116835/": {
   "failed": true,
   "checked": "2026-12-24"
+ },
+ "https://grapevine.is/event/childrens-concerts-with-ludrasveit-verkalydsins-family-program-harpa/": {
+  "about": "Children’s Concert with Lúðrasveit verkalýðsins Location: Flói, Harpa Date: Sunday, 24 January Time: 13:00 Age: For children and families Admission: Free, no tickets required In collaboration with: Lúðrasveit verkalýðsins Please note: The concert can get loud and may therefore be less suitable for very young children…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/Event_22234-1124x630.webp",
+  "checked": "2026-12-25"
  }
 }
