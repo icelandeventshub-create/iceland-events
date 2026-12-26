@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T19:54:52.321229+00:00",
+  "generated_at": "2026-12-26T07:12:42.700954+00:00",
   "count": 721,
   "report": {
     "found": {
-      "Tix.is": 167,
+      "Tix.is": 168,
       "Harpa": 0,
       "Visit Akureyri": 36,
       "Reykjavík city": 66,
@@ -26,15 +26,20 @@
       "Reykjanesbær": 4,
       "Árborg": 0,
       "Vestmannaeyjar": 6,
-      "Regional calendars": 29,
+      "Regional calendars": 27,
       "Visit Reykjavík": 61,
-      "Grapevine": 28,
+      "Grapevine": 0,
       "Vísir": 0,
       "Extra events": 1
     },
     "problems": [
       "not allowed: https://leikhusid.is/wp-admin/admin-ajax.php",
       "400: https://hinsegindagar.is/wp-json/wp/v2/program?per_page=100&page=3&orderby=date&order=desc&_fields=id,link,title,acf",
+      "ConnectTimeout: https://grapevine.is/events/?view=calendar&cal=2026-12",
+      "ConnectTimeout: https://grapevine.is/events/?view=calendar&cal=2027-01",
+      "ConnectTimeout: https://grapevine.is/events/?view=calendar&cal=2027-02",
+      "ConnectTimeout: https://grapevine.is/events/?view=calendar&cal=2027-03",
+      "ConnectTimeout: https://grapevine.is/events/?view=calendar&cal=2027-04",
       "not allowed: https://media.promogogo.com/scripts/feeds/visir/music.json?true",
       "not allowed: https://media.promogogo.com/scripts/feeds/visir/theater.json?true",
       "not allowed: https://media.promogogo.com/scripts/feeds/visir/kids.json?true",
@@ -44,42 +49,6 @@
     ]
   },
   "events": [
-    {
-      "id": "moya-east-joladagskra-seydisfjardar-2026",
-      "source": "East Iceland",
-      "title": "Jóladagskrá Seyðisfjarðar 2026",
-      "subtitle": "Until 25 December",
-      "start": "2026-12-25T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "East",
-      "image": "https://static.stefna.is/moya/images/1.png",
-      "url": "https://www.east.is/is/upplifun/vidburdir-a-austurlandi/joladagskra-seydisfjardar-2026",
-      "date_from": "2026-11-26",
-      "date_to": "2026-12-25",
-      "about": "Á Seyðisfirði má finna fjölbreytta og skemmtilega jólaviðburði á aðventunni. Jólaföndur, jólakortagerð, piparkökuskreytingar, jólatónleikar, jólamarkaður, jólahlaðborð, jólaganga og notalegar samverustundir eru meðal þess sem er á dagskrá. Eitthvað fyrir alla á öllum aldri til að njóta aðventunnar ..."
-    },
-    {
-      "id": "moya-akranes-vidburdir-i-desember",
-      "source": "Akranes",
-      "title": "Viðburðir í desember",
-      "subtitle": "Until 31 December",
-      "start": "2026-12-26T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Hvar Bókasafn Akraness, Dalbraut 1",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "West & Westfjords",
-      "image": "https://static.stefna.is/moya/images/1.png",
-      "url": "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember",
-      "date_from": "2026-12-26",
-      "date_to": "2026-12-31",
-      "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins."
-    },
     {
       "id": "tix-21543",
       "about": "Discover Iceland through its music – from Viking settlers to Grammy and Oscar winners. The World of Icelandic Music is an immersive, audio-guided exhibition just inside the main entrance of Harpa Concert Hall in Reykjavík. Journey through over a thousand years of music history and discover how Iceland's nature…",
@@ -1130,7 +1099,7 @@
     },
     {
       "id": "tix-22729",
-      "about": "HEIMKOMAN Stærsta heimapartý ársins er á annan í jólum í Sjallanum. Allir eru komnir heim um jólin og þá er bara eitt að gera: fylla Sjallann og keyra þetta í gang með okkar eigin fólki á sviðinu. Öðruvísi kvöld en vanalega svo gerið ykkur klár SAINT PETE STÓRI KÁ & ÓÐINN SVAN með PARTÝBINGÓ T HREINI DJ DABBI ODDS &…",
+      "about": "HEIMKOMAN FÆRIST Á VAMOS GRANDE 🏠 Smá breyting á plönum: Heimkoman, verður haldin á Vamos Grande á annan í jólum í stað Sjallans. Það sem breytist: 📍 Nýr staður: Vamos Grande 🕚 Húsið opnar kl. 00:00 🎟️ Miðaverð lækkar í 3.000 kr. 🍺 Einn Thule fylgir með hverjum miða Því miður verður ekkert partýbingó í þetta skiptið…",
       "source": "Tix.is",
       "title": "HEIMKOMAN Í SJALLANUM 26.DES!",
       "start": "2026-12-26T21:00:00+00:00",
@@ -1138,12 +1107,12 @@
       "last_date": null,
       "dates": null,
       "tickets": null,
-      "venue": "Sjallinn",
-      "price_from": 6490,
+      "venue": "Vamos",
+      "price_from": 3000,
       "currency": "ISK",
       "category": "Music",
-      "region": "North",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22729.jpg?cacheKey=1796129145",
+      "region": null,
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22729.jpg?cacheKey=1798245302",
       "url": "https://tix.is/en/event/22729/heimkoman-i-sjallanum-26-des"
     },
     {
@@ -1264,6 +1233,24 @@
       "region": "South",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22748.jpg?cacheKey=1796727976",
       "url": "https://tix.is/en/event/22748/annar-i-jolum-ball-agust-og-hasetarnir"
+    },
+    {
+      "id": "moya-akranes-vidburdir-i-desember",
+      "source": "Akranes",
+      "title": "Viðburðir í desember",
+      "subtitle": "Until 31 December",
+      "start": "2026-12-27T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hvar Bókasafn Akraness, Dalbraut 1",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember",
+      "date_from": "2026-12-27",
+      "date_to": "2026-12-31",
+      "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins."
     },
     {
       "id": "tix-9328",
@@ -1593,7 +1580,7 @@
       "venue": "Reykjavík City Theatre",
       "price_from": 14500,
       "currency": "ISK",
-      "category": "Music",
+      "category": "Arts & Theatre",
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1797952690",
       "url": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn"
@@ -2039,28 +2026,6 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153521"
     },
     {
-      "id": "tix-22330",
-      "about": "Circus company Hringleikur returns with a second edition of Sirkusmolar, a dreamlike and non-traditional circus show packed full of brand-new acts! Through the language of circus arts, the performers play with images of different possible realities and the impressions and sensations of alternative futures. The…",
-      "source": "Tix.is",
-      "title": "Sirkusmolar",
-      "start": "2026-12-29T20:00:00+00:00",
-      "more_dates": 2,
-      "last_date": "2027-02-14",
-      "dates": [
-        "2026-12-29T20:00:00+00:00",
-        "2027-01-08T20:00:00+00:00",
-        "2027-02-14T14:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 3450,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22330.jpg?cacheKey=1796217320",
-      "url": "https://tix.is/en/event/22330/sirkusmolar-ii"
-    },
-    {
       "id": "tix-19657",
       "about": "Draumaeldhúsið er dýru verði keypt Stórskemmtilegt verk um hjónabandið, verkaskiptingu á heimilinu og karlmennsku á 21. öldinni Daníel á sér draum um nýja eldhúsinnréttingu en þarf að yfirstíga margar hindranir til að hann rætist. Kona Daníels, Soffía, er honum ósammála um útfærslu framkvæmdarinnar, auk þess sem…",
       "source": "Tix.is",
@@ -2082,6 +2047,28 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19657.jpg?cacheKey=1798043341",
       "url": "https://tix.is/en/event/19657/nytt-eldhus-eftir-mali"
+    },
+    {
+      "id": "tix-22330",
+      "about": "Circus company Hringleikur returns with a second edition of Sirkusmolar, a dreamlike and non-traditional circus show packed full of brand-new acts! Through the language of circus arts, the performers play with images of different possible realities and the impressions and sensations of alternative futures. The…",
+      "source": "Tix.is",
+      "title": "Sirkusmolar",
+      "start": "2026-12-29T20:00:00+00:00",
+      "more_dates": 2,
+      "last_date": "2027-02-14",
+      "dates": [
+        "2026-12-29T20:00:00+00:00",
+        "2027-01-08T20:00:00+00:00",
+        "2027-02-14T14:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 3450,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22330.jpg?cacheKey=1796217320",
+      "url": "https://tix.is/en/event/22330/sirkusmolar-ii"
     },
     {
       "id": "tix-21715",
@@ -4075,24 +4062,6 @@
       "url": "https://tix.is/en/event/22536/odur-til-songleiksins"
     },
     {
-      "id": "tix-22496",
-      "about": "Má bjóða þér að vera með? Passamyndir eru staðlaðar ljósmyndir af manneskjum. Fólk snýr beint fram, er svipbrigðalaust, starir í myndavélina og bæði eyrun eru sjáanleg. Það má ekki brosa með tönnunum. Passamynd er sviðsverk sem fjallar um það sem gerist þegar ópersónulegasta ljósmynd sem til er verður persónuleg. Í…",
-      "source": "Tix.is",
-      "title": "Passamynd",
-      "start": "2027-01-09T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 4900,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22496.jpg?cacheKey=1796908041",
-      "url": "https://tix.is/en/event/22496/passamynd"
-    },
-    {
       "id": "tix-15786",
       "about": "Óbærilegur léttleiki knattspyrnunnar Þorleifur Aron, kallaður Doddi, fráskilinn karlmaður á fimmtugsaldri og Óli Gunnar, yngri bróðir hans hittast til að horfa á alla leiki Manchester United saman í sófanum. Leikir enska liðsins eru fastinn sem gefur lífi þeirra lit en einnig sá tími sem þeir geta eytt saman og fengið…",
       "source": "Tix.is",
@@ -4119,6 +4088,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_15786.jpg?cacheKey=1797967643",
       "url": "https://tix.is/en/event/15786/obaerilegur-lettleiki-knattspyrnunnar"
+    },
+    {
+      "id": "tix-22496",
+      "about": "Má bjóða þér að vera með? Passamyndir eru staðlaðar ljósmyndir af manneskjum. Fólk snýr beint fram, er svipbrigðalaust, starir í myndavélina og bæði eyrun eru sjáanleg. Það má ekki brosa með tönnunum. Passamynd er sviðsverk sem fjallar um það sem gerist þegar ópersónulegasta ljósmynd sem til er verður persónuleg. Í…",
+      "source": "Tix.is",
+      "title": "Passamynd",
+      "start": "2027-01-09T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 4900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22496.jpg?cacheKey=1796908041",
+      "url": "https://tix.is/en/event/22496/passamynd"
     },
     {
       "id": "akureyri-ljotu-halfvitarnir-34",
@@ -4812,6 +4799,28 @@
       "url": "https://tix.is/en/event/22791/afmaelistonleikar-klassik-i-salnum"
     },
     {
+      "id": "tix-22129",
+      "about": "Gunnella myndi lýsa sjálfri sér sem hjartahlýrri, sjálfstæðri, duglegri og fyndinni konu. Hún hefur hins vegar ekki hugmynd um hvernig aðrir myndu lýsa henni. Hún er að læra að prjóna við matarborðið þegar gestur bankar upp á sem gæti breytt lífi hennar. Leikhópurinn HundraðP kynnir tragikómedíu sem ætti að fá hvern…",
+      "source": "Tix.is",
+      "title": "Gunnella",
+      "start": "2027-01-13T20:00:00+00:00",
+      "more_dates": 2,
+      "last_date": "2027-02-06",
+      "dates": [
+        "2027-01-13T20:00:00+00:00",
+        "2027-01-24T20:00:00+00:00",
+        "2027-02-06T20:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 6900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22129.jpg?cacheKey=1795100608",
+      "url": "https://tix.is/en/event/22129/gunnella"
+    },
+    {
       "id": "tix-3075",
       "about": "Spuni á miðvikudagskvöldum! Improv Ísland hefur kitlað hláturtaugar áhorfenda í Þjóðleikhúskjallaranum frá árinu 2016 og fjöldi gesta kemur aftur og aftur, enda eru engar tvær sýningar eins. Hver sýning er frumsýning og lokasýning á brakandi fersku gríni sem verður til á staðnum. Spunaleikarar skiptast á að sýna ólík…",
       "source": "Tix.is",
@@ -5312,6 +5321,27 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153534"
     },
     {
+      "id": "tix-22143",
+      "about": "Hvað gerist þegar aldagamlar rímur mæta popptónlist? Í FÓLK sameinar Milkywhale kraft kórsöngs, raftónlistar og dans í sviðsupplifun þar sem íslenskur kvæðaarfur fær nýtt líf. Gamlar vísur umbreytast í takta, söng og hreyfingu og fortíðin mætir nútímanum í sameiginlegri hátíð um fólk, röddina og samfélagið.…",
+      "source": "Tix.is",
+      "title": "Fólk",
+      "start": "2027-01-15T20:00:00+00:00",
+      "more_dates": 1,
+      "last_date": "2027-01-16",
+      "dates": [
+        "2027-01-15T20:00:00+00:00",
+        "2027-01-16T20:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 6900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1797242712",
+      "url": "https://tix.is/en/event/22143/folk"
+    },
+    {
       "id": "tix-21607",
       "about": "Bergur Ebbi mætir til leiks í Borgarleikhúsið með glænýtt uppistand. Lífsorka fjallar um stóru málin með linsu hversdagsleikans. Til umfjöllunar eru tæknibreytingar, lífsgæðakapphlaupið, barnauppeldi, skemmtanalíf og allir litlu þræðirnir sem fléttast saman og eru uppistaðan í tilverunni. Aðdáendur Bergs Ebba og góðs…",
       "source": "Tix.is",
@@ -5366,27 +5396,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22410.jpg?cacheKey=1794841690",
       "url": "https://tix.is/en/event/22410/mexiko-og-spann-a-islandi-chadmax-adrian-lima-grin-og-tofrasyning-a-spaensku"
-    },
-    {
-      "id": "tix-22143",
-      "about": "Hvað gerist þegar aldagamlar rímur mæta popptónlist? Í FÓLK sameinar Milkywhale kraft kórsöngs, raftónlistar og dans í sviðsupplifun þar sem íslenskur kvæðaarfur fær nýtt líf. Gamlar vísur umbreytast í takta, söng og hreyfingu og fortíðin mætir nútímanum í sameiginlegri hátíð um fólk, röddina og samfélagið.…",
-      "source": "Tix.is",
-      "title": "Fólk",
-      "start": "2027-01-15T20:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2027-01-16",
-      "dates": [
-        "2027-01-15T20:00:00+00:00",
-        "2027-01-16T20:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 6900,
-      "currency": "ISK",
-      "category": "Festivals",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1797242712",
-      "url": "https://tix.is/en/event/22143/folk"
     },
     {
       "id": "tix-22463",
@@ -5651,27 +5660,6 @@
       "region": "South",
       "national": false,
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=231&season_id=132570&game_id=6156241"
-    },
-    {
-      "id": "tix-20754",
-      "about": "The Nutcracker: Symphony of Lights is one of the most anticipated productions of the season — a bold new visual interpretation of the beloved holiday classic. EARLY BIRD OFFER UNTIL NOVEMBER 5TH - 30% DISCOUNT Set to Tchaikovsky’s timeless score, the production preserves the beauty and tradition of classical ballet…",
-      "source": "Tix.is",
-      "title": "Hnotubrjóturinn: Symphony Of Lights - Grand Kyiv Ballet",
-      "start": "2027-01-16T19:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2027-01-17",
-      "dates": [
-        "2027-01-16T19:00:00+00:00",
-        "2027-01-17T15:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Harpa",
-      "price_from": 4190,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_20754.jpg?cacheKey=1797430830",
-      "url": "https://tix.is/en/event/20754/hnotubrjoturinn-symphony-of-lights-grand-kyiv-ballet"
     },
     {
       "id": "akureyri-tokum-skrefid-9-202512071002",
@@ -9367,24 +9355,6 @@
       "url": "https://www.hsi.is/match/111535"
     },
     {
-      "id": "tix-22626",
-      "about": "1991 - árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að…",
-      "source": "Tix.is",
-      "title": "1991",
-      "start": "2027-02-12T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Menningarfélag Akureyrar",
-      "price_from": 8990,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22626.jpg?cacheKey=1794489752",
-      "url": "https://tix.is/en/event/22626/1991"
-    },
-    {
       "id": "tix-22217",
       "about": "Step into a buzzing Nashville honky-tonk for a celebration of country music, past and present. One of Europe’s most successful country music shows, A Country Night in Nashville returns to Harpa following sold-out concerts in 2025, performances in Germany, at London’s Royal Albert Hall and a record-breaking UK tour.…",
       "source": "Tix.is",
@@ -9422,6 +9392,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22180.jpg?cacheKey=1792768438",
       "url": "https://tix.is/en/event/22180/eldklarar-og-eftirsottar"
+    },
+    {
+      "id": "tix-22626",
+      "about": "1991 - árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að…",
+      "source": "Tix.is",
+      "title": "1991",
+      "start": "2027-02-12T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 8990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22626.jpg?cacheKey=1794489752",
+      "url": "https://tix.is/en/event/22626/1991"
     },
     {
       "id": "tix-22720",
@@ -11239,24 +11227,6 @@
       "url": "https://www.hsi.is/match/112006"
     },
     {
-      "id": "tix-22789",
-      "about": "Uppistandarinn Andri Ívars fer um víðan völl með gítarinn að vopni í þessari sprenghlægilegu uppistandssýningu.",
-      "source": "Tix.is",
-      "title": "Vangaveltur með Andra Ívars",
-      "start": "2027-03-05T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 7900,
-      "currency": "ISK",
-      "category": "Comedy",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22789.jpg?cacheKey=1797515257",
-      "url": "https://tix.is/en/event/22789/vangaveltur-med-andra-ivars"
-    },
-    {
       "id": "tix-22772",
       "about": "Söngleikurinn Matthildur er byggður á samnefndri barnabók breska rithöfundarins Roald Dahl sem kom út árið 1988. Söngleikurinn er eftir Dennis Kelly, með tónlist og söngtextum eftir Tim Minchin og í íslenskri þýðingu Gísla Rúnars Jónssonar. Matthildur er einstaklega greind og hugmyndarík stúlka sem býr við erfiðar…",
       "source": "Tix.is",
@@ -11277,6 +11247,24 @@
       "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22772.jpg?cacheKey=1797518677",
       "url": "https://tix.is/en/event/22772/matthildur"
+    },
+    {
+      "id": "tix-22789",
+      "about": "Uppistandarinn Andri Ívars fer um víðan völl með gítarinn að vopni í þessari sprenghlægilegu uppistandssýningu.",
+      "source": "Tix.is",
+      "title": "Vangaveltur með Andra Ívars",
+      "start": "2027-03-05T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 7900,
+      "currency": "ISK",
+      "category": "Comedy",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22789.jpg?cacheKey=1797515257",
+      "url": "https://tix.is/en/event/22789/vangaveltur-med-andra-ivars"
     },
     {
       "id": "bioparadis-partisyningar-202703052100",
@@ -13187,9 +13175,12 @@
       "source": "Tix.is",
       "title": "Við erum veðrið",
       "start": "2027-04-16T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
+      "more_dates": 1,
+      "last_date": "2027-04-24",
+      "dates": [
+        "2027-04-16T20:00:00+00:00",
+        "2027-04-24T20:00:00+00:00"
+      ],
       "tickets": null,
       "venue": "Reykjavík City Theatre",
       "price_from": 6320,
@@ -13366,6 +13357,24 @@
       "region": "Reykjavík area",
       "national": true,
       "url": "https://www.ksi.is/oll-mot/mot?id=8457094"
+    },
+    {
+      "id": "tix-22581",
+      "about": "Skráðu þig hér, á póstlista Dægurflugunnar, til að fá nánari upplýsingar um viðburðinn og til að tryggja þér miða í forsölu. Sir Elton John þarf vart að kynna en hann fagnar 80 ára afmæli sínu þann 25. mars 2027. Því efnum við til tónlistarveislu þar sem öll hans bestu og þekktustu lög fá að hljóma. Elton John hefur…",
+      "source": "Tix.is",
+      "title": "Sir Elton John 80 ára heiðurstónleikar",
+      "start": "2027-04-24T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Harpa",
+      "price_from": 6990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22581.jpg?cacheKey=1797430836",
+      "url": "https://tix.is/en/event/22581/sir-elton-john-80-ara-heidurstonleikar"
     }
   ]
 }
