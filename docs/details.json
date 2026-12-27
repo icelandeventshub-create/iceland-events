@@ -324,11 +324,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2025/08/Sogustund-Systa-731x1024.avif",
   "checked": "2026-12-02"
  },
- "https://www.visitakureyri.is/en/whats-on/orgel-trompet": {
-  "about": "Celebrate the Christmas season with us at Akureyri Church and enjoy the beautiful sounds of organ and trumpet!",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796214767.png?v=1796281808",
-  "checked": "2026-12-03"
- },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/pop-up-med-kristni-gisla-a-sauda": {
   "about": "Kristinn Gísli kemur heim í fjörðinn fagra um jólin og verður með Pop-up á Sauðá, miðvikudaginn 30. desember. Kristinn Gísli starfar sem yfirkokkur á veitingastaðnum Tollbua í Þrándheimi í Noregi sem er á lista Michelin Guide.Hann mun bjóða upp á spennandi fimm rétta seðil sem hann hefur sett saman...",
   "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796227955.png?v=1796281118",
@@ -433,11 +428,6 @@
   "about": "Á mánudögum í janúar verður Háskóli Íslands á Hallormsstað með viðveru á Bókasafni Múlaþings Egilsstöðum og leiðbeinir gestum safnsins í viðgerðum og notkun á nýju saumavélinni. Um er að ræða mánudagana 4., 11., 18. og 25. janúar frá klukkan 14 til 16. Verkefnið er samstarfsverkefni Háskóla Ísland...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi2001.jpg?v=1797285284",
   "checked": "2026-12-14"
- },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-1": {
-  "about": "Jólaball Kvenfélags Lýtingsstaðahrepps",
-  "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797383396",
-  "checked": "2026-12-16"
  },
  "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-77/": {
   "about": "Bókmenntaklúbburinn Hananú! hittist í Huldustofu á 3. hæð aðalsafns.",
@@ -989,6 +979,11 @@
  "https://bioparadis.is/mynd/1095_violetta-villas/": {
   "about": "„Violetta Villas” — pierwszej polskiej filmowej opowieści o jednej z najbardziej niezwykłych i niepokornych artystek w historii polskiej muzyki. W tytułowej roli Sandra Drzymalska — aktorka okrzyknięta objawieniem, laureatka Paszportu „Polityki” oraz nagrody dla najlepszej aktorki na Festiwalu Polskich Filmów…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1095/1024/705be787-ec1c-45dd-a385-bb53e82d5446.webp",
+  "checked": "2026-12-27"
+ },
+ "https://grapevine.is/event/mini-tour-on-exhibitions-kjarvalsstadir-6/": {
+  "about": "This summer, two exciting exhibitions are on view at Kjarvalsstaðir: Big little City – Reykjavík in View West Gallery, and Kjarval and the 20th Century. During the tours, visitors have the opportunity to pause, look closer, and gain deeper insight into selected works — brief, focused, and enriching.",
+  "image": "https://grapevine.is/wp-content/uploads/2026/08/Gunnlaugur_Blond.4f8133d2.fill-1920x980-c100.format-jpeg_ioAohnE.webp",
   "checked": "2026-12-27"
  }
 }
