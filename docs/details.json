@@ -1,9 +1,4 @@
 {
- "https://www.visitakureyri.is/en/whats-on/killer-queen-12": {
-  "about": "Killer Queen takes the stage at Græni Hatturinn, performing the greatest and most popular hits of the legendary rock band Queen!",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1791799601.png?v=1794141273",
-  "checked": "2026-11-08"
- },
  "https://www.visitakureyri.is/en/whats-on/briet-6": {
   "about": "Bríet is coming to Græni Hatturinn with her fantastic band",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793879074.jpg?v=1794141273",
@@ -132,11 +127,6 @@
  "https://www.harpa.is/en/events/22240": {
   "about": "Harpa Family Programme: Let’s Go Backstage! (ages 9–15) 📍 Location: Harpa 📅 Date: Sunday, 7 March 🕐 Time: 13:00 👧 Age: 12–15 years 🎟 Admission: Free, but tickets must be reserved at harpa.is from 1 March What goes on behind the scenes at Harpa? On this guided tour, children and teenagers get to explore parts of Harpa…",
   "image": "https://cdn.sanity.io/images/ieq3wokz/production/be24ffab54bd6dbafc06f5d911d0f207f19d08d7-1620x1432.png",
-  "checked": "2026-11-09"
- },
- "https://www.harpa.is/en/events/22388": {
-  "about": "Spiccato String Ensemble and Sóley Piano Duo join forces and bring to you a baroque feast where two of Bach's and Vivaldi's much beloved double concerti will be performed amongst other pieces from the baroque era.",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/00f0eadf7155b9208e360d310548d304d24b1c71-1920x1080.jpg",
   "checked": "2026-11-09"
  },
  "https://menning.kopavogur.is/event/tileinkun/": {
@@ -459,11 +449,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2025/01/sogufelag-myndgreining.avif",
   "checked": "2026-12-16"
  },
- "https://menning.kopavogur.is/event/i-nyjum-fotum/": {
-  "about": "Kyrja tekur hið kunnuglega og klassíska og sýnir það í nýju ljósi. Gamansöm lög verða myrk, elektrópopp verður að Gregorískum sálmi og landslag breytist í",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-I-nyjum-fotum-1920x1080-A-1024x576.avif",
-  "checked": "2026-12-16"
- },
  "https://www.visitakureyri.is/en/whats-on/nyarsganga-ffa-2": {
   "about": "Join in Akureyri Touring Clubs (FFA) New Year's Hike",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797370717.jpg?v=1797435224",
@@ -478,11 +463,6 @@
   "about": "Á árunum 1912 til 1924 urðu miklar breytingar í stefnum vestrænnar tónlistar.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-05-Fra-helgisidum-til-rapsodiu-1920x1080-A-1024x576.avif",
   "checked": "2026-12-16"
- },
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolakviss-a-holtinu": {
-  "about": "Safnaðu saman góðu liði og taktu þátt í skemmtilegu jólakvissi á Holtinu annan í jólum! Húsið opnar kl. 20:00 og verður bæði bar og barmatseðill í boði. Kvissið hefst kl. 21:00. 📅 26. desember⏰ Kl. 21:00📍 Holtið Kitchen Bar🎟️ Þátttökugjald: 1.000 kr. Fjórir til sex þátttakendur í hverju liði. Ti...",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1797504306.png?v=1797504456",
-  "checked": "2026-12-17"
  },
  "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/ithrottamadur-lid-og-thjalfari-skagafjardar-2026": {
   "about": "Íþróttamaður, lið og þjálfari Sagafjarðar 2026",
@@ -1000,5 +980,15 @@
   "about": "Exercise, fresh air, and good company – everyone is welcome!",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1798307226",
   "checked": "2026-12-26"
+ },
+ "https://bioparadis.is/mynd/1091_tales-of-oblivion-contos-do-esquecimento-/": {
+  "about": "Fornleifafundir í Lagos í Suður-Portúgal leiða í ljós löngu gleymdan kafla í sögu landsins og varpa ljósi á þátt Portúgala í þrælaverslun yfir Atlantshafið. Í Tales of Oblivion (Contos do Esquecimento) er skyggnst inn í fortíð sem margir kjósa að gleyma en brýnt er að horfast í augu við. Áleitin heimildarmynd um…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1091/1024/b6b923de-5f70-470c-b928-e65e00dbc8c1.jpg",
+  "checked": "2026-12-27"
+ },
+ "https://bioparadis.is/mynd/1095_violetta-villas/": {
+  "about": "„Violetta Villas” — pierwszej polskiej filmowej opowieści o jednej z najbardziej niezwykłych i niepokornych artystek w historii polskiej muzyki. W tytułowej roli Sandra Drzymalska — aktorka okrzyknięta objawieniem, laureatka Paszportu „Polityki” oraz nagrody dla najlepszej aktorki na Festiwalu Polskich Filmów…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1095/1024/705be787-ec1c-45dd-a385-bb53e82d5446.webp",
+  "checked": "2026-12-27"
  }
 }
