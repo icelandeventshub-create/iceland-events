@@ -366,26 +366,25 @@
       var id = (p.link || "").match(/tix\.is\/.*?\/event\/(\d+)/), mine = LIST.filter(function (o) { return id ? o.id === "tix-" + id[1] : o.e.url === p.link; }), ms = Date.parse(p.start), key, time;
       var L = id && (LIVE.tickets || {})["tix-" + id[1]] || {}, state = function (k, t) { return k && ((L.times || {})[k + "T" + t] || (!t && (L.days || {})[k])) || ((L.days || {})[k] === "sold" ? "sold" : ""); };
       var shows = []; mine.forEach(function (o) { (o.times.length ? o.times : [""]).forEach(function (t) { if (Date.parse(o.day + "T" + (t || "23:59") + ":00Z") > NOW) shows.push([o.day, t]); }); });
-      if (!isNaN(ms) && ms > NOW) { key = iso(ms).slice(0, 10); time = iso(ms).slice(11, 16); }
-      else if (shows[0]) { key = shows[0][0]; time = shows[0][1]; }            /* it has started: the next show */
+      if (!isNaN(ms) && ms > NOW && !shows.length) shows.push([iso(ms).slice(0, 10), iso(ms).slice(11, 16)]);
+      shows.sort(function (a, b) { return a.join("T") < b.join("T") ? -1 : 1; });
+      /* on more than once: the next show that still has tickets. Only when every show is sold out does it keep the sticker */
+      var next = shows.filter(function (x) { return state(x[0], x[1]) !== "sold"; })[0] || shows[0];
+      if (next) { key = next[0]; time = next[1]; }
       else if (p.start || !p.date) return;                                     /* over */
-      /* a sold-out show keeps its own date and gets the sticker */
       var st = state(key, time), cost = mine[0] && price(mine[0].e), c = PCOL[0];
       /* "by: Matty" in featured.txt signs the pick; the photos are docs/matty.jpg and docs/unnur.jpg */
       var by = String(p.by || "").split(/\s*(?:,|&|\+|\band\b|\bog\b)\s*/i).filter(Boolean).slice(0, 2);
       out.push({ faces: by.map(function (n) { return { l: n.charAt(0).toUpperCase(), src: FACE[n] || "" }; }), signed: by.length > 0, whyLabel: by.length ? say("Why ", "Af hverju ") + by.join(say(" and ", " og ")) + say(" picked it", by.length > 1 ? " völdu þetta" : " valdi þetta") : say("Why we picked it", "Af hverju við völdum þetta"),
         k: p.link, title: p.title, when: key ? longDate(key) + (time && time !== "00:00" ? ", " + time : "") : p.date, venue: p.venue === "Reykjavík City Theatre" ? tx().citytheatre : p.venue, cost: cost || "", at: key ? key + "T" + (time || "") : "9999", spot: "", sold: st === "sold" ? 1 : 0, why: p.why, img: p.image ? (/^https?:/.test(p.image) ? p.image : BASE + p.image) : "", url: safeUrl(p.link),
-        bg: c[0], slot: c[1], fg: c[2], bb: c[3], bf: c[4], btn: st === "sold" ? tx().other : p.button || tx().get, sticker: st === "sold" ? tx().sold : st === "few" ? tx().few : "", l1: st === "sold" ? "" : say("Few", "Örfáir"), l2: st === "sold" ? tx().sold : say("tickets", "miðar"), l3: st === "sold" ? "" : say("left", "eftir"), sbg: st === "sold" ? WOOL : "#E23D28", sfg: st === "sold" ? INK : "#ffffff" });
+        bg: c[0], slot: c[1], fg: c[2], bb: c[3], bf: c[4], btn: st === "sold" ? say("See the event", "Sjá viðburð") : p.button || tx().get, sticker: st === "sold" ? tx().sold : st === "few" ? tx().few : "", l1: st === "sold" ? "" : say("Few", "Örfáir"), l2: st === "sold" ? tx().sold : say("tickets", "miðar"), l3: st === "sold" ? "" : say("left", "eftir"), sbg: st === "sold" ? WOOL : "#E23D28", sfg: st === "sold" ? INK : "#ffffff" });
     });
-    /* one or two spotlights first (the top picks in featured.txt that still have tickets), then the rest by date */
-    var can = out.filter(function (p) { return !p.sold; }), spot = can.slice(0, out.length >= 4 ? 2 : 1), byDate = function (a, b) { return a.at < b.at ? -1 : a.at > b.at ? 1 : 0; };
-    if (out.length < 2) spot = [];
-    spot.sort(byDate).forEach(function (p) { p.spot = say("Spotlight", "Í sviðsljósinu"); });
-    out = spot.concat(out.filter(function (p) { return spot.indexOf(p) < 0; }).sort(byDate)).slice(0, MAX_PICKS);
+    /* in the order they happen */
+    out = out.sort(function (a, b) { return a.at < b.at ? -1 : a.at > b.at ? 1 : 0; }).slice(0, MAX_PICKS);
     out.forEach(function (p, i) { p.tag = say("Pick ", "Val ") + (i + 1) + say(" of ", " af ") + out.length; var c = PCOL[i % 4]; p.bg = c[0]; p.slot = c[1]; p.fg = c[2]; p.bb = c[3]; p.bf = c[4]; });
     var n = out.length, i = Math.min(S.pick, Math.max(0, n - 1)), off = ["#E4EFD9", "#8A9A8F"], on = [INK, WOOL];
     var go = function (to) { return function () { var t = root.querySelector(".x-track"), c = t && t.children[to]; if (c) t.scrollTo({ left: c.offsetLeft - t.children[0].offsetLeft, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }; };
-    return { tx: tx(), head: say("This week's picks", "Val vikunnar"), whyLabel: say("Why we picked it", "Af hverju við völdum þetta"),
+    return { tx: tx(), head: say("Upcoming picks", "Við mælum með á næstunni"), whyLabel: say("Why we picked it", "Af hverju við völdum þetta"),
       dots: out.map(function (p, k) { return { on: k === i, cls: k === i ? "x-pdot x-pon" : "x-pdot", label: p.tag + ": " + p.title, go: function () { S.auto = false; go(k)(); paint("picks", picksVals()); } }; }),
       auto: S.auto !== false && !matchMedia("(prefers-reduced-motion: reduce)").matches, autoLabel: S.auto === false ? say("Slide by itself", "Fletta sjálfkrafa") : say("Pause", "Stöðva"), autoIcon: S.auto === false ? "M7 4l12 8-12 8z" : "M7 4v16M17 4v16", toggleAuto: function () { S.auto = S.auto === false; paint("picks", picksVals()); },
       any: n > 0, several: n > 1, picks: out, pickNow: i + 1, count: n, atStart: i === 0, atEnd: i >= n - 1, prev: go(i - 1), next: go(i + 1),
