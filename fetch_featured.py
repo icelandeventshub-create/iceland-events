@@ -17,9 +17,11 @@ If a page can't be reached this run, last run's details for that link are kept.
 """
 import hashlib
 import html
+import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -213,6 +215,33 @@ def read_page(url):
     return info
 
 
+def smaller(data, ext):
+    """Ticket sites send pictures of several MB. Make them right for the carousel, so they load fast on phones.
+    If anything goes wrong, the original picture is used."""
+    try:
+        try:
+            from PIL import Image, ImageOps
+        except ImportError:
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "Pillow"], check=True, timeout=120)
+            from PIL import Image, ImageOps
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(data)))
+        if getattr(im, "is_animated", False):
+            return data, ext
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA")
+            back = Image.new("RGBA", im.size, "#FFF9E9")
+            back.alpha_composite(im)
+            im = back
+        im = im.convert("RGB")
+        im.thumbnail((1200, 1200))
+        out = io.BytesIO()
+        im.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        return (out.getvalue(), ".jpg") if out.tell() < len(data) else (data, ext)
+    except Exception as e:
+        print(f"    kept the original picture ({e})")
+        return data, ext
+
+
 def save_image(img_url, link):
     """Copy the picture to docs/featured/ so the site doesn't depend on the other site."""
     final, headers, data = fetch(img_url, accept="image/avif,image/webp,image/*,*/*;q=0.8")
@@ -221,6 +250,7 @@ def save_image(img_url, link):
         raise ValueError(f"not a usable picture ({ctype or 'unknown type'}, {len(data)} bytes)")
     ext = {"image/jpeg": ".jpg", "image/jpg": ".jpg", "image/png": ".png", "image/webp": ".webp",
            "image/gif": ".gif", "image/avif": ".avif"}.get(ctype, ".jpg")
+    data, ext = smaller(data, ext)
     name = hashlib.sha1((link + "|" + img_url).encode()).hexdigest()[:16] + ext
     os.makedirs(IMG_DIR, exist_ok=True)
     with open(os.path.join(IMG_DIR, name), "wb") as f:
