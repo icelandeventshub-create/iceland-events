@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-28T07:59:16.093464+00:00",
-  "count": 720,
+  "count": 717,
   "report": {
     "found": {
       "Tix.is": 172,
@@ -468,31 +468,6 @@
       "region": "Reykjavík area",
       "url": "https://reykjavik.is/borginokkar/vidburdir#/event/731376",
       "about": "We warmly welcome all carers with young children to Toddler Time every Monday and Thursday at 10:30 AM - 11:30 AM, all year round except during the summer holidays from the beginning of July until the middle of August. At 11 o'clock a staff member leads a singalong, introducing the children to popular pre-school…"
-    },
-    {
-      "id": "tix-19354",
-      "about": "An unforgettable excursion in Harpa. Harpa's guides will go over the design, Ólaf Elíasson's unique glass facade and everything else that makes Harpa the unique building it is. The tour lasts 45-60 minutes and is guided in English. The price for the tour is 5,200 ISK and it is free for 12 years and younger. Students…",
-      "source": "Tix.is",
-      "title": "Harpa Guided Tour 2026",
-      "start": "2026-12-28T11:00:00+00:00",
-      "more_dates": 5,
-      "last_date": "2026-12-30",
-      "dates": [
-        "2026-12-28T11:00:00+00:00",
-        "2026-12-28T13:00:00+00:00",
-        "2026-12-29T11:00:00+00:00",
-        "2026-12-29T13:00:00+00:00",
-        "2026-12-30T11:00:00+00:00",
-        "2026-12-30T13:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Harpa",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Outdoors",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19354.jpg?cacheKey=1797430838",
-      "url": "https://tix.is/en/event/19354/skodunarferd-horpu-2026"
     },
     {
       "id": "rvk-0210409c-2d80-4717-9d2f-8c220831807a",
@@ -1012,37 +987,6 @@
       "about": "Hneyksli, valdabarátta og ósvífin blaðamennska! Árið 1969 taka Rupert Murdoch og ritstjórinn Larry Lamb yfir breska dagblaðið The Sun og breyta fjölmiðlaheiminum til frambúðar. Mögnuð stórmynd frá Óskarsverðlaunaleikstjóranum Danny Boyle (Trainspotting, Slumdog Millionaire) með Guy Pearce, Jack O’Connell og Claire Foy…"
     },
     {
-      "id": "tix-11917",
-      "about": "In seeing \"How to become Icelandic in 60 minutes” you will learn everything you need to know about becoming Icelandic in just one hour. You will learn to walk, talk and behave like a regular Icelander. The show is much more than a stand up comedy routine, it is a hilarious blend of incisive and visual observation of…",
-      "source": "Tix.is",
-      "title": "How to become Icelandic in 60 minutes",
-      "start": "2026-12-28T19:00:00+00:00",
-      "more_dates": 11,
-      "last_date": "2027-04-17",
-      "dates": [
-        "2026-12-28T19:00:00+00:00",
-        "2026-12-29T19:00:00+00:00",
-        "2026-12-30T19:00:00+00:00",
-        "2026-12-31T17:00:00+00:00",
-        "2027-01-01T19:00:00+00:00",
-        "2027-02-06T19:00:00+00:00",
-        "2027-02-27T19:00:00+00:00",
-        "2027-03-06T19:00:00+00:00",
-        "2027-03-13T19:00:00+00:00",
-        "2027-03-20T19:00:00+00:00",
-        "2027-04-10T19:00:00+00:00",
-        "2027-04-17T19:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Harpa",
-      "price_from": 6450,
-      "currency": "ISK",
-      "category": "Comedy",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_11917.jpg?cacheKey=1797604090",
-      "url": "https://tix.is/en/event/11917/how-to-become-icelandic-in-60-minutes"
-    },
-    {
       "id": "kki-6153522",
       "source": "KKÍ",
       "title": "KR – Valur",
@@ -1212,27 +1156,6 @@
       "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
       "url": "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-147/",
       "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!"
-    },
-    {
-      "id": "grapevine-harpa-guided-tour-2026",
-      "source": "Grapevine",
-      "title": "Harpa Guided Tour 2026",
-      "subtitle": null,
-      "start": "2026-12-29T11:00:00+00:00",
-      "more_dates": 1,
-      "venue": "Harpa, Reykjavík",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Music & Arts",
-      "region": "Reykjavík area",
-      "image": "https://grapevine.is/wp-content/uploads/2026/08/Event_19354.webp",
-      "url": "https://grapevine.is/event/harpa-guided-tour-2026/",
-      "last_date": "2026-12-30",
-      "dates": [
-        "2026-12-29T11:00:00+00:00",
-        "2026-12-30T11:00:00+00:00"
-      ],
-      "about": "An unforgettable excursion in Harpa. Harpa's guides will go over the design, Ólaf Elíasson's unique glass facade and everything else that makes Harpa the unique building it is."
     },
     {
       "id": "tix-21466",
