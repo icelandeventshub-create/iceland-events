@@ -6,7 +6,18 @@
   var CITY = "https://reykjavik.is/en/news/2026/christmas-and-new-years-reykjavik", CITY_IS = "https://reykjavik.is/frettir/2026/jol-og-aramot-i-reykjavik", BUS = "https://www.straeto.is/frettir/akstur-straeto-a-hofudborgarsvaedinu-um-jol-og-aramot-2026-2027", POOL = "https://reykjavik.is/en/swimming-pools/opening-hours", BONUS = "https://bonus.is/jolin-i-bonus/", FIRE = "https://island.is/reglur-um-flugelda", KRONAN = "https://kronan.is/verslanir", NETTO = "https://www.netto.is/verslanir-og-opnunartimar", RUN = "https://hlaup.is/vidburdir/gamlarshlaup-ir-31-12-2026/";
   var MOS = "https://mos.is/mannlif/vidburdir/aramotabrenna/", GARDUR = "https://www.sudurnesjabaer.is/is/moya/news/aramotabrenna-i-gardi-a-gamlarskvold", EAST = "https://www.mulathing.is/is/mannlif/vidburdir/aramotabrennur-i-mulathingi-2026";
   var BASE = window.IEH_BASE || "https://icelandeventshub-create.github.io/iceland-events/", INK = "#0B3D24", WOOL = "#FFF9E9";
-  function lang() { try { var v = localStorage.getItem("ieh-lang"); if (v === "is" || v === "en") return v; } catch (e) {} return /^is\b/i.test(navigator.language || "") ? "is" : "en"; }
+  function lang() { try { var v = localStorage.getItem("ieh-lang"); if (v === "is" || v === "en") return v; } catch (e) {} return "is"; }      /* this page opens in Icelandic until the visitor chooses a language */
+  /* Nobody has chosen a language yet: the whole page, menu and footer included, opens in Icelandic.
+     It's only kept while this page is open, so the rest of the site still follows the visitor's phone. Pressing EN or IS is kept as usual. */
+  (function () {
+    var K = "ieh-lang", chosen = false;
+    if (!/^\/new-year\b/.test(location.pathname)) return;
+    try { if (/^(is|en)$/.test(localStorage.getItem(K) || "")) return; localStorage.setItem(K, "is"); } catch (e) { return; }
+    document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("button[data-lang]")) chosen = true; }, true);
+    addEventListener("pagehide", function () { if (!chosen) try { localStorage.removeItem(K); } catch (e) {} });
+    function all() { setTimeout(function () { if (!chosen && window.IEH_LANG && document.documentElement.lang !== "is") window.IEH_LANG.set("is"); }, 0); }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", all); else all();
+  })();
   function say(en, is) { return lang() === "is" ? is : en; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safe(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
