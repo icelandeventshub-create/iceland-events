@@ -360,6 +360,12 @@
     var names = {}; PICKS.forEach(function (p) { String(p.by || "").split(/\s*(?:,|&|\+|\band\b|\bog\b)\s*/i).filter(Boolean).forEach(function (n) { names[n] = 1; }); });
     Object.keys(names).forEach(function (n) { var i = new Image(), u = BASE + n.toLowerCase().replace(/[^a-z]/g, "") + ".jpg"; i.onload = function () { FACE[n] = u; paint("picks", picksVals()); }; i.src = u; });
   }
+  /* a new pick's picture reaches the site a few minutes after the pick itself: until then it's read straight from GitHub */
+  var LATE = {};
+  root.addEventListener("error", function (e) {
+    var t = e.target; if (!t || t.tagName !== "IMG" || !t.closest('[data-part="picks"]')) return;
+    PICKS.forEach(function (p) { if (p.image && !LATE[p.image] && t.src.slice(-p.image.length) === p.image) { LATE[p.image] = RAW; paint("picks", picksVals()); } });
+  }, true);
   function picksVals() {
     var out = [];
     PICKS.forEach(function (p) {
@@ -376,7 +382,7 @@
       /* "by: Matty" in featured.txt signs the pick; the photos are docs/matty.jpg and docs/unnur.jpg */
       var by = String(p.by || "").split(/\s*(?:,|&|\+|\band\b|\bog\b)\s*/i).filter(Boolean).slice(0, 2);
       out.push({ faces: by.map(function (n) { return { l: n.charAt(0).toUpperCase(), src: FACE[n] || "" }; }), signed: by.length > 0, whyLabel: by.length ? say("Why ", "Af hverju ") + by.join(say(" and ", " og ")) + say(" picked it", by.length > 1 ? " völdu þetta" : " valdi þetta") : say("Why we picked it", "Af hverju við völdum þetta"),
-        k: p.link, title: p.title, when: key ? longDate(key) + (time && time !== "00:00" ? ", " + time : "") : p.date, venue: p.venue === "Reykjavík City Theatre" ? tx().citytheatre : p.venue, cost: cost || "", at: key ? key + "T" + (time || "") : "9999", spot: "", sold: st === "sold" ? 1 : 0, why: p.why, img: p.image ? (/^https?:/.test(p.image) ? p.image : BASE + p.image) : "", url: safeUrl(p.link),
+        k: p.link, title: p.title, when: key ? longDate(key) + (time && time !== "00:00" ? ", " + time : "") : p.date, venue: p.venue === "Reykjavík City Theatre" ? tx().citytheatre : p.venue, cost: cost || "", at: key ? key + "T" + (time || "") : "9999", spot: "", sold: st === "sold" ? 1 : 0, why: p.why, img: p.image ? (/^https?:/.test(p.image) ? p.image : (LATE[p.image] || BASE) + p.image) : "", url: safeUrl(p.link),
         bg: c[0], slot: c[1], fg: c[2], bb: c[3], bf: c[4], btn: st === "sold" ? say("See the event", "Sjá viðburð") : p.button || tx().get, sticker: st === "sold" ? tx().sold : st === "few" ? tx().few : "", l1: st === "sold" ? "" : say("Few", "Örfáir"), l2: st === "sold" ? tx().sold : say("tickets", "miðar"), l3: st === "sold" ? "" : say("left", "eftir"), sbg: st === "sold" ? WOOL : "#E23D28", sfg: st === "sold" ? INK : "#ffffff" });
     });
     /* in the order they happen */
@@ -384,7 +390,7 @@
     out.forEach(function (p, i) { p.tag = say("Pick ", "Val ") + (i + 1) + say(" of ", " af ") + out.length; var c = PCOL[i % 4]; p.bg = c[0]; p.slot = c[1]; p.fg = c[2]; p.bb = c[3]; p.bf = c[4]; });
     var n = out.length, i = Math.min(S.pick, Math.max(0, n - 1)), off = ["#E4EFD9", "#8A9A8F"], on = [INK, WOOL];
     var go = function (to) { return function () { var t = root.querySelector(".x-track"), c = t && t.children[to]; if (c) t.scrollTo({ left: c.offsetLeft - t.children[0].offsetLeft, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }; };
-    return { tx: tx(), head: say("Upcoming picks", "Við mælum með á næstunni"), whyLabel: say("Why we picked it", "Af hverju við völdum þetta"),
+    return { tx: tx(), head: say("Upcoming picks", "Mælum með"), whyLabel: say("Why we picked it", "Af hverju við völdum þetta"),
       dots: out.map(function (p, k) { return { on: k === i, cls: k === i ? "x-pdot x-pon" : "x-pdot", label: p.tag + ": " + p.title, go: function () { S.auto = false; go(k)(); paint("picks", picksVals()); } }; }),
       auto: S.auto !== false && !matchMedia("(prefers-reduced-motion: reduce)").matches, autoLabel: S.auto === false ? say("Slide by itself", "Fletta sjálfkrafa") : say("Pause", "Stöðva"), autoIcon: S.auto === false ? "M7 4l12 8-12 8z" : "M7 4v16M17 4v16", toggleAuto: function () { S.auto = S.auto === false; paint("picks", picksVals()); },
       any: n > 0, several: n > 1, picks: out, pickNow: i + 1, count: n, atStart: i === 0, atEnd: i >= n - 1, prev: go(i - 1), next: go(i + 1),
