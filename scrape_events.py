@@ -2378,6 +2378,17 @@ TICKET_SOURCES = {"Tix.is", "Harpa", "Sena Live"}
 CHURCH_ALWAYS_KEEP = re.compile(r"aðventukv|advent evening", re.I)   # kept even without music words
 
 
+# Bonfires and Twelfth Night celebrations are for the whole family, whatever the town's calendar calls them.
+BONFIRES = re.compile(r"brenn(?:a|ur)\b|bonfire|þrettándagle[ðd]i|álfabrenn", re.I)
+
+
+def retag_bonfires(events):
+    for e in events:
+        if e.get("category") not in SPORTS and BONFIRES.search(e.get("title") or ""):
+            e["category"] = "Family"
+    return events
+
+
 def filter_church_events(events):
     out, dropped = [], {"services": 0, "other church events": 0}
     for e in events:
@@ -2632,6 +2643,8 @@ def main():
     for e in events:                 # a ticket site sometimes leaves its Christmas label on a show after the holidays
         if e.get("category") == "Christmas" and "01-08" <= str(e["start"])[5:10] <= "10-01":
             e["category"] = "Music"
+    events = retag_bonfires(events)
+    events = [e for e in events if not re.search(r"gjafak[oö]rt|gjafabréf|gift ?card", e.get("title") or "", re.I)]   # not events
     events = filter_blocked(add_details(filter_meetings(events), now.date().isoformat()))
     for e in events:
         e.pop("tix_id", None)
