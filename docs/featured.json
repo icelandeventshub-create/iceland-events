@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:00:18Z",
+  "updated": "2026-12-28T11:19:46Z",
   "heading": "This week's picks",
   "base": "https://icelandeventshub-create.github.io/iceland-events/",
   "items": [
@@ -15,81 +15,48 @@
       "image": "featured/f48abcd5b4aa7205.jpg"
     },
     {
-      "link": "https://tix.is/en/event/21671/ragga-gisla-af-fingrum-fram+",
-      "title": "Ragga Gísla",
-      "start": "2026-11-26T20:30:00.000Z",
-      "date": "",
-      "venue": "Salurinn",
-      "why": "Ragga Gísla is a national icon, you do not want to miss this!",
-      "by": "",
-      "button": "",
-      "image": "featured/b732f4cb78cc9bd8.jpg"
-    },
-    {
-      "link": "https://tix.is/en/event/21041/tvihofdi-30-ara-brudkaupsafmaeli",
-      "title": "Tvíhöfði",
-      "start": "2026-11-27T18:00:00.000Z",
-      "date": "",
-      "venue": "Harpa",
-      "why": "Comedic golden duo celebrating their 30th birthday!",
-      "by": "",
-      "button": "",
-      "image": "featured/0c9e7357bece6d05.jpg"
-    },
-    {
-      "link": "https://tix.is/en/event/21580/vitringarnir-3-2026",
-      "title": "Vitringarnir 3 - 2026",
-      "start": "2026-12-22T19:00:00+00:00",
-      "date": "",
-      "venue": "Harpa",
-      "why": "Super funny, entertaining, and everyone is very talented",
-      "by": "",
-      "button": "",
-      "image": "featured/089a1eca4d71ea49.jpg"
-    },
-    {
-      "link": "https://tix.is/en/event/22189/pudursykur",
-      "title": "Púðursykur",
-      "start": "2026-12-29T19:00:00.000Z",
-      "date": "",
-      "venue": "Sykursalurinn",
-      "why": "Killer lineup of Iceland's best comedians that will guarantee a good time.",
-      "by": "",
-      "button": "",
-      "image": "featured/0cff6c0ce15f6ab2.jpg"
-    },
-    {
-      "link": "https://tix.is/en/event/22194/birna-bjargar-jolunum",
-      "title": "Birna bjargar jólunum",
-      "start": "2026-12-17T20:00:00.000Z",
+      "link": "https://tix.is/en/event/22342/okyrrd",
+      "title": "Ókyrrð",
+      "start": "2027-01-07T20:00:00.000Z",
       "date": "",
       "venue": "Tjarnarbíó",
-      "why": "Birna is one of the best in the game, she is always super entertaining and we cannot recommend this enough!",
+      "why": "We have a really good feeling about this play, still some tickets left!",
       "by": "",
       "button": "",
-      "image": "featured/89040f3e7e4b217d.jpg"
+      "image": "featured/4036cd2ec85259af.jpg"
     },
     {
-      "link": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn",
-      "title": "Moulin Rouge! Söngleikurinn",
-      "start": "2026-12-27T20:00:00.000Z",
+      "link": "https://tix.is/en/event/22147/ari-eldjarn-aramotaskop-2026",
+      "title": "Ari Eldjárn: Áramótaskop 2026",
+      "start": "2026-12-28T18:00:00.000Z",
       "date": "",
-      "venue": "Reykjavík City Theatre",
-      "why": "There is a reason why this show is always sold out. The actors are phenomenal, the music and story are beautiful. You won't want to miss out on this!",
+      "venue": "Háskólabíó",
+      "why": "Ari is a household name for a reason. Iceland's comedic genius that we can't recommend enough seeing live.",
       "by": "",
       "button": "",
-      "image": "featured/1e22e8df90875815.jpg"
+      "image": "featured/4c988f1a01a91cdc.jpg"
     },
     {
-      "link": "https://www.harpa.is/en/events/22700",
-      "title": "Jólasöngvar í Hörpuhorni",
-      "start": "2026-11-29T12:00:00+00:00",
+      "link": "https://tix.is/en/event/22120/laddi-80-i-eldborg",
+      "title": "Laddi 80 in Eldborg",
+      "start": "2027-01-23T20:00:00.000Z",
       "date": "",
-      "venue": "Hörpuhorn, Harpa, Reykjavík",
-      "why": "Christmas caroling season is starting :)",
+      "venue": "Harpa",
+      "why": "Iceland's all time best comedian is inviting us to his 80th year celebration. You don't want to miss out on this one!",
       "by": "",
       "button": "",
-      "image": "featured/c2777fe95fb04f47.jpg"
+      "image": "featured/b84cfdabc512fa7e.jpg"
+    },
+    {
+      "link": "https://tix.is/en/event/21786/afi",
+      "title": "Afi",
+      "start": "2027-02-06T13:00:00.000Z",
+      "date": "",
+      "venue": "Þjóðleikhúsið",
+      "why": "A show that caters to both the millennials that grew up watching Afi every Saturday morning back in the day and now their own children as well. Always super heartfelt and fun.",
+      "by": "",
+      "button": "",
+      "image": "featured/6e0e05146e4de5db.jpg"
     }
   ]
 }
