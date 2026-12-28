@@ -2434,16 +2434,23 @@ def filter_meetings(events):
     return [e for e in events if not MEETINGS.search(e.get("title") or "") and not NOT_EVENTS.search(e.get("title") or "")]
 
 
+# Made for tourists, so not for this site. Matched against the title only. To leave out another one, add a line like these.
+TOURISTY = re.compile(
+    r"how to become icelandic|"
+    r"harpa guided tour|guided tours? of harpa|skoðunarferð\w*\s+(?:um\s+)?hörpu",
+    re.I)
+
+
 def filter_blocked(events):
     out, dropped = [], []
     for e in events:
         text = " ".join(str(e.get(k) or "") for k in ("title", "subtitle", "venue", "about"))
-        if BLOCKED_PEOPLE.search(text):
+        if BLOCKED_PEOPLE.search(text) or TOURISTY.search(e.get("title") or ""):
             dropped.append(e.get("title", ""))
             continue
         out.append(e)
     if dropped:
-        print(f"Left out (blocked performers): {len(dropped)}: " + "; ".join(dropped[:10]))
+        print(f"Left out (blocked performers and tourist shows): {len(dropped)}: " + "; ".join(dropped[:10]))
     return out
 
 
