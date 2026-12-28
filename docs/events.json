@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-28T07:59:16.093464+00:00",
-  "count": 721,
+  "count": 720,
   "report": {
     "found": {
       "Tix.is": 172,
@@ -1894,7 +1894,7 @@
       "venue": "",
       "price_from": null,
       "currency": "ISK",
-      "category": "Culture & Learning",
+      "category": "Family",
       "region": "East",
       "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1797940553.jpg?v=1797940866",
       "url": "https://www.mulathing.is/is/mannlif/vidburdir/aramotabrennur-i-mulathingi-2026",
@@ -1968,7 +1968,7 @@
       "venue": "neðan Holtahverfis við Leirvoginn, Mosfellsbæ",
       "price_from": null,
       "currency": "ISK",
-      "category": "Culture & Learning",
+      "category": "Family",
       "region": "Reykjavík area",
       "image": "https://mos.is/wp-content/uploads/2025/12/416A2854-scaled.jpg",
       "url": "https://mos.is/mannlif/vidburdir/aramotabrenna/",
@@ -1984,7 +1984,7 @@
       "venue": "Ten places around Reykjavík",
       "price_from": 0,
       "currency": "ISK",
-      "category": "Outdoors",
+      "category": "Family",
       "sport": false,
       "national": false,
       "region": "Reykjavík area",
@@ -2007,24 +2007,6 @@
       "region": "North",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22690.jpg?cacheKey=1795038302",
       "url": "https://tix.is/en/event/22690/aramotin-med-herra-hnetusmjor-i-sjallanum"
-    },
-    {
-      "id": "tix-9058",
-      "about": "Gefið ástvinum ykkar og fjölskyldu ógleymanlegt kvöld í besta bíóhúsi landsins! Bíó Paradís býður til sölu gjafakort sem gilda fyrir EINN eða TVO einstaklinga á sýningu að eigin vali* með veitingum inniföldum: Gjafakort fyrir TVO í bíó með miðstærð af poppi og gosi - Verð: 6.500 kr. Gjafakort fyrir TVO í bíó með…",
-      "source": "Tix.is",
-      "title": "Gjafakort í Bíó Paradís",
-      "start": "2026-12-31T23:59:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Bíó Paradís",
-      "price_from": 3250,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_9058.jpg?cacheKey=1733217611",
-      "url": "https://tix.is/en/event/9058/gjafakort-i-bio-paradis"
     },
     {
       "id": "moya-northiceland-stefnumot-vid-fortidina",
@@ -2672,7 +2654,7 @@
       "venue": "Thorsplan, Hafnarfirði",
       "price_from": null,
       "currency": "ISK",
-      "category": "Culture & Learning",
+      "category": "Family",
       "region": "Reykjavík area",
       "image": "https://hafnarfjordur.is/wp-content/uploads/2025/12/threttandagledi-eventbanner.jpg",
       "url": "https://hafnarfjordur.is/vidburdur/threttandagledi-a-thorsplani-2/"
@@ -2687,7 +2669,7 @@
       "venue": "neðan Holtahverfis við Leirvoginn, Mosfellsbæ",
       "price_from": null,
       "currency": "ISK",
-      "category": "Culture & Learning",
+      "category": "Family",
       "region": "Reykjavík area",
       "image": "https://mos.is/wp-content/uploads/2025/12/416A2660-scaled.jpg",
       "url": "https://mos.is/mannlif/vidburdir/threttandabrenna/",
