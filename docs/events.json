@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T19:26:53.672537+00:00",
+  "generated_at": "2026-12-29T08:13:53.793471+00:00",
   "count": 717,
   "report": {
     "found": {
-      "Tix.is": 171,
+      "Tix.is": 172,
       "Harpa": 0,
-      "Visit Akureyri": 34,
+      "Visit Akureyri": 33,
       "Reykjavík city": 65,
       "HSÍ": 169,
       "KSÍ": 2,
       "BLÍ": 32,
-      "KKÍ": 85,
+      "KKÍ": 87,
       "Kópavogur": 59,
       "Hafnarfjörður": 8,
       "Iðnó": 0,
       "Sena Live": 2,
       "Þjóðleikhúsið": 0,
       "Gamla bíó": 6,
-      "Bíó Paradís": 51,
+      "Bíó Paradís": 52,
       "Nordic House": 1,
       "Iceland Airwaves": 0,
       "Reykjavík Pride": 0,
@@ -26,7 +26,7 @@
       "Reykjanesbær": 4,
       "Árborg": 0,
       "Vestmannaeyjar": 6,
-      "Regional calendars": 24,
+      "Regional calendars": 22,
       "Visit Reykjavík": 60,
       "Grapevine": 27,
       "Vísir": 0,
@@ -44,287 +44,6 @@
     ]
   },
   "events": [
-    {
-      "id": "moya-west-bordspiladagur-i-felagsmidstodinni-odal",
-      "source": "West Iceland",
-      "title": "Borðspiladagur í félagsmiðstöðinni Óðal",
-      "subtitle": null,
-      "start": "2026-12-28T10:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Félagsmiðstöðin Óðal",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "West & Westfjords",
-      "image": "https://static.stefna.is/moya/images/1.png",
-      "url": "https://www.west.is/is/thjonusta/vidburdir/bordspiladagur-i-felagsmidstodinni-odal",
-      "about": "SpilaDAGur í Félagsmiðstöðini Óðal, Mánudaginn 28. Desember. Byrjað verður klukkan 10:00 og meigum spila allan daginn ef við viljum. Frábær tími til að koma saman og spila eitthvað skemmtilegt!"
-    },
-    {
-      "id": "bioparadis-film-922",
-      "source": "Bíó Paradís",
-      "title": "Föðurlandið (Fatherland)",
-      "subtitle": null,
-      "start": "2026-12-28T16:40:00+00:00",
-      "more_dates": 1,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/922/1080/fabe59dd-fa1f-40fa-875b-dbb095257aa9.jpg",
-      "url": "https://bioparadis.is/mynd/922_f-urlandi-fatherland-/",
-      "last_date": "2027-01-01",
-      "dates": [
-        "2026-12-28T16:40:00+00:00",
-        "2027-01-01T16:30:00+00:00"
-      ],
-      "about": "Nýjasta mynd Óskarsverðlaunaleikstjórans Paweł Pawlikowski (Cold War, Ida), með Söndru Hüller og Hanns Zischler í aðalhlutverkum. Árið er 1949 og Nóbelsverðlaunahafinn Thomas Mann snýr aftur til Þýskalands eftir áralanga útlegð með dóttur sinni Eriku. Saman ferðast þau um um stríðshrjáð land, frá Frankfurt í vestri…"
-    },
-    {
-      "id": "bioparadis-film-977",
-      "source": "Bíó Paradís",
-      "title": "Fuglar (og menn)",
-      "subtitle": null,
-      "start": "2026-12-28T16:40:00+00:00",
-      "more_dates": 0,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/977/1080/4d9d5d26-f26d-4713-9fdc-50692f2d2d95.png",
-      "url": "https://bioparadis.is/mynd/977_fuglar-og-menn-/",
-      "about": "Í Loðmundarfirði er sérstætt bæjarfélag í umsjá hjónanna Ólafs og Jóhönnu. Bæjarbúar eru æðarfuglar sem leggja í langt ferðalag til þess eins að ala upp afkvæmi sín í þessari öruggu náttúruparadís. Það skiptast á skin og skúrir í lífi fuglanna en samlífið með hjónunum er einstakt fyrir alla aðila. English Understated…"
-    },
-    {
-      "id": "bioparadis-film-851",
-      "source": "Bíó Paradís",
-      "title": "Paradís",
-      "subtitle": null,
-      "start": "2026-12-28T16:40:00+00:00",
-      "more_dates": 2,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/851/1080/7813a57a-c9f9-41c7-aea8-7825467858a7.jpeg",
-      "url": "https://bioparadis.is/mynd/851_parad-s/",
-      "last_date": "2027-01-02",
-      "dates": [
-        "2026-12-28T16:40:00+00:00",
-        "2026-12-30T17:00:00+00:00",
-        "2027-01-02T16:00:00+00:00"
-      ],
-      "about": "Dönsk fjölskylda nýtur lífsins í fríi í sannkallaðri orlofsparadís. En utan við hótelið þeirra blasir önnur veröld við, flóttamannastraumur fólks og átakanlegur veruleiki. En kvöld eitt þegar þau eru nýlega komin keyra þau óvart á ókunnan mann. Þá breytist allt ... Myndin hlaut Dragon-verðlaunin árið 2026, á…"
-    },
-    {
-      "id": "bioparadis-film-1062",
-      "source": "Bíó Paradís",
-      "title": "Wild Horse Nine",
-      "subtitle": null,
-      "start": "2026-12-28T18:20:00+00:00",
-      "more_dates": 4,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/1062/1080/696e28fd-c1f8-49fd-9791-9c214b933272.jpg",
-      "url": "https://bioparadis.is/mynd/1062_wild-horse-nine/",
-      "last_date": "2027-01-02",
-      "dates": [
-        "2026-12-28T18:20:00+00:00",
-        "2026-12-29T16:30:00+00:00",
-        "2026-12-30T19:00:00+00:00",
-        "2027-01-01T14:00:00+00:00",
-        "2027-01-02T20:40:00+00:00"
-      ],
-      "about": "CIA-fulltrúarnir Chris og Lee takast á við verkefni sem á að sanna að þeir séu traustsins verðir, í höfuðborg Chile, Santiago, og á Páskaeyju árið 1973. Kolsvört spennukómedía frá Martin McDonagh (In Bruges, The Banshees of Inisherin) þar sem ekkert er eins og það sýnist. English CIA agents Chris and Lee face a…"
-    },
-    {
-      "id": "bioparadis-film-1088",
-      "source": "Bíó Paradís",
-      "title": "Ink",
-      "subtitle": null,
-      "start": "2026-12-28T18:45:00+00:00",
-      "more_dates": 4,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/1088/1080/903461bf-e162-4e8c-a05a-0d373ee47b18.jpg",
-      "url": "https://bioparadis.is/mynd/1088_ink/",
-      "last_date": "2027-01-02",
-      "dates": [
-        "2026-12-28T18:45:00+00:00",
-        "2026-12-29T18:45:00+00:00",
-        "2026-12-30T21:15:00+00:00",
-        "2027-01-01T16:15:00+00:00",
-        "2027-01-02T18:00:00+00:00"
-      ],
-      "about": "Hneyksli, valdabarátta og ósvífin blaðamennska! Árið 1969 taka Rupert Murdoch og ritstjórinn Larry Lamb yfir breska dagblaðið The Sun og breyta fjölmiðlaheiminum til frambúðar. Mögnuð stórmynd frá Óskarsverðlaunaleikstjóranum Danny Boyle (Trainspotting, Slumdog Millionaire) með Guy Pearce, Jack O’Connell og Claire Foy…"
-    },
-    {
-      "id": "moya-skagafjordur-jolaspilavist-neista-1",
-      "source": "Skagafjörður",
-      "title": "Jólaspilavist Neista",
-      "subtitle": null,
-      "start": "2026-12-28T20:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Höfðaborg Hofsósi",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Christmas",
-      "region": "North",
-      "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797858840",
-      "url": "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaspilavist-neista-1",
-      "about": "Jólaspilavist Neista verður haldin í Höfðaborg, Hofsósi, mánudaginn 28. desember kl. 20. Okkar margrómaða kaffihlaðborð verður á sínum stað eftir spilin og pakkauppboðið skemmtilega. Aðgangseyrir kr. 3.000. Öll velkomin! P.s. Posi á staðnum."
-    },
-    {
-      "id": "bioparadis-film-1118",
-      "source": "Bíó Paradís",
-      "title": "You Can See Everything",
-      "subtitle": null,
-      "start": "2026-12-28T20:40:00+00:00",
-      "more_dates": 4,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/1118/1080/35825b9a-420e-4a2a-8fe7-b278f66f03e6.jpg",
-      "url": "https://bioparadis.is/mynd/1118_you-can-see-everything/",
-      "last_date": "2027-01-02",
-      "dates": [
-        "2026-12-28T20:40:00+00:00",
-        "2026-12-29T21:15:00+00:00",
-        "2026-12-30T14:00:00+00:00",
-        "2027-01-01T21:10:00+00:00",
-        "2027-01-02T12:00:00+00:00"
-      ],
-      "about": "Hvað gerist þegar ein umdeildasta persóna Silicon Valley býður einum óútreiknanlegasta kvikmyndagerðarmanni samtímans inn á heimili sitt? Aðeins 34 dögum áður en Elizabeth Holmes hefur afplánun fangelsisdóms mætir Nathan Fielder með myndavélarnar. Myndin var valin besta kvikmynd ársins af samtökum kvikmyndagagnrýnenda…"
-    },
-    {
-      "id": "tix-22147",
-      "about": "Ari Eldjárn: Áramótaskop 2026 Ari Eldjárn býður þér að kveðja með sér árið sem er að líða með ógleymanlegri uppistandssýningu sinni Áramótaskop! Ari er einn allra vinsælasti uppistandari þjóðarinnar bæði hér heima fyrir og utan landsteinanna. Árið 2020 varð hann fyrsti íslenski skemmtikrafturinn til að fá gamansýningu…",
-      "source": "Tix.is",
-      "title": "Ari Eldjárn: Áramótaskop 2026",
-      "start": "2026-12-28T21:00:00+00:00",
-      "more_dates": 11,
-      "last_date": "2027-01-16",
-      "dates": [
-        "2026-12-28T21:00:00+00:00",
-        "2026-12-29T18:00:00+00:00",
-        "2026-12-29T21:00:00+00:00",
-        "2026-12-30T18:00:00+00:00",
-        "2026-12-30T21:00:00+00:00",
-        "2027-01-08T18:00:00+00:00",
-        "2027-01-08T21:00:00+00:00",
-        "2027-01-09T18:00:00+00:00",
-        "2027-01-09T21:00:00+00:00",
-        "2027-01-15T21:00:00+00:00",
-        "2027-01-16T18:00:00+00:00",
-        "2027-01-16T21:00:00+00:00"
-      ],
-      "tickets": {
-        "2026-12-28T21:00": "sold",
-        "2026-12-29T18:00": "sold",
-        "2026-12-29T21:00": "sold",
-        "2026-12-30T18:00": "sold",
-        "2026-12-30T21:00": "sold"
-      },
-      "venue": "Háskólabíó",
-      "price_from": 9990,
-      "currency": "ISK",
-      "category": "Comedy",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22147.jpg?cacheKey=1798287561",
-      "url": "https://tix.is/en/event/22147/ari-eldjarn-aramotaskop-2026"
-    },
-    {
-      "id": "akureyri-una-torfa-3",
-      "source": "Visit Akureyri",
-      "title": "Una Torfa",
-      "subtitle": null,
-      "start": "2026-12-28T21:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Græni Hatturinn",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Festivals",
-      "region": "North",
-      "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793887556.jpg?v=1794141273",
-      "url": "https://www.visitakureyri.is/en/whats-on/una-torfa-3",
-      "about": "Una Torfa is heading north to Græni Hatturinn after the Christmas festivities"
-    },
-    {
-      "id": "bioparadis-film-1035",
-      "source": "Bíó Paradís",
-      "title": "Allt fyrir ástina (La bola negra)",
-      "subtitle": null,
-      "start": "2026-12-28T21:00:00+00:00",
-      "more_dates": 5,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/1035/1080/5ae741fe-eb8b-43f6-85f5-5503f5292eef.jpeg",
-      "url": "https://bioparadis.is/mynd/1035_allt-fyrir-stina-la-bola-negra-/",
-      "last_date": "2027-01-02",
-      "dates": [
-        "2026-12-28T21:00:00+00:00",
-        "2026-12-29T21:00:00+00:00",
-        "2026-12-30T14:00:00+00:00",
-        "2026-12-30T20:00:00+00:00",
-        "2027-01-01T18:10:00+00:00",
-        "2027-01-02T20:15:00+00:00"
-      ],
-      "about": "Örlög þriggja manna fléttast saman í djörfu og kynþokkafullu kvikmyndaverki þvert á kynslóðir þar sem mörkin milli ástar, girndar og skammar verða sífellt óljósari. Óskarsframlag Spánar þar sem Penélope Cruz og Glenn Close fara með hlutverk, en myndin hlaut verðlaun fyrir bestu leikstjórn á kvikmyndahátíðinni Cannes.…"
-    },
-    {
-      "id": "bioparadis-film-923",
-      "source": "Bíó Paradís",
-      "title": "Minotaur",
-      "subtitle": null,
-      "start": "2026-12-28T21:00:00+00:00",
-      "more_dates": 2,
-      "venue": "Bíó Paradís",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://web.iceland.mycloudcinema.com/media/posters/923/1080/e01d352d-da19-4573-b2d9-ccd6aa38cff3.jpeg",
-      "url": "https://bioparadis.is/mynd/923_minotaur/",
-      "last_date": "2027-01-01",
-      "dates": [
-        "2026-12-28T21:00:00+00:00",
-        "2026-12-30T17:15:00+00:00",
-        "2027-01-01T18:20:00+00:00"
-      ],
-      "about": "Pólitískur spennutryllir eftir leikstjórann Andrey Zvyagintsev. Sagan gerist árið 2022 og fjallar um ríkan forstjóra í Rússlandi sem stendur frammi fyrir því að þurfa að senda starfsmenn sína í stríðið í Úkraínu. Myndin hlaut dómnefndarverðlaunin á kvikmyndahátíðinni Cannes 2026! English When Gleb, a successful…"
-    },
-    {
-      "id": "moya-akranes-vidburdir-i-desember",
-      "source": "Akranes",
-      "title": "Viðburðir í desember",
-      "subtitle": "Until 31 December",
-      "start": "2026-12-29T00:00:00+00:00",
-      "more_dates": 0,
-      "venue": "Hvar Bókasafn Akraness, Dalbraut 1",
-      "price_from": null,
-      "currency": "ISK",
-      "category": "Culture & Learning",
-      "region": "West & Westfjords",
-      "image": "https://static.stefna.is/moya/images/1.png",
-      "url": "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember",
-      "date_from": "2026-12-29",
-      "date_to": "2026-12-31",
-      "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins."
-    },
     {
       "id": "tix-21543",
       "about": "Discover Iceland through its music – from Viking settlers to Grammy and Oscar winners. The World of Icelandic Music is an immersive, audio-guided exhibition just inside the main entrance of Harpa Concert Hall in Reykjavík. Journey through over a thousand years of music history and discover how Iceland's nature…",
@@ -722,6 +441,24 @@
       "about": "An ice-skating rink in the heart of downtown Reykjavík, open daily from November 20 to January 3. Opening hours: Daily: 12:00–22:00 Closed December 24 and 25. Skating Sessions Each session lasts 50 minutes. Book in advance at sinna.is/jolasvellid. Groups Workplaces, schools, groups of friends and families can book…"
     },
     {
+      "id": "tix-11344",
+      "about": "Hugljúft barnaleikrit um hin ástsælu Láru og Ljónsa, í aðdraganda jólanna Bækur Birgittu Haukdal um Láru og Ljónsa njóta ómældra vinsælda hjá íslenskum börnum, og nú birtast þessar ástsælu persónur í fyrsta sinn á leiksviði. Leikverkið hentar vel yngstu áhorfendunum og er tilvalin skemmtun í aðdraganda jólanna.…",
+      "source": "Tix.is",
+      "title": "Lára og Ljónsi - Jólasaga",
+      "start": "2026-12-29T13:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Þjóðleikhúsið",
+      "price_from": 0,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_11344.jpg?cacheKey=1795531541",
+      "url": "https://tix.is/en/event/11344/lara-og-ljonsi-jolasaga"
+    },
+    {
       "id": "tix-21466",
       "about": "Þegar Trölli stal jólunum sem frumsýndur verður á Stóra sviði Borgarleikhússins í nóvember 2026. Þegar Trölli stal jólunum er frábær söngleikur fyrir alla fjölskylduna og hentar vel börnum frá 4-5 ára aldri. Sýningin verður 2 tímar með hléi og er sýnd á Stóra sviðinu. Jólahátíðin er tími samveru, söngs… og…",
       "source": "Tix.is",
@@ -754,24 +491,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21466.jpg?cacheKey=1797622889",
       "url": "https://tix.is/en/event/21466/thegar-trolli-stal-jolunum-songleikur"
-    },
-    {
-      "id": "tix-11344",
-      "about": "Hugljúft barnaleikrit um hin ástsælu Láru og Ljónsa, í aðdraganda jólanna Bækur Birgittu Haukdal um Láru og Ljónsa njóta ómældra vinsælda hjá íslenskum börnum, og nú birtast þessar ástsælu persónur í fyrsta sinn á leiksviði. Leikverkið hentar vel yngstu áhorfendunum og er tilvalin skemmtun í aðdraganda jólanna.…",
-      "source": "Tix.is",
-      "title": "Lára og Ljónsi - Jólasaga",
-      "start": "2026-12-29T13:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Þjóðleikhúsið",
-      "price_from": 0,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_11344.jpg?cacheKey=1795531541",
-      "url": "https://tix.is/en/event/11344/lara-og-ljonsi-jolasaga"
     },
     {
       "id": "rvk-d23b4f85-6be1-4af8-afcb-454a2308d344",
@@ -1122,7 +841,7 @@
       "title": "Um tímann og vatnið (Time and Water)",
       "subtitle": null,
       "start": "2026-12-29T16:25:00+00:00",
-      "more_dates": 0,
+      "more_dates": 1,
       "venue": "Bíó Paradís",
       "price_from": null,
       "currency": "ISK",
@@ -1130,6 +849,11 @@
       "region": "Reykjavík area",
       "image": "https://web.iceland.mycloudcinema.com/media/posters/911/1080/7fb271de-3169-4381-86ae-d5efabc8b6da.jpeg",
       "url": "https://bioparadis.is/mynd/911_um-t-mann-og-vatni-time-and-water-/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-29T16:25:00+00:00",
+        "2027-01-03T15:40:00+00:00"
+      ],
       "about": "Á meðan jöklarnir bráðna og afar og ömmur hverfa yfir móðuna miklu, breytir Andri Snær kvikmyndasafni fjölskyldunnar í tímahylki til að varðveita það sem er óðum að hverfa. Minningar, sögur, tímann og vatnið. Um tímann og vatnið er óður til lands og jökla og hvað það þýðir að lifa á tímum umbreytinga. Myndin er úr…"
     },
     {
@@ -1147,6 +871,30 @@
       "image": "https://web.iceland.mycloudcinema.com/media/posters/946/1080/a4e05669-e27d-426d-8c22-43bc0ab67e07.jpg",
       "url": "https://bioparadis.is/mynd/946_biturleg-j-l-amarga-navidad-/",
       "about": "Kvikmyndaleikstjóri fær kvíðakast, pakkar í tösku og flýr til Kanaríeyja - þar sem ný kvikmynd bíður að sjálfsögðu handan við hornið. Litrík, gáskafull og dásamlega sjálfsmeðvituð saga um sköpunarkraft, krísur og ruglið sem fylgir því að gera bíó. Almodóvar eins og við elskum hann! English Master filmmaker Pedro…"
+    },
+    {
+      "id": "bioparadis-film-1062",
+      "source": "Bíó Paradís",
+      "title": "Wild Horse Nine",
+      "subtitle": null,
+      "start": "2026-12-29T16:30:00+00:00",
+      "more_dates": 4,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/1062/1080/696e28fd-c1f8-49fd-9791-9c214b933272.jpg",
+      "url": "https://bioparadis.is/mynd/1062_wild-horse-nine/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-29T16:30:00+00:00",
+        "2026-12-30T19:00:00+00:00",
+        "2027-01-01T14:00:00+00:00",
+        "2027-01-02T20:40:00+00:00",
+        "2027-01-03T18:45:00+00:00"
+      ],
+      "about": "CIA-fulltrúarnir Chris og Lee takast á við verkefni sem á að sanna að þeir séu traustsins verðir, í höfuðborg Chile, Santiago, og á Páskaeyju árið 1973. Kolsvört spennukómedía frá Martin McDonagh (In Bruges, The Banshees of Inisherin) þar sem ekkert er eins og það sýnist. English CIA agents Chris and Lee face a…"
     },
     {
       "id": "tix-22341",
@@ -1201,12 +949,47 @@
       "url": "https://tix.is/en/event/22341/aevintyri-i-jolaskogi"
     },
     {
+      "id": "tix-22147",
+      "about": "Ari Eldjárn: Áramótaskop 2026 Ari Eldjárn býður þér að kveðja með sér árið sem er að líða með ógleymanlegri uppistandssýningu sinni Áramótaskop! Ari er einn allra vinsælasti uppistandari þjóðarinnar bæði hér heima fyrir og utan landsteinanna. Árið 2020 varð hann fyrsti íslenski skemmtikrafturinn til að fá gamansýningu…",
+      "source": "Tix.is",
+      "title": "Ari Eldjárn: Áramótaskop 2026",
+      "start": "2026-12-29T18:00:00+00:00",
+      "more_dates": 10,
+      "last_date": "2027-01-16",
+      "dates": [
+        "2026-12-29T18:00:00+00:00",
+        "2026-12-29T21:00:00+00:00",
+        "2026-12-30T18:00:00+00:00",
+        "2026-12-30T21:00:00+00:00",
+        "2027-01-08T18:00:00+00:00",
+        "2027-01-08T21:00:00+00:00",
+        "2027-01-09T18:00:00+00:00",
+        "2027-01-09T21:00:00+00:00",
+        "2027-01-15T21:00:00+00:00",
+        "2027-01-16T18:00:00+00:00",
+        "2027-01-16T21:00:00+00:00"
+      ],
+      "tickets": {
+        "2026-12-29T18:00": "sold",
+        "2026-12-29T21:00": "few",
+        "2026-12-30T18:00": "sold",
+        "2026-12-30T21:00": "sold"
+      },
+      "venue": "Háskólabíó",
+      "price_from": 9990,
+      "currency": "ISK",
+      "category": "Comedy",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22147.jpg?cacheKey=1798287561",
+      "url": "https://tix.is/en/event/22147/ari-eldjarn-aramotaskop-2026"
+    },
+    {
       "id": "bioparadis-film-902",
       "source": "Bíó Paradís",
       "title": "Fjörður (Fjord)",
       "subtitle": null,
       "start": "2026-12-29T18:15:00+00:00",
-      "more_dates": 1,
+      "more_dates": 2,
       "venue": "Bíó Paradís",
       "price_from": null,
       "currency": "ISK",
@@ -1214,10 +997,11 @@
       "region": "Reykjavík area",
       "image": "https://web.iceland.mycloudcinema.com/media/posters/902/1080/47151e06-6b8c-4775-b6bc-2f24cc0e9e6c.jpeg",
       "url": "https://bioparadis.is/mynd/902_fj-r-ur-fjord-/",
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-03",
       "dates": [
         "2026-12-29T18:15:00+00:00",
-        "2027-01-01T21:00:00+00:00"
+        "2027-01-01T21:00:00+00:00",
+        "2027-01-03T17:30:00+00:00"
       ],
       "about": "Nýjasta mynd Cristian Mungiu (4 mánuðir, 3 vikur og 2 dagar) með Renate Reinsve (The Worst Person in the World, Sentimental Value) og Sebastian Stan (The Apprentice, Captain America) í aðalhlutverkum. Rúmensk-norsk fjölskylda flytur til afskekkts þorps við norskan fjörð í leit að nýju upphafi. Þegar dóttir þeirra…"
     },
@@ -1236,6 +1020,30 @@
       "image": "https://web.iceland.mycloudcinema.com/media/posters/1026/1080/bd22e285-d75f-4ff0-b0e4-806d6868c60b.jpg",
       "url": "https://bioparadis.is/mynd/1026_sense-and-sensibility/",
       "about": "Þegar Elinor og Marianne Dashwood missa heimili sitt standa þær frammi fyrir tveimur kostum: Að giftast til fjár eða verða fátækar. Hvorugur kosturinn hljómar sérstaklega spennandi, en ástin lætur auðvitað ekki segja sér fyrir verkum! Önnur systirin reynir að halda reisninni, hin missir sig í rómantíkinni og…"
+    },
+    {
+      "id": "bioparadis-film-1088",
+      "source": "Bíó Paradís",
+      "title": "Ink",
+      "subtitle": null,
+      "start": "2026-12-29T18:45:00+00:00",
+      "more_dates": 4,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/1088/1080/903461bf-e162-4e8c-a05a-0d373ee47b18.jpg",
+      "url": "https://bioparadis.is/mynd/1088_ink/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-29T18:45:00+00:00",
+        "2026-12-30T21:15:00+00:00",
+        "2027-01-01T16:15:00+00:00",
+        "2027-01-02T18:00:00+00:00",
+        "2027-01-03T21:00:00+00:00"
+      ],
+      "about": "Hneyksli, valdabarátta og ósvífin blaðamennska! Árið 1969 taka Rupert Murdoch og ritstjórinn Larry Lamb yfir breska dagblaðið The Sun og breyta fjölmiðlaheiminum til frambúðar. Mögnuð stórmynd frá Óskarsverðlaunaleikstjóranum Danny Boyle (Trainspotting, Slumdog Millionaire) með Guy Pearce, Jack O’Connell og Claire Foy…"
     },
     {
       "id": "tix-22189",
@@ -1312,8 +1120,8 @@
       "source": "Tix.is",
       "title": "Moulin Rouge! Söngleikurinn",
       "start": "2026-12-29T20:00:00+00:00",
-      "more_dates": 9,
-      "last_date": "2027-02-20",
+      "more_dates": 10,
+      "last_date": "2027-02-26",
       "dates": [
         "2026-12-29T20:00:00+00:00",
         "2027-01-08T20:00:00+00:00",
@@ -1324,7 +1132,8 @@
         "2027-02-05T20:00:00+00:00",
         "2027-02-12T20:00:00+00:00",
         "2027-02-13T20:00:00+00:00",
-        "2027-02-20T20:00:00+00:00"
+        "2027-02-20T20:00:00+00:00",
+        "2027-02-26T20:00:00+00:00"
       ],
       "tickets": null,
       "venue": "Reykjavík City Theatre",
@@ -1332,30 +1141,8 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1797952690",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19476.jpg?cacheKey=1798494555",
       "url": "https://tix.is/en/event/19476/moulin-rouge-songleikurinn"
-    },
-    {
-      "id": "tix-22330",
-      "about": "Circus company Hringleikur returns with a second edition of Sirkusmolar, a dreamlike and non-traditional circus show packed full of brand-new acts! Through the language of circus arts, the performers play with images of different possible realities and the impressions and sensations of alternative futures. The…",
-      "source": "Tix.is",
-      "title": "Sirkusmolar",
-      "start": "2026-12-29T20:00:00+00:00",
-      "more_dates": 2,
-      "last_date": "2027-02-14",
-      "dates": [
-        "2026-12-29T20:00:00+00:00",
-        "2027-01-08T20:00:00+00:00",
-        "2027-02-14T14:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 3450,
-      "currency": "ISK",
-      "category": "Family",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22330.jpg?cacheKey=1796217320",
-      "url": "https://tix.is/en/event/22330/sirkusmolar-ii"
     },
     {
       "id": "tix-21715",
@@ -1406,6 +1193,28 @@
       "url": "https://tix.is/en/event/19657/nytt-eldhus-eftir-mali"
     },
     {
+      "id": "tix-22330",
+      "about": "Circus company Hringleikur returns with a second edition of Sirkusmolar, a dreamlike and non-traditional circus show packed full of brand-new acts! Through the language of circus arts, the performers play with images of different possible realities and the impressions and sensations of alternative futures. The…",
+      "source": "Tix.is",
+      "title": "Sirkusmolar",
+      "start": "2026-12-29T20:00:00+00:00",
+      "more_dates": 2,
+      "last_date": "2027-02-14",
+      "dates": [
+        "2026-12-29T20:00:00+00:00",
+        "2027-01-08T20:00:00+00:00",
+        "2027-02-14T14:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 3450,
+      "currency": "ISK",
+      "category": "Family",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22330.jpg?cacheKey=1796217320",
+      "url": "https://tix.is/en/event/22330/sirkusmolar-ii"
+    },
+    {
       "id": "rvk-9af81f02-706a-4fc2-8987-5abd3ff2fab1",
       "source": "Reykjavík city",
       "title": "J.S. Bach on the Piano. Every Tuesday Night at: 20:00 - 20:30",
@@ -1424,6 +1233,72 @@
       "region": "Reykjavík area",
       "url": "https://reykjavik.is/borginokkar/vidburdir#/event/712924",
       "about": "Pianist Olaf Eliasson, one of Iceland´s leading interpreters of Johann Sebastian Bach, performs Bach´s music every week at the Dómkirkjan, Iceland's central church. Concerts include selections from Bach´s Well-Tempered Clavier as well as occasional pieces from later composers. Olaf has given these weekly concerts on…"
+    },
+    {
+      "id": "bioparadis-film-1035",
+      "source": "Bíó Paradís",
+      "title": "Allt fyrir ástina (La bola negra)",
+      "subtitle": null,
+      "start": "2026-12-29T21:00:00+00:00",
+      "more_dates": 5,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/1035/1080/5ae741fe-eb8b-43f6-85f5-5503f5292eef.jpeg",
+      "url": "https://bioparadis.is/mynd/1035_allt-fyrir-stina-la-bola-negra-/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-29T21:00:00+00:00",
+        "2026-12-30T14:00:00+00:00",
+        "2026-12-30T20:00:00+00:00",
+        "2027-01-01T18:10:00+00:00",
+        "2027-01-02T20:15:00+00:00",
+        "2027-01-03T18:00:00+00:00"
+      ],
+      "about": "Örlög þriggja manna fléttast saman í djörfu og kynþokkafullu kvikmyndaverki þvert á kynslóðir þar sem mörkin milli ástar, girndar og skammar verða sífellt óljósari. Óskarsframlag Spánar þar sem Penélope Cruz og Glenn Close fara með hlutverk, en myndin hlaut verðlaun fyrir bestu leikstjórn á kvikmyndahátíðinni Cannes.…"
+    },
+    {
+      "id": "bioparadis-film-1118",
+      "source": "Bíó Paradís",
+      "title": "You Can See Everything",
+      "subtitle": null,
+      "start": "2026-12-29T21:15:00+00:00",
+      "more_dates": 3,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/1118/1080/35825b9a-420e-4a2a-8fe7-b278f66f03e6.jpg",
+      "url": "https://bioparadis.is/mynd/1118_you-can-see-everything/",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2026-12-29T21:15:00+00:00",
+        "2026-12-30T14:00:00+00:00",
+        "2027-01-01T21:10:00+00:00",
+        "2027-01-02T12:00:00+00:00"
+      ],
+      "about": "Hvað gerist þegar ein umdeildasta persóna Silicon Valley býður einum óútreiknanlegasta kvikmyndagerðarmanni samtímans inn á heimili sitt? Aðeins 34 dögum áður en Elizabeth Holmes hefur afplánun fangelsisdóms mætir Nathan Fielder með myndavélarnar. Myndin var valin besta kvikmynd ársins af samtökum kvikmyndagagnrýnenda…"
+    },
+    {
+      "id": "moya-akranes-vidburdir-i-desember",
+      "source": "Akranes",
+      "title": "Viðburðir í desember",
+      "subtitle": "Until 31 December",
+      "start": "2026-12-30T00:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Hvar Bókasafn Akraness, Dalbraut 1",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Culture & Learning",
+      "region": "West & Westfjords",
+      "image": "https://static.stefna.is/moya/images/1.png",
+      "url": "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember",
+      "date_from": "2026-12-30",
+      "date_to": "2026-12-31",
+      "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins."
     },
     {
       "id": "rvk-e7e1bcdf-459d-4c43-94f6-49d80bf727e7",
@@ -1502,6 +1377,49 @@
         "2027-01-02T18:00:00+00:00"
       ],
       "about": "Óskarsverðlaunahafinn Javier Bardem fer með hlutverk kvikmyndaleikstjóra sem býður dóttur sinni að leika í nýjustu mynd sinni. Á tökustað tekur við náin samvera sem rifjar upp gömul sár. 'Javier Bardem turns in a career-scariest performance ' - The Guardian English The acclaimed film director Esteban Martínez (Javier…"
+    },
+    {
+      "id": "bioparadis-film-851",
+      "source": "Bíó Paradís",
+      "title": "Paradís",
+      "subtitle": null,
+      "start": "2026-12-30T17:00:00+00:00",
+      "more_dates": 1,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/851/1080/7813a57a-c9f9-41c7-aea8-7825467858a7.jpeg",
+      "url": "https://bioparadis.is/mynd/851_parad-s/",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2026-12-30T17:00:00+00:00",
+        "2027-01-02T16:00:00+00:00"
+      ],
+      "about": "Dönsk fjölskylda nýtur lífsins í fríi í sannkallaðri orlofsparadís. En utan við hótelið þeirra blasir önnur veröld við, flóttamannastraumur fólks og átakanlegur veruleiki. En kvöld eitt þegar þau eru nýlega komin keyra þau óvart á ókunnan mann. Þá breytist allt ... Myndin hlaut Dragon-verðlaunin árið 2026, á…"
+    },
+    {
+      "id": "bioparadis-film-923",
+      "source": "Bíó Paradís",
+      "title": "Minotaur",
+      "subtitle": null,
+      "start": "2026-12-30T17:15:00+00:00",
+      "more_dates": 2,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/923/1080/e01d352d-da19-4573-b2d9-ccd6aa38cff3.jpeg",
+      "url": "https://bioparadis.is/mynd/923_minotaur/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2026-12-30T17:15:00+00:00",
+        "2027-01-01T18:20:00+00:00",
+        "2027-01-03T20:15:00+00:00"
+      ],
+      "about": "Pólitískur spennutryllir eftir leikstjórann Andrey Zvyagintsev. Sagan gerist árið 2022 og fjallar um ríkan forstjóra í Rússlandi sem stendur frammi fyrir því að þurfa að senda starfsmenn sína í stríðið í Úkraínu. Myndin hlaut dómnefndarverðlaunin á kvikmyndahátíðinni Cannes 2026! English When Gleb, a successful…"
     },
     {
       "id": "tix-22755",
@@ -1894,12 +1812,33 @@
       "about": "Join in Akureyri Touring Clubs (FFA) New Year's Hike"
     },
     {
+      "id": "bioparadis-film-922",
+      "source": "Bíó Paradís",
+      "title": "Föðurlandið (Fatherland)",
+      "subtitle": null,
+      "start": "2027-01-01T16:30:00+00:00",
+      "more_dates": 1,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/922/1080/fabe59dd-fa1f-40fa-875b-dbb095257aa9.jpg",
+      "url": "https://bioparadis.is/mynd/922_f-urlandi-fatherland-/",
+      "last_date": "2027-01-03",
+      "dates": [
+        "2027-01-01T16:30:00+00:00",
+        "2027-01-03T17:00:00+00:00"
+      ],
+      "about": "Nýjasta mynd Óskarsverðlaunaleikstjórans Paweł Pawlikowski (Cold War, Ida), með Söndru Hüller og Hanns Zischler í aðalhlutverkum. Árið er 1949 og Nóbelsverðlaunahafinn Thomas Mann snýr aftur til Þýskalands eftir áralanga útlegð með dóttur sinni Eriku. Saman ferðast þau um um stríðshrjáð land, frá Frankfurt í vestri…"
+    },
+    {
       "id": "bioparadis-film-1091",
       "source": "Bíó Paradís",
       "title": "Tales of Oblivion (CONTOS DO ESQUECIMENTO)",
       "subtitle": null,
       "start": "2027-01-01T17:00:00+00:00",
-      "more_dates": 1,
+      "more_dates": 2,
       "venue": "Bíó Paradís",
       "price_from": null,
       "currency": "ISK",
@@ -1907,10 +1846,11 @@
       "region": "Reykjavík area",
       "image": "https://web.iceland.mycloudcinema.com/media/posters/1091/1080/dcab2f4e-18e2-4197-a9db-fa363c13f4d5.jpg",
       "url": "https://bioparadis.is/mynd/1091_tales-of-oblivion-contos-do-esquecimento-/",
-      "last_date": "2027-01-02",
+      "last_date": "2027-01-03",
       "dates": [
         "2027-01-01T17:00:00+00:00",
-        "2027-01-02T12:00:00+00:00"
+        "2027-01-02T12:00:00+00:00",
+        "2027-01-03T14:00:00+00:00"
       ],
       "about": "Fornleifafundir í Lagos í Suður-Portúgal leiða í ljós löngu gleymdan kafla í sögu landsins og varpa ljósi á þátt Portúgala í þrælaverslun yfir Atlantshafið. Í Tales of Oblivion (Contos do Esquecimento) er skyggnst inn í fortíð sem margir kjósa að gleyma en brýnt er að horfast í augu við. Áleitin heimildarmynd um…"
     },
@@ -1920,7 +1860,7 @@
       "title": "Violetta Villas",
       "subtitle": null,
       "start": "2027-01-01T18:30:00+00:00",
-      "more_dates": 1,
+      "more_dates": 2,
       "venue": "Bíó Paradís",
       "price_from": null,
       "currency": "ISK",
@@ -1928,10 +1868,11 @@
       "region": "Reykjavík area",
       "image": "https://web.iceland.mycloudcinema.com/media/posters/1095/1080/393233ed-7a0d-45d1-b00a-7668dc49d901.jpg",
       "url": "https://bioparadis.is/mynd/1095_violetta-villas/",
-      "last_date": "2027-01-02",
+      "last_date": "2027-01-03",
       "dates": [
         "2027-01-01T18:30:00+00:00",
-        "2027-01-02T15:20:00+00:00"
+        "2027-01-02T15:20:00+00:00",
+        "2027-01-03T15:20:00+00:00"
       ],
       "about": "„Violetta Villas” — pierwszej polskiej filmowej opowieści o jednej z najbardziej niezwykłych i niepokornych artystek w historii polskiej muzyki. W tytułowej roli Sandra Drzymalska — aktorka okrzyknięta objawieniem, laureatka Paszportu „Polityki” oraz nagrody dla najlepszej aktorki na Festiwalu Polskich Filmów…"
     },
@@ -2136,6 +2077,22 @@
       "about": "Welcome to a guided tour of the School of Photography's 2026 graduation exhibition. Graduating students Telma and Kristín will guide guests through the exhibition this time. An exhibition with the graduation works of the nine students who have completed their diploma Creative Photography from the School of Photography…"
     },
     {
+      "id": "bioparadis-film-977",
+      "source": "Bíó Paradís",
+      "title": "Fuglar (og menn)",
+      "subtitle": null,
+      "start": "2027-01-03T14:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/977/1080/4d9d5d26-f26d-4713-9fdc-50692f2d2d95.png",
+      "url": "https://bioparadis.is/mynd/977_fuglar-og-menn-/",
+      "about": "Í Loðmundarfirði er sérstætt bæjarfélag í umsjá hjónanna Ólafs og Jóhönnu. Bæjarbúar eru æðarfuglar sem leggja í langt ferðalag til þess eins að ala upp afkvæmi sín í þessari öruggu náttúruparadís. Það skiptast á skin og skúrir í lífi fuglanna en samlífið með hjónunum er einstakt fyrir alla aðila. English Understated…"
+    },
+    {
       "id": "tix-22758",
       "about": "At the concert, grants will be awarded to young musicians. The purpose of the Icelandic Rotary Music Fund is to recognise outstanding young musicians by providing financial support for further studies. The grant recipients will perform at the concert, alongside two former recipients: soprano Bryndís Guðjónsdóttir and…",
       "source": "Tix.is",
@@ -2199,6 +2156,22 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_21716.jpg?cacheKey=1798461236",
       "url": "https://tix.is/en/event/21716/hetjur-hafsins"
+    },
+    {
+      "id": "bioparadis-film-1013",
+      "source": "Bíó Paradís",
+      "title": "Harakiri",
+      "subtitle": null,
+      "start": "2027-01-03T21:00:00+00:00",
+      "more_dates": 0,
+      "venue": "Bíó Paradís",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://web.iceland.mycloudcinema.com/media/posters/1013/1080/67de2b8a-2363-43d2-8eb3-947228c4d727.jpeg",
+      "url": "https://bioparadis.is/mynd/1013_harakiri/",
+      "about": "Heiður er frábær. Þangað til hann drepur þig. Svartir Sunnudagar hefja árið á HARAKIRI Myndin fjallar um uppgjör við hræsni, vald og blinda undirgefni - hér er um að ræða eitt magnaðasta meistaraverk japanskrar kvikmyndasögu. Gleðilegt nýtt ár! English Honor. Loyalty. Tradition. All beautiful words until someone…"
     },
     {
       "id": "bioparadis-svartir-sunnudagar-202701032100",
@@ -3209,11 +3182,13 @@
       "source": "Tix.is",
       "title": "Ekki hugmynd",
       "start": "2027-01-08T20:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2027-01-14",
+      "more_dates": 3,
+      "last_date": "2027-03-21",
       "dates": [
         "2027-01-08T20:00:00+00:00",
-        "2027-01-14T20:00:00+00:00"
+        "2027-01-14T20:00:00+00:00",
+        "2027-03-20T20:00:00+00:00",
+        "2027-03-21T20:00:00+00:00"
       ],
       "tickets": {
         "2027-01-08T20:00": "few"
@@ -3223,7 +3198,7 @@
       "currency": "ISK",
       "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19975.jpg?cacheKey=1797588510",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19975.jpg?cacheKey=1798486558",
       "url": "https://tix.is/en/event/19975/ekki-hugmynd"
     },
     {
@@ -3605,42 +3580,6 @@
       "url": "https://tix.is/en/event/22719/klassiskt-nytt-ar-fra-beethoven-til-gershwins"
     },
     {
-      "id": "tix-22536",
-      "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR! Óður til söngleiksins snýr aftur! Eftir ógleymanlega söngleikjatónleika Fuglabjargs síðastliðið sumar er komið að endurteknum leik! Þann 9. janúar gefst þér tækifæri til að upplifa Óður til söngleiksins á ný (nú, eða þá í fyrsta sinn ef þú misstir af þeim!) Ekki láta þig vanta!…",
-      "source": "Tix.is",
-      "title": "Óður til söngleiksins",
-      "start": "2027-01-09T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Salurinn",
-      "price_from": 5900,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22536.jpg?cacheKey=1792146291",
-      "url": "https://tix.is/en/event/22536/odur-til-songleiksins"
-    },
-    {
-      "id": "tix-22496",
-      "about": "Má bjóða þér að vera með? Passamyndir eru staðlaðar ljósmyndir af manneskjum. Fólk snýr beint fram, er svipbrigðalaust, starir í myndavélina og bæði eyrun eru sjáanleg. Það má ekki brosa með tönnunum. Passamynd er sviðsverk sem fjallar um það sem gerist þegar ópersónulegasta ljósmynd sem til er verður persónuleg. Í…",
-      "source": "Tix.is",
-      "title": "Passamynd",
-      "start": "2027-01-09T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 4900,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22496.jpg?cacheKey=1796908041",
-      "url": "https://tix.is/en/event/22496/passamynd"
-    },
-    {
       "id": "tix-15786",
       "about": "Óbærilegur léttleiki knattspyrnunnar Þorleifur Aron, kallaður Doddi, fráskilinn karlmaður á fimmtugsaldri og Óli Gunnar, yngri bróðir hans hittast til að horfa á alla leiki Manchester United saman í sófanum. Leikir enska liðsins eru fastinn sem gefur lífi þeirra lit en einnig sá tími sem þeir geta eytt saman og fengið…",
       "source": "Tix.is",
@@ -3667,6 +3606,42 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_15786.jpg?cacheKey=1797967643",
       "url": "https://tix.is/en/event/15786/obaerilegur-lettleiki-knattspyrnunnar"
+    },
+    {
+      "id": "tix-22496",
+      "about": "Má bjóða þér að vera með? Passamyndir eru staðlaðar ljósmyndir af manneskjum. Fólk snýr beint fram, er svipbrigðalaust, starir í myndavélina og bæði eyrun eru sjáanleg. Það má ekki brosa með tönnunum. Passamynd er sviðsverk sem fjallar um það sem gerist þegar ópersónulegasta ljósmynd sem til er verður persónuleg. Í…",
+      "source": "Tix.is",
+      "title": "Passamynd",
+      "start": "2027-01-09T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 4900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22496.jpg?cacheKey=1796908041",
+      "url": "https://tix.is/en/event/22496/passamynd"
+    },
+    {
+      "id": "tix-22536",
+      "about": "SAMI STAÐUR, SAMA SJÓV, SÖMU STJÖRNUR! Óður til söngleiksins snýr aftur! Eftir ógleymanlega söngleikjatónleika Fuglabjargs síðastliðið sumar er komið að endurteknum leik! Þann 9. janúar gefst þér tækifæri til að upplifa Óður til söngleiksins á ný (nú, eða þá í fyrsta sinn ef þú misstir af þeim!) Ekki láta þig vanta!…",
+      "source": "Tix.is",
+      "title": "Óður til söngleiksins",
+      "start": "2027-01-09T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Salurinn",
+      "price_from": 5900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22536.jpg?cacheKey=1792146291",
+      "url": "https://tix.is/en/event/22536/odur-til-songleiksins"
     },
     {
       "id": "akureyri-ljotu-halfvitarnir-34",
@@ -4112,24 +4087,6 @@
       "url": "https://tix.is/en/event/21597/djoflar"
     },
     {
-      "id": "tix-19881",
-      "about": "La bohème Frumsýnt: 6. des Litla svið La bohème eftir Puccini er ein dáðasta ópera allra tíma. Áhorfendur fylgja sex ungum listamönnum meðan heit ástríða þeirra fyrir lífinu lætur undan köldum raunveruleikanum. Það er aldrei til eldiviður í kamínuna og það snjóar inn um gat í loftinu. Rík af orðaforða, fátæk af öðrum…",
-      "source": "Tix.is",
-      "title": "La bohème",
-      "start": "2027-01-10T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Reykjavík City Theatre",
-      "price_from": 8900,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19881.jpg?cacheKey=1797588509",
-      "url": "https://tix.is/en/event/19881/la-boheme"
-    },
-    {
       "id": "tix-22305",
       "about": "“Einu sinni var ég barnabarn ömmu minnar. En svo var ég skyndilega eitthvað allt annað.” Púðlusafnið er nýtt sviðsverk innblásið af bókinni Night Bitch eftir Rachel Yoder og óvenjulegum arfi sem féll höfundi í skaut; safni af mörg hundruð postulíns púðlustyttum ömmu hennar. Safnið hefur legið ósnert í kössum en verður…",
       "source": "Tix.is",
@@ -4146,6 +4103,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22305.jpg?cacheKey=1795625393",
       "url": "https://tix.is/en/event/22305/pudlusafnid"
+    },
+    {
+      "id": "tix-19881",
+      "about": "La bohème Frumsýnt: 6. des Litla svið La bohème eftir Puccini er ein dáðasta ópera allra tíma. Áhorfendur fylgja sex ungum listamönnum meðan heit ástríða þeirra fyrir lífinu lætur undan köldum raunveruleikanum. Það er aldrei til eldiviður í kamínuna og það snjóar inn um gat í loftinu. Rík af orðaforða, fátæk af öðrum…",
+      "source": "Tix.is",
+      "title": "La bohème",
+      "start": "2027-01-10T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Reykjavík City Theatre",
+      "price_from": 8900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_19881.jpg?cacheKey=1797588509",
+      "url": "https://tix.is/en/event/19881/la-boheme"
     },
     {
       "id": "moya-mulathing-vidgerdakaffi-a-bokasafni-mulathings-egilsstodum-1",
@@ -4396,6 +4371,28 @@
       "url": "https://tix.is/en/event/22791/afmaelistonleikar-klassik-i-salnum"
     },
     {
+      "id": "tix-22129",
+      "about": "Gunnella myndi lýsa sjálfri sér sem hjartahlýrri, sjálfstæðri, duglegri og fyndinni konu. Hún hefur hins vegar ekki hugmynd um hvernig aðrir myndu lýsa henni. Hún er að læra að prjóna við matarborðið þegar gestur bankar upp á sem gæti breytt lífi hennar. Leikhópurinn HundraðP kynnir tragikómedíu sem ætti að fá hvern…",
+      "source": "Tix.is",
+      "title": "Gunnella",
+      "start": "2027-01-13T20:00:00+00:00",
+      "more_dates": 2,
+      "last_date": "2027-02-06",
+      "dates": [
+        "2027-01-13T20:00:00+00:00",
+        "2027-01-24T20:00:00+00:00",
+        "2027-02-06T20:00:00+00:00"
+      ],
+      "tickets": null,
+      "venue": "Tjarnarbíó",
+      "price_from": 6900,
+      "currency": "ISK",
+      "category": "Arts & Theatre",
+      "region": "Reykjavík area",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22129.jpg?cacheKey=1795100608",
+      "url": "https://tix.is/en/event/22129/gunnella"
+    },
+    {
       "id": "tix-3075",
       "about": "Spuni á miðvikudagskvöldum! Improv Ísland hefur kitlað hláturtaugar áhorfenda í Þjóðleikhúskjallaranum frá árinu 2016 og fjöldi gesta kemur aftur og aftur, enda eru engar tvær sýningar eins. Hver sýning er frumsýning og lokasýning á brakandi fersku gríni sem verður til á staðnum. Spunaleikarar skiptast á að sýna ólík…",
       "source": "Tix.is",
@@ -4421,28 +4418,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_3075.jpg?cacheKey=1797258560",
       "url": "https://tix.is/en/event/3075/improv-island"
-    },
-    {
-      "id": "tix-22129",
-      "about": "Gunnella myndi lýsa sjálfri sér sem hjartahlýrri, sjálfstæðri, duglegri og fyndinni konu. Hún hefur hins vegar ekki hugmynd um hvernig aðrir myndu lýsa henni. Hún er að læra að prjóna við matarborðið þegar gestur bankar upp á sem gæti breytt lífi hennar. Leikhópurinn HundraðP kynnir tragikómedíu sem ætti að fá hvern…",
-      "source": "Tix.is",
-      "title": "Gunnella",
-      "start": "2027-01-13T20:00:00+00:00",
-      "more_dates": 2,
-      "last_date": "2027-02-06",
-      "dates": [
-        "2027-01-13T20:00:00+00:00",
-        "2027-01-24T20:00:00+00:00",
-        "2027-02-06T20:00:00+00:00"
-      ],
-      "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 6900,
-      "currency": "ISK",
-      "category": "Arts & Theatre",
-      "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22129.jpg?cacheKey=1795100608",
-      "url": "https://tix.is/en/event/22129/gunnella"
     },
     {
       "id": "tix-22753",
@@ -4936,22 +4911,25 @@
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153534"
     },
     {
-      "id": "tix-22410",
-      "about": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español (*Uppistandssýning á spænsku) Por primera vez, España y México se unen en un mismo escenario en Islandia. Chadmax y Adrián Lima, dos artistas con años de trayectoria internacional, comparten tarima en una noche pensada para hacerte…",
+      "id": "tix-22143",
+      "about": "Hvað gerist þegar aldagamlar rímur mæta popptónlist? Í FÓLK sameinar Milkywhale kraft kórsöngs, raftónlistar og dans í sviðsupplifun þar sem íslenskur kvæðaarfur fær nýtt líf. Gamlar vísur umbreytast í takta, söng og hreyfingu og fortíðin mætir nútímanum í sameiginlegri hátíð um fólk, röddina og samfélagið.…",
       "source": "Tix.is",
-      "title": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español",
+      "title": "Fólk",
       "start": "2027-01-15T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
+      "more_dates": 1,
+      "last_date": "2027-01-16",
+      "dates": [
+        "2027-01-15T20:00:00+00:00",
+        "2027-01-16T20:00:00+00:00"
+      ],
       "tickets": null,
-      "venue": "Exit Nightclub",
-      "price_from": 6000,
+      "venue": "Tjarnarbíó",
+      "price_from": 6900,
       "currency": "ISK",
-      "category": "Comedy",
+      "category": "Arts & Theatre",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22410.jpg?cacheKey=1794841690",
-      "url": "https://tix.is/en/event/22410/mexiko-og-spann-a-islandi-chadmax-adrian-lima-grin-og-tofrasyning-a-spaensku"
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1797242712",
+      "url": "https://tix.is/en/event/22143/folk"
     },
     {
       "id": "tix-21607",
@@ -4976,7 +4954,7 @@
       ],
       "tickets": {
         "2027-01-15T20:00": "sold",
-        "2027-01-23T20:00": "sold",
+        "2027-01-23T20:00": "few",
         "2027-01-29T20:00": "sold",
         "2027-02-05T20:00": "few",
         "2027-02-14T20:00": "few",
@@ -4993,25 +4971,22 @@
       "url": "https://tix.is/en/event/21607/lifsorka-bergur-ebbi-uppistand"
     },
     {
-      "id": "tix-22143",
-      "about": "Hvað gerist þegar aldagamlar rímur mæta popptónlist? Í FÓLK sameinar Milkywhale kraft kórsöngs, raftónlistar og dans í sviðsupplifun þar sem íslenskur kvæðaarfur fær nýtt líf. Gamlar vísur umbreytast í takta, söng og hreyfingu og fortíðin mætir nútímanum í sameiginlegri hátíð um fólk, röddina og samfélagið.…",
+      "id": "tix-22410",
+      "about": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español (*Uppistandssýning á spænsku) Por primera vez, España y México se unen en un mismo escenario en Islandia. Chadmax y Adrián Lima, dos artistas con años de trayectoria internacional, comparten tarima en una noche pensada para hacerte…",
       "source": "Tix.is",
-      "title": "Fólk",
+      "title": "México y España en Islandia: Chadmax & Adrián Lima — Show de Comedia y Magia en Español",
       "start": "2027-01-15T20:00:00+00:00",
-      "more_dates": 1,
-      "last_date": "2027-01-16",
-      "dates": [
-        "2027-01-15T20:00:00+00:00",
-        "2027-01-16T20:00:00+00:00"
-      ],
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
       "tickets": null,
-      "venue": "Tjarnarbíó",
-      "price_from": 6900,
+      "venue": "Exit Nightclub",
+      "price_from": 6000,
       "currency": "ISK",
-      "category": "Festivals",
+      "category": "Comedy",
       "region": "Reykjavík area",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22143.jpg?cacheKey=1797242712",
-      "url": "https://tix.is/en/event/22143/folk"
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22410.jpg?cacheKey=1794841690",
+      "url": "https://tix.is/en/event/22410/mexiko-og-spann-a-islandi-chadmax-adrian-lima-grin-og-tofrasyning-a-spaensku"
     },
     {
       "id": "tix-22463",
@@ -5941,6 +5916,38 @@
       "region": "North",
       "national": false,
       "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=191&season_id=132571&game_id=6154015"
+    },
+    {
+      "id": "kki-6153536",
+      "source": "KKÍ",
+      "title": "Valur – Njarðvík",
+      "subtitle": "Bónus deild karla",
+      "start": "2027-01-21T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "N1-höllin á Hlíðarenda",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Basketball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153536"
+    },
+    {
+      "id": "kki-6153540",
+      "source": "KKÍ",
+      "title": "ÍR – Höttur",
+      "subtitle": "Bónus deild karla",
+      "start": "2027-01-21T19:30:00+00:00",
+      "more_dates": 0,
+      "venue": "Skógarsel",
+      "price_from": null,
+      "currency": "ISK",
+      "category": "Basketball",
+      "sport": true,
+      "region": "Reykjavík area",
+      "national": false,
+      "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153540"
     },
     {
       "id": "tix-22563",
@@ -9055,6 +9062,24 @@
       "url": "https://www.hsi.is/match/111535"
     },
     {
+      "id": "tix-22626",
+      "about": "1991 - árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að…",
+      "source": "Tix.is",
+      "title": "1991",
+      "start": "2027-02-12T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 8990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22626.jpg?cacheKey=1794489752",
+      "url": "https://tix.is/en/event/22626/1991"
+    },
+    {
       "id": "tix-22217",
       "about": "Step into a buzzing Nashville honky-tonk for a celebration of country music, past and present. One of Europe’s most successful country music shows, A Country Night in Nashville returns to Harpa following sold-out concerts in 2025, performances in Germany, at London’s Royal Albert Hall and a record-breaking UK tour.…",
       "source": "Tix.is",
@@ -9092,24 +9117,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22180.jpg?cacheKey=1792768438",
       "url": "https://tix.is/en/event/22180/eldklarar-og-eftirsottar"
-    },
-    {
-      "id": "tix-22626",
-      "about": "1991 - árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að…",
-      "source": "Tix.is",
-      "title": "1991",
-      "start": "2027-02-12T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Menningarfélag Akureyrar",
-      "price_from": 8990,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22626.jpg?cacheKey=1794489752",
-      "url": "https://tix.is/en/event/22626/1991"
     },
     {
       "id": "tix-22720",
@@ -9431,24 +9438,6 @@
       "url": "https://tix.is/en/event/22393/hljomsveitin-move-oskar-gudjonsson"
     },
     {
-      "id": "tix-22725",
-      "about": "OASIS heiðurstónleikar X977 kynnir: OASIS Heiðurstónleikar á Sviðinu 13. febrúar 2027. Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir. Breska hljómsveitin OASIS fagnaði 35 ára starfsafmæli…",
-      "source": "Tix.is",
-      "title": "OASIS heiðurstónleikar",
-      "start": "2027-02-13T21:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Sviðið, Selfossi",
-      "price_from": 6900,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "South",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22725.jpg?cacheKey=1796043364",
-      "url": "https://tix.is/en/event/22725/oasis-heidurstonleikar"
-    },
-    {
       "id": "tix-22604",
       "about": "1991 árið sem breytti tónlistarsögunni. Eftir tvenna uppselda tónleika síðasta haust endurtökum við leikinn, síðast komust færri að en vildu. Þetta verður sannkallað partý. Á aðeins 3ja mánaða tímabili árið 1991 komu út nokkrar af áhrifamestu rokkplötum sögunnar með nokkrum af áhrifamestu böndunum. Nægir þar að nefna…",
       "source": "Tix.is",
@@ -9465,6 +9454,24 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22604.jpg?cacheKey=1793356655",
       "url": "https://tix.is/en/event/22604/1991"
+    },
+    {
+      "id": "tix-22725",
+      "about": "OASIS heiðurstónleikar X977 kynnir: OASIS Heiðurstónleikar á Sviðinu 13. febrúar 2027. Vegna gríðarlegrar eftirspurnar munu OASIS heiðurstónleikar, sem haldnir voru fyrir fullu húsi öskursyngjandi gesta á Akureyri og í Reykjavík í nóvember 2026, verða endurteknir. Breska hljómsveitin OASIS fagnaði 35 ára starfsafmæli…",
+      "source": "Tix.is",
+      "title": "OASIS heiðurstónleikar",
+      "start": "2027-02-13T21:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Sviðið, Selfossi",
+      "price_from": 6900,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "South",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22725.jpg?cacheKey=1796043364",
+      "url": "https://tix.is/en/event/22725/oasis-heidurstonleikar"
     },
     {
       "id": "gamlabio-ostr-dj-haem-2027",
@@ -12213,19 +12220,22 @@
       "url": "https://menning.kopavogur.is/event/sogufelag-kopavogs-myndaspjall-5/"
     },
     {
-      "id": "harpa-22601",
-      "source": "Harpa",
+      "id": "tix-22601",
+      "about": "The musical styles of 17th-century France and Italy were markedly different, yet Italian influences are unmistakably present throughout the history of French music. Jean-Baptiste Lully, court composer to the Sun King, was himself born in Italy, while the Parisian Élisabeth Jacquet de La Guerre was among the first…",
+      "source": "Tix.is",
       "title": "Reykjavík Early Music: Courtly Dances and the Trumpet's Lofty Sound",
       "start": "2027-03-24T19:00:00+00:00",
       "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
       "venue": "Harpa",
-      "price_from": null,
+      "price_from": 5900,
       "currency": "ISK",
-      "category": "Music & Arts",
+      "category": "Music",
       "region": "Reykjavík area",
-      "image": "https://cdn.sanity.io/images/ieq3wokz/production/56a105ac1ff14056c7d7396e929f85a92a15808b-1920x1080.png?w=1200&q=80&fm=jpg&fit=max",
-      "url": "https://www.harpa.is/en/events/22601",
-      "about": "The musical styles of 17th-century France and Italy were markedly different, yet Italian influences are unmistakably present throughout the history of French music. Jean-Baptiste Lully, court composer to the Sun King, was himself born in Italy, while the Parisian Élisabeth Jacquet de La Guerre was among the first…"
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22601.jpg?cacheKey=1797430837",
+      "url": "https://tix.is/en/event/22601/reykjavik-early-music-festival-hirddansar-og-ludrathytur"
     },
     {
       "id": "hsi-111562",
@@ -12633,6 +12643,24 @@
       "url": "https://menning.kopavogur.is/event/lesid-fyrir-hunda-41/"
     },
     {
+      "id": "tix-22660",
+      "about": "Á Móti Sól fagnar 30 ára ferli með stórtónleikum í Hofi. Ein vinsælasta og langlífasta hljómsveit landsins, Á Móti Sól, á 30 ára starfsafmæli – og það verður fagnað með stórkostlegri skemmtun. Frá fyrstu skrefum hefur Á Móti Sól verið órjúfanlegur hluti af íslenskri tónlistarsögu. Lög eins og \"Flottur\", \"Spenntur\"…",
+      "source": "Tix.is",
+      "title": "Á Móti Sól 30 ára",
+      "start": "2027-04-03T20:00:00+00:00",
+      "more_dates": 0,
+      "last_date": null,
+      "dates": null,
+      "tickets": null,
+      "venue": "Menningarfélag Akureyrar",
+      "price_from": 9990,
+      "currency": "ISK",
+      "category": "Music",
+      "region": "North",
+      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22660.jpg?cacheKey=1794571718",
+      "url": "https://tix.is/en/event/22660/a-moti-sol-30-ara"
+    },
+    {
       "id": "tix-22357",
       "about": "Sýning fyrir allan aldur þar sem gaumur er gefinn að þeim sem takast á við ótta, blóð, svita og tár. Höfundurinn veitir áhorfendum sjaldgæfa innsýn á bak við tjöld sirkussins. Rýnt er í mannlegu hlið sirkuslistafólksins og hætturnar sem því fylgir að stunda slíkt listform - þar sem hin minnstu mistök geta reynst afar…",
       "source": "Tix.is",
@@ -12652,24 +12680,6 @@
       "region": "Reykjavík area",
       "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22357.jpg?cacheKey=1791472023",
       "url": "https://tix.is/en/event/22357/baksvid"
-    },
-    {
-      "id": "tix-22660",
-      "about": "Á Móti Sól fagnar 30 ára ferli með stórtónleikum í Hofi. Ein vinsælasta og langlífasta hljómsveit landsins, Á Móti Sól, á 30 ára starfsafmæli – og það verður fagnað með stórkostlegri skemmtun. Frá fyrstu skrefum hefur Á Móti Sól verið órjúfanlegur hluti af íslenskri tónlistarsögu. Lög eins og \"Flottur\", \"Spenntur\"…",
-      "source": "Tix.is",
-      "title": "Á Móti Sól 30 ára",
-      "start": "2027-04-03T20:00:00+00:00",
-      "more_dates": 0,
-      "last_date": null,
-      "dates": null,
-      "tickets": null,
-      "venue": "Menningarfélag Akureyrar",
-      "price_from": 9990,
-      "currency": "ISK",
-      "category": "Music",
-      "region": "North",
-      "image": "https://cdn.tixly.com/is/tix/EventImages/Event_22660.jpg?cacheKey=1794571718",
-      "url": "https://tix.is/en/event/22660/a-moti-sol-30-ara"
     },
     {
       "id": "akureyri-tokum-skrefid-9-202512071002-202704041000",

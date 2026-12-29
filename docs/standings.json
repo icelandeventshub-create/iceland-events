@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:38:18.313176+00:00",
+ "generated_at": "2026-12-29T08:25:38.369308+00:00",
  "sports": {
   "Football": [
    {
@@ -442,29 +442,29 @@
     "rows": [
      {
       "team": "KR",
-      "played": 10,
-      "won": 10,
+      "played": 11,
+      "won": 11,
       "drawn": 0,
       "lost": 0,
-      "diff": 152,
-      "points": 20
+      "diff": 178,
+      "points": 22
      },
      {
       "team": "Álftanes",
-      "played": 10,
-      "won": 9,
+      "played": 11,
+      "won": 10,
       "drawn": 0,
       "lost": 1,
-      "diff": 156,
-      "points": 18
+      "diff": 157,
+      "points": 20
      },
      {
       "team": "Valur",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 0,
-      "lost": 3,
-      "diff": 30,
+      "lost": 4,
+      "diff": 4,
       "points": 14
      },
      {
@@ -478,11 +478,11 @@
      },
      {
       "team": "Stjarnan",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 0,
-      "lost": 4,
-      "diff": 46,
+      "lost": 5,
+      "diff": 45,
       "points": 12
      },
      {

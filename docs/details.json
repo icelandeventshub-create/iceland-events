@@ -1,9 +1,4 @@
 {
- "https://www.visitakureyri.is/en/whats-on/una-torfa-3": {
-  "about": "Una Torfa is heading north to Græni Hatturinn after the Christmas festivities",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793887556.jpg?v=1794141273",
-  "checked": "2026-11-08"
- },
  "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-147/": {
   "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
@@ -172,11 +167,6 @@
  "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/thorrablot-ibv": {
   "about": "Matur-Skemmtun-Fjöldasöngur-Tónleikar/Ball.",
   "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/thorrablot.jpg?v=1791403147",
-  "checked": "2026-11-25"
- },
- "https://www.harpa.is/en/events/22601": {
-  "about": "The musical styles of 17th-century France and Italy were markedly different, yet Italian influences are unmistakably present throughout the history of French music. Jean-Baptiste Lully, court composer to the Sun King, was himself born in Italy, while the Parisian Élisabeth Jacquet de La Guerre was among the first…",
-  "image": "https://cdn.sanity.io/images/ieq3wokz/production/56a105ac1ff14056c7d7396e929f85a92a15808b-1920x1080.png?w=1200&q=80&fm=jpg&fit=max",
   "checked": "2026-11-25"
  },
  "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29": {
@@ -389,11 +379,6 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/09/Event_22241-1010x630.webp",
   "checked": "2026-12-13"
  },
- "https://www.west.is/is/thjonusta/vidburdir/bordspiladagur-i-felagsmidstodinni-odal": {
-  "about": "SpilaDAGur í Félagsmiðstöðini Óðal, Mánudaginn 28. Desember. Byrjað verður klukkan 10:00 og meigum spila allan daginn ef við viljum. Frábær tími til að koma saman og spila eitthvað skemmtilegt!",
-  "image": "https://www.west.is/static/calendar/images/lg/submit_1797259529.jpg?v=1797288255",
-  "checked": "2026-12-14"
- },
  "https://www.mulathing.is/is/mannlif/vidburdir/vidgerdakaffi-a-bokasafni-mulathings-egilsstodum": {
   "about": "Á mánudögum í janúar verður Háskóli Íslands á Hallormsstað með viðveru á Bókasafni Múlaþings Egilsstöðum og leiðbeinir gestum safnsins í viðgerðum og notkun á nýju saumavélinni. Um er að ræða mánudagana 4., 11., 18. og 25. janúar frá klukkan 14 til 16. Verkefnið er samstarfsverkefni Háskóla Ísland...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/vidgerdakaffi1995.jpg?v=1797285284",
@@ -583,11 +568,6 @@
   "about": "Exercise, fresh air, and good company – everyone is welcome!",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797516357.png?v=1797673107",
   "checked": "2026-12-19"
- },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaspilavist-neista-1": {
-  "about": "Jólaspilavist Neista verður haldin í Höfðaborg, Hofsósi, mánudaginn 28. desember kl. 20. Okkar margrómaða kaffihlaðborð verður á sínum stað eftir spilin og pakkauppboðið skemmtilega. Aðgangseyrir kr. 3.000. Öll velkomin! P.s. Posi á staðnum.",
-  "image": "https://www.skagafjordur.is/static/sitemap/lg/62c2e92fd558f6642f704d26b9ebba76-skagafjordur.jpg?v=1797858840",
-  "checked": "2026-12-21"
  },
  "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-4": {
   "about": "Looking for your next great read?",

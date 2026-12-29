@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-28T19:38:18.579235+00:00",
- "count": 352,
+ "generated_at": "2026-12-29T08:25:38.668249+00:00",
+ "count": 354,
  "results": [
+  {
+   "id": "kki-6153523",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Álftanes",
+   "away": "Stjarnan",
+   "score_home": 90,
+   "score_away": 89,
+   "title": "Álftanes – Stjarnan",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-28T19:15:00+00:00",
+   "venue": "",
+   "region": "Reykjavík area",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153523"
+  },
+  {
+   "id": "kki-6153522",
+   "category": "Basketball",
+   "sport": true,
+   "home": "KR",
+   "away": "Valur",
+   "score_home": 98,
+   "score_away": 72,
+   "title": "KR – Valur",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-28T19:15:00+00:00",
+   "venue": "",
+   "region": "Reykjavík area",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153522"
+  },
   {
    "id": "kki-6154238",
    "category": "Basketball",
