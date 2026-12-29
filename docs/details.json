@@ -1,9 +1,4 @@
 {
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-garn-og-gaman-147/": {
-  "about": "Hannyrðaklúbburinn Garn og gaman hittist alla þriðjudaga á 2. hæð aðalsafns kl. 10. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2024/01/Prjonandi-hendur-med-raudar-neglur-1024x683.avif",
-  "checked": "2026-11-08"
- },
  "https://menning.kopavogur.is/event/hannyrdaklubburinn-kadlin-225/": {
   "about": "Hannyrðaklúbburinn Kaðlín hittist alla miðvikudaga á 2. hæð aðalsafns. Heitt á könnunni og öll velkomin!",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Kadlin_Sigga_2026-1024x683.avif",
@@ -359,11 +354,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
   "checked": "2026-12-08"
  },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/jolaball-i-hofdaborg-1": {
-  "about": "Hið árlega Jólaball í Höfðaborg á Hofsósi verður haldið þriðjudaginn 29. desember kl. 15:00.",
-  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796944043.jpg?v=1797023181",
-  "checked": "2026-12-11"
- },
  "https://grapevine.is/event/the-french-film-festival-2027/": {
   "about": "The French Film Festival returns to Bíó Paradís for its 27th edition! Discover the richness and diversity of French and French-language cinema through a selection of recent releases, comedies, dramas, animated films and iconic cinema classics. This year's festival will open and close with the two parts of Antonin…",
   "image": "https://grapevine.is/wp-content/uploads/2026/12/the-french-film-festival-2027-1-1200x630.webp",
@@ -634,11 +624,6 @@
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1089/1024/99e194cc-3977-480a-b32d-fb124ae77ab1.jpg",
   "checked": "2026-12-23"
  },
- "https://bioparadis.is/mynd/946_biturleg-j-l-amarga-navidad-/": {
-  "about": "Kvikmyndaleikstjóri fær kvíðakast, pakkar í tösku og flýr til Kanaríeyja - þar sem ný kvikmynd bíður að sjálfsögðu handan við hornið. Litrík, gáskafull og dásamlega sjálfsmeðvituð saga um sköpunarkraft, krísur og ruglið sem fylgir því að gera bíó. Almodóvar eins og við elskum hann! English Master filmmaker Pedro…",
-  "image": "https://web.iceland.mycloudcinema.com/media/stills/946/1024/c370df24-b9fa-4058-a345-fe1d91833e37.jpg",
-  "checked": "2026-12-23"
- },
  "https://bioparadis.is/mynd/902_fj-r-ur-fjord-/": {
   "about": "Nýjasta mynd Cristian Mungiu (4 mánuðir, 3 vikur og 2 dagar) með Renate Reinsve (The Worst Person in the World, Sentimental Value) og Sebastian Stan (The Apprentice, Captain America) í aðalhlutverkum. Rúmensk-norsk fjölskylda flytur til afskekkts þorps við norskan fjörð í leit að nýju upphafi. Þegar dóttir þeirra…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/902/1024/70de4531-f82c-4d59-85d2-6d100159949d.webp",
@@ -785,10 +770,6 @@
   "failed": true,
   "checked": "2026-12-23"
  },
- "https://checkout.tix.is/en/buyingflow/tickets/22359/123223/": {
-  "failed": true,
-  "checked": "2026-12-23"
- },
  "https://bioparadis.is/mynd/1059_a-girl-walks-home-alone-at-night/": {
   "about": "Dáleiðandi, svarthvít vampírurómantík úr smiðju Ana Lily Amirpour - blóðug ástarjátning til einmanaleikans, forboðinnar ástar og alls þess sem leynist í skjóli nætur. Við horfum á stúlkuna sem gengur ein heim að næturlagi saman á Svörtum Sunnudegi, 31. janúar kl 21:00! English In the Iranian ghost-town Bad City, a…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1059/1024/d8e37056-7639-4dc9-8f08-6617eadfdcd3.jpg",
@@ -902,11 +883,6 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/12/kh7h11Y05ye_1ic6_Untitleddesign-14-.webp",
   "checked": "2026-12-23"
  },
- "https://grapevine.is/event/organ-midi-aki-asgeirsson/": {
-  "about": "The latest on culture, music and life in Iceland from the country's biggest and most widely read English-language publication.",
-  "image": "https://grapevine.is/wp-content/uploads/2017/07/althjodleg-orgel-2017-1024x683.jpg",
-  "checked": "2026-12-23"
- },
  "https://www.reykjanesbaer.is/mannlif/vidburdir/ljos-og-aevintyri-a-threttandanum": {
   "about": "Álfar, púkar, Grýla, jólasveinar og alls kyns kynjaverur verða á kreiki þegar við kveðjum jólin saman á árlegri þrettándagleði Reykjanesbæjar miðvikudaginn 6. janúar. Börnin eru sérstaklega hvött til að mæta í luktarsmiðjuna, útbúa sínar eigin luktir og lýsa upp blysförina í fylgd álfakóngs og álfadrottningar.",
   "image": "https://www.reykjanesbaer.is/media/file/ljos-og-aevintyri-a-threttandanum.jpg",
@@ -950,5 +926,35 @@
   "about": "This summer, two exciting exhibitions are on view at Kjarvalsstaðir: Big little City – Reykjavík in View West Gallery, and Kjarval and the 20th Century. During the tours, visitors have the opportunity to pause, look closer, and gain deeper insight into selected works — brief, focused, and enriching.",
   "image": "https://grapevine.is/wp-content/uploads/2026/08/Gunnlaugur_Blond.4f8133d2.fill-1920x980-c100.format-jpeg_ioAohnE.webp",
   "checked": "2026-12-27"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/aramotabrenna-og-flugeldasyning": {
+  "about": "Kveðjum árið með áramótabrennu og glæsilegri flugeldasýningu á gamlársdag kl. 17:00.",
+  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/kristian-lovstad-xplrF8WMitE-unsplash.jpg?v=1798544791",
+  "checked": "2026-12-29"
+ },
+ "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/trollagledin": {
+  "about": "Tröllagleðin verður laugardaginn 9. janúar í íþróttamiðstöð Vestmannaeyja í umsjá fimleikafélagsins Ránar",
+  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/trolla.jpg?v=1798545516",
+  "checked": "2026-12-29"
+ },
+ "https://www.isafjardarbaer.is/is/vidburdir/januar-ritsmidja": {
+  "about": "The first writing workshop of 2027 invites everyone, who´s curious about journaling, to practice it together. Fun writing exercises, discussions and reflections - everyone is welcome to join. No registration and no fee - the event series are sponsored by Westfjords Development Fund. The workshop w...",
+  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1798378450.jpg?v=1798573447",
+  "checked": "2026-12-29"
+ },
+ "https://menning.kopavogur.is/event/bokmenntaklubburinn-hananu-78/": {
+  "about": "Bókmenntaklúbburinn Hananú! hittist í Huldustofu á 3. hæð aðalsafns.",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2023/01/bokahillur_bokmenntir.avif",
+  "checked": "2026-12-29"
+ },
+ "https://menning.kopavogur.is/event/skynjunarsogustund-14/": {
+  "about": "Opnar skynjunarsögustundir fara fram seinasta miðvikudag mánaðar kl. 16 í barnadeild aðalsafns.",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2025/08/Sogustund-Systa-731x1024.avif",
+  "checked": "2026-12-29"
+ },
+ "https://menning.kopavogur.is/event/sogufelag-kopavogs-myndaspjall-6/": {
+  "about": "Sögufélag Kópavogs stendur fyrir myndaspjalli sem eru viðburðir opnir almenningi þar sem tækifæri gefst til að skoða myndir í eigu sögufélagsins og taka þátt",
+  "image": "https://menning.kopavogur.is/wp-content/uploads/2025/01/ludrasveit.avif",
+  "checked": "2026-12-29"
  }
 }
