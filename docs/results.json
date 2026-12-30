@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-29T21:27:44.442112+00:00",
- "count": 354,
+ "generated_at": "2026-12-30T08:01:59.646977+00:00",
+ "count": 356,
  "results": [
+  {
+   "id": "kki-6153521",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Tindastóll",
+   "away": "Grindavík",
+   "score_home": 105,
+   "score_away": 97,
+   "title": "Tindastóll – Grindavík",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-29T19:15:00+00:00",
+   "venue": "",
+   "region": "North",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153521"
+  },
+  {
+   "id": "kki-6153519",
+   "category": "Basketball",
+   "sport": true,
+   "home": "ÍR",
+   "away": "Ármann",
+   "score_home": 93,
+   "score_away": 79,
+   "title": "ÍR – Ármann",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-29T19:15:00+00:00",
+   "venue": "",
+   "region": "Reykjavík area",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153519"
+  },
   {
    "id": "kki-6153523",
    "category": "Basketball",

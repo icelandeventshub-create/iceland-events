@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:27:44.178523+00:00",
+ "generated_at": "2026-12-30T08:01:59.367092+00:00",
  "sports": {
   "Football": [
    {
@@ -469,11 +469,11 @@
      },
      {
       "team": "Grindavík",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 0,
-      "lost": 3,
-      "diff": 22,
+      "lost": 4,
+      "diff": 14,
       "points": 14
      },
      {
@@ -496,12 +496,12 @@
      },
      {
       "team": "Tindastóll",
-      "played": 10,
-      "won": 5,
+      "played": 11,
+      "won": 6,
       "drawn": 0,
       "lost": 5,
-      "diff": 7,
-      "points": 10
+      "diff": 15,
+      "points": 12
      },
      {
       "team": "Höttur",
@@ -523,20 +523,20 @@
      },
      {
       "team": "ÍR",
-      "played": 10,
-      "won": 1,
+      "played": 11,
+      "won": 2,
       "drawn": 0,
       "lost": 9,
-      "diff": -96,
-      "points": 2
+      "diff": -82,
+      "points": 4
      },
      {
       "team": "Ármann",
-      "played": 10,
+      "played": 11,
       "won": 1,
       "drawn": 0,
-      "lost": 9,
-      "diff": -146,
+      "lost": 10,
+      "diff": -160,
       "points": 2
      },
      {
