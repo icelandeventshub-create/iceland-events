@@ -1,9 +1,4 @@
 {
- "https://menning.kopavogur.is/event/hannyrdaklubburinn-kadlin-225/": {
-  "about": "Hannyrðaklúbburinn Kaðlín hittist alla miðvikudaga á 2. hæð aðalsafns. Heitt á könnunni og öll velkomin!",
-  "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Kadlin_Sigga_2026-1024x683.avif",
-  "checked": "2026-11-08"
- },
  "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina": {
   "about": "Ljósmyndasýning Það er áralöng hefð hjá okkur ÁLFkonum að setja upp nýja ljósmyndasýningu í Lystigarðinum í sumarbyrjun. Fyrir hverja sýningu höfum við ákveðið þema til að vinna eftir. Að þessu sinni var ákveðið að helga sýninguna 100 ára afmæli Ljósmyndarafélags Íslands sem er á þessu ári. Stofnfundurinn var haldinn…",
   "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1782383374.jpg?v=1794137081",
@@ -951,5 +946,19 @@
   "about": "Sögufélag Kópavogs stendur fyrir myndaspjalli sem eru viðburðir opnir almenningi þar sem tækifæri gefst til að skoða myndir í eigu sögufélagsins og taka þátt",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2025/01/ludrasveit.avif",
   "checked": "2026-12-29"
+ },
+ "https://hafnarfjordur.is/vidburdur/tunga-og-tengsl-raddir-ungmenna/": {
+  "about": "",
+  "image": "https://hafnarfjordur.is/wp-content/uploads/2026/12/Eird-litil.jpg",
+  "checked": "2026-12-30"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/21657/116619/": {
+  "failed": true,
+  "checked": "2026-12-30"
+ },
+ "https://www.visitakureyri.is/en/whats-on/mak-gaedablod-1": {
+  "about": "“I want tourists to see me and ask: ‘Where is Hallgrímskirkja?’” In icelandic",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788955037.png?v=1798660287",
+  "checked": "2026-12-30"
  }
 }
