@@ -329,11 +329,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/06/Tibra-Franska-salonid-1920x1080-A-1024x576.avif",
   "checked": "2026-12-07"
  },
- "https://www.skagafjordur.is/is/vidburdadagatal/vidburdir/gamlarshlaup-2026": {
-  "about": "Hið árlega Gamlárshlaup á Sauðárkróki hefst við íþróttahúsið kl. 12:30 á Gamlársdag.",
-  "image": "https://www.skagafjordur.is/static/calendar/images/lg/submit_1796728937.png?v=1796749411",
-  "checked": "2026-12-08"
- },
  "https://menning.kopavogur.is/event/hinseginleikinn/": {
   "about": "Samtökin '78 bjóða upp á fræðsluerindi fyrir foreldra og aðra sem hafa áhuga á að fræðast um hinseginleikan, um hvað er að vera hinsegin og helstu hugtök og",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/hinseginleikinn.png",
@@ -438,11 +433,6 @@
   "about": "Á fundinum 1. apríl tökum við fyrir bókina Þar sem hafið glitrar eftir Louise Stömberg.",
   "image": "https://menning.kopavogur.is/wp-content/uploads/2026/12/Lesid-a-milli-linanna-4-1024x536.png",
   "checked": "2026-12-17"
- },
- "https://mos.is/mannlif/vidburdir/aramotabrenna/": {
-  "about": "neðan Holtahverfis við Leirvoginn 16:30:00 Á gamlárskvöld verður áramótabrenna haldin neðan Holtahverfis við Leirvoginn. Kveikt verður í brennunni kl…",
-  "image": "https://mos.is/wp-content/uploads/2025/12/416A2854-scaled.jpg",
-  "checked": "2026-12-18"
  },
  "https://www.gardabaer.is/vidburdir/tenorsongvarinn-gunnar-bjorn-jonsson-a-tonlistarnaeringu": {
   "about": "Tenórsöngvarinn Gunnar Björn Jónsson nærir gesti á fyrstu tónleikum ársins í Tónlistarskóla Garðabæjar.",
@@ -959,6 +949,15 @@
  "https://www.mulathing.is/is/mannlif/vidburdir/naoko-takahashi-in-the-middle-of-the-wind-1": {
   "about": "NaoKo TakaHashií miðjum vindinum Opnun: 3. desember kl. 17:00–20:00Gallerí Lokað, efri hæð, Gamla netagerðin, SeyðisfjörðurOpið kl. 10:00–16:00, þriðjudaga til sunnudaga Ímyndaðu þér sand sem berst með vindinum frá Afríku alla leið til Evrópu. Ímyndaðu þér landamæri þar sem engir veggir stöðva lof...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/in-the-middle-of-the-wind1972.jpg?v=1798704386",
+  "checked": "2026-12-31"
+ },
+ "https://idno.is/vidburdur/116381/aurelio-voltaire-a-i-no": {
+  "about": "Aurelio Voltaire kemur til Íslands í þriðja skiptið! Hann er kvikmyndagerðarmaður, rithöfundur, leikari, raddleikari, leikfangagerðarmaður og tónlistarmaðu",
+  "image": "https://cdn.tixly.com/is/tix/EventImages/Poster_21553.jpg",
+  "checked": "2026-12-31"
+ },
+ "https://checkout.tix.is/is/buyingflow/tickets/21704/116690/": {
+  "failed": true,
   "checked": "2026-12-31"
  }
 }
