@@ -26,51 +26,57 @@
 
   /* the city's own ten spots, from its bonfire map; big: the two large ones */
   var RVK = [["Geirsnef", "64.128858,-21.840193", 1, "Elliðavogur", "Elliðavogur"], ["Gufunes", "64.145109,-21.809803", 1, "Grafarvogur", "Grafarvogur"], ["Ægisíða", "64.141653,-21.966614", 0, "Vesturbær", "Vesturbær"], ["Skerjafjörður", "64.127497,-21.955833", 0, "near the airport, at 21:00", "við flugvöllinn, kl. 21:00"], ["Suðurhlíðar", "64.120407,-21.904474", 0, "below Fossvogur cemetery", "neðan við Fossvogskirkjugarð"], ["Laugarásvegur", "64.144408,-21.873423", 0, "Laugardalur", "Laugardalur"], ["Stekkjarbakki", "64.113918,-21.837909", 0, "Breiðholt", "Breiðholt"], ["Fylkisbrenna", "64.110752,-21.778309", 0, "by Rauðavatn", "við Rauðavatn"], ["Úlfarsfell", "64.137713,-21.749093", 0, "Úlfarsárdalur", "Úlfarsárdalur"], ["Kléberg", "64.236818,-21.828965", 0, "Kjalarnes", "Kjalarnes"]];
-  var NTH = "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026", ARB = "https://www.arborg.is/mannlif/vidburdir-og-frettir/hatidir/jol-i-arborg";
+  var NTH = "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026", SUNN = "https://www.sunnlenska.is/frettir/aramotabrennur-a-sudurlandi-3/", VIS = "https://www.visir.is/g/20262983567d/her-verda-aramotabrennur-a-gamlarsdag-2026", BB = "https://bb.is/2026/12/aramotabrennur-2026/", FEY = "https://www.feykir.is/is/frettir/aramotabrennur-og-flugeldasyningar-a-nordurlandi-vestra-2", FJB = "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd-2", BLA = "https://www.blaskogabyggd.is/is/moya/news/aramotabrennur-3";
   var TOWNS = [["20:30", "Akureyri", "south of the golf clubhouse at Jaðar, fireworks around 21:00 north of Pálmholt", "sunnan við golfskálann á Jaðri, flugeldasýning um kl. 21:00 norðan Pálmholts", "https://www.akureyri.is/aramotabrenna-og-flugeldasyning-a-gamlarskvold-1", "North"],
     ["17:00", "Húsavík", "at Skeiðavöllur, with fireworks", "við Skeiðavöll, með flugeldasýningu", NTH, "North"], ["20:30", "Kópasker", "by the landfill site, with fireworks", "við sorpurðunarsvæðið, með flugeldasýningu", NTH, "North"], ["21:00", "Raufarhöfn", "up on Höfði", "uppi á Höfða", NTH, "North"],
-    /* Árborg's programme for this year gives the times; the places are from last year */
-    ["17:00", "Selfoss", "last year it was by Gesthús", "í fyrra var hún við Gesthús", ARB, "South"], ["17:00", "Stokkseyri", "last year it was west of Kaðlastaðir", "í fyrra var hún vestan við Kaðlastaði", ARB, "South"], ["20:00", "Eyrarbakki", "last year it was west of Hafnarbrú", "í fyrra var hún vestan við Hafnarbrú", ARB, "South"],
+    ["17:00", "Selfoss", "by Gesthús, fireworks at 17:15", "við Gesthús, flugeldasýning kl. 17:15", SUNN, "South"], ["17:00", "Stokkseyri", "west of Arnarhólmi", "vestan við Arnarhólma", SUNN, "South"], ["20:00", "Eyrarbakki", "west of Hafnarbrú, north of the campsite", "vestan við Hafnarbrú, norðan við tjaldstæðið", SUNN, "South"],
     ["20:30", "Seltjarnarnes", "at Valhúsahæð, with live music and free cocoa at the church", "á Valhúsahæð, tónlist og frítt kakó í kirkjunni", "https://www.seltjarnarnes.is/is/mannlif-nattura/vidburdir/aramotabrenna-a-valhusahaed-kl-2031", "Reykjavík area"],
     ["16:30", "Vopnafjörður", "above Búðaröxl, fireworks at 17:00", "ofan við Búðaröxl, flugeldasýning kl. 17:00", "https://www.vopnafjardarhreppur.is/thjonusta/vidburdir/aramotabrenna", "East"],
     ["20:30", "Hveragerði", "at Breiðamörk above Grýluvöllur, with fireworks", "við Breiðumörk ofan Grýluvallar, með flugeldasýningu", "https://www.hveragerdi.is/is/mannlif/vidburdir/allir-vidburdir/aramotabrenna-og-flugeldasyning-1", "South"],
     ["16:30", "Mosfellsbær", "below Holtahverfi by Leirvogur", "neðan Holtahverfis við Leirvoginn", MOS, "Reykjavík area"], ["20:00", "Garður", "on the gravel pitch, then fireworks", "á malarvellinum og svo flugeldasýning", GARDUR, "Reykjanes"],
-    ["16:45", "Egilsstaðir", "at Egilsstaðanes, fireworks at 17:15", "á Egilsstaðanesi, flugeldasýning kl. 17:15", EAST, "East"], ["17:00", "Seyðisfjörður", "at Langitangi, with fireworks", "í Langatanga, með flugeldasýningu", EAST, "East"], ["17:00", "Djúpivogur", "at Hermannastekkar, fireworks at 17:15", "á Hermannastekkum, flugeldasýning kl. 17:15", EAST, "East"], ["20:30", "Borgarfjörður eystri", "by the north end of the airstrip", "við norðurenda flugbrautar", EAST, "East"]];
+    ["16:45", "Egilsstaðir", "at Egilsstaðanes, fireworks at 17:15", "á Egilsstaðanesi, flugeldasýning kl. 17:15", EAST, "East"], ["17:00", "Seyðisfjörður", "at Langitangi, with fireworks", "í Langatanga, með flugeldasýningu", EAST, "East"], ["17:00", "Djúpivogur", "at Hermannastekkar, fireworks at 17:15", "á Hermannastekkum, flugeldasýning kl. 17:15", EAST, "East"], ["20:30", "Borgarfjörður eystri", "by the north end of the airstrip", "við norðurenda flugbrautar", EAST, "East"],
+    ["20:30", "Álftanes", "", "", VIS, "Reykjavík area"],
+    ["21:00", "Garðabær", "at Sjávargrund", "við Sjávargrund", VIS, "Reykjavík area"],
+    ["20:00", "Vogar", "on the field below Skipholt, Vatnsleysuströnd", "á túninu fyrir neðan Skipholt á Vatnsleysuströnd", "https://www.vogar.is/is/stjornsysla/vogar/frettir/aramotabrenna-2027", "Reykjanes"],
+    ["20:30", "Bolungarvík", "by the end of the old airfield", "við enda gamla flugvallarins", BB, "West & Westfjords"],
+    ["18:00", "Snæfellsbær", "at Breiðin, with fireworks", "á Breiðinni, með flugeldasýningu", "https://www.snb.is/is/frettir/aramotabrenna-a-gamlarsdag-kl-1800", "West & Westfjords"],
+    ["20:30", "Reykhólar", "at the recycling area", "á endurvinnslusvæðinu", "https://www.reykholar.is/is/frettir/aramotabrenna-a-reykholum-2", "West & Westfjords"],
+    ["20:30", "Ísafjörður", "at Hauganes", "á Hauganesi", BB, "West & Westfjords"],
+    ["20:30", "Hnífsdalur", "at Árvellir", "á Árvöllum", BB, "West & Westfjords"],
+    ["20:30", "Flateyri", "by the small boat harbour", "við smábátahöfnina", BB, "West & Westfjords"],
+    ["20:30", "Suðureyri", "at Hlaðnes by the lagoon", "á Hlaðnesi fyrir innan lónið", BB, "West & Westfjords"],
+    ["20:30", "Þingeyri", "by the Viking area at Þingeyraroddi", "við víkingasvæðið á Þingeyrarodda", BB, "West & Westfjords"],
+    ["20:30", "Bíldudalur", "by Völuvöllur", "við Völuvöll", BB, "West & Westfjords"],
+    ["20:30", "Tálknafjörður", "at Naustatangi", "á Naustatanga", BB, "West & Westfjords"],
+    ["20:30", "Patreksfjörður", "at Geirseyrarmúli", "í Geirseyrarmúla", BB, "West & Westfjords"],
+    ["21:00", "Búðardalur", "by the shore below Búðarbraut, then fireworks", "á sjávarkambinum neðan við Búðarbraut, svo flugeldasýning", "https://dalir.is/frettir/aramotabrenna-og-flugeldasyning/", "West & Westfjords"],
+    ["17:00", "Hofsós", "by Móhóll, fireworks at 17:30", "við Móhól, flugeldasýning kl. 17:30", FEY, "North"],
+    ["20:30", "Hólar", "fireworks at 21:00", "flugeldasýning kl. 21:00", FEY, "North"],
+    ["20:30", "Sauðárkrókur", "opposite the Ársalir nursery, fireworks at 21:00", "til móts við leikskólann Ársali, flugeldasýning kl. 21:00", FEY, "North"],
+    ["20:30", "Blönduós", "at Miðholt, then fireworks", "í Miðholti, svo flugeldasýning", FEY, "North"],
+    ["20:00", "Ólafsfjörður", "at Ósbrekkusandur, fireworks at 20:30", "á Ósbrekkusandi, flugeldasýning kl. 20:30", VIS, "North"],
+    ["20:30", "Siglufjörður", "then fireworks", "svo flugeldasýning", VIS, "North"],
+    ["17:00", "Dalvík", "at Böggvisstaðasandur", "á Böggvisstaðasandi", VIS, "North"],
+    ["20:00", "Árskógsströnd", "at Birnunesborgir", "á Birnunesborgum", VIS, "North"],
+    ["17:00", "Reyðarfjörður", "at Hrúteyri", "á Hrúteyri", FJB, "East"],
+    ["17:00", "Eskifjörður", "on the gravel area opposite the village", "á malarsvæði móts við þorpið", FJB, "East"],
+    ["17:00", "Neskaupstaður", "out by the airfield", "utan við flugvöllinn", FJB, "East"],
+    ["17:00", "Fáskrúðsfjörður", "at Sævarendi", "við Sævarenda", FJB, "East"],
+    ["16:30", "Breiðdalsvík", "on the gravel area south of the recycling site", "á malarsvæði sunnan við gámavöllinn", FJB, "East"],
+    ["20:30", "Stöðvarfjörður", "at Melseyri", "á Melseyri", FJB, "East"],
+    ["16:30", "Vík", "at the car park by the beach, fireworks at 17:00", "á bílastæði vestarlega í Víkurfjöru, flugeldasýning kl. 17:00", SUNN, "South"],
+    ["17:00", "Þorlákshöfn", "below the viewpoint by the harbour wall, fireworks around 17:10", "fyrir neðan útsýnisskífu við hafnargarðinn, flugeldasýning um kl. 17:10", SUNN, "South"],
+    ["17:00", "Flúðir", "at the campsite", "á tjaldsvæðinu", SUNN, "South"],
+    ["17:00", "Hella", "at Gaddstaðaflatir, fireworks at 17:30", "á Gaddstaðaflötum, flugeldasýning kl. 17:30", SUNN, "South"],
+    ["18:00", "Hvolsvöllur", "north of Hallgerðartún, fireworks at 18:15", "norðan við Hallgerðartún, flugeldasýning kl. 18:15", SUNN, "South"],
+    ["20:30", "Reykholt", "by the recycling area at Vegholt", "framan við gámasvæðið í Vegholti", BLA, "South"],
+    ["20:30", "Laugarás", "by the turn to Höfði", "við afleggjarann að Höfða", BLA, "South"],
+    ["17:00", "Laugarvatn", "by the west end of Traustatún", "við vesturenda Traustatúns", BLA, "South"],
+    ["21:00", "Skaftártunga", "at the rescue team's building, fireworks at 21:10", "við björgunarsveitarhúsið, flugeldasýning kl. 21:10", SUNN, "South"]];
   TOWNS.sort(function (a, b) { return a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0; });
   /* the place and time from the last year each town announced one; this year's weren't out when we looked */
-  var USUAL = [["Reykjavík area", "Álftanes", "20:30", "by Gesthús", "við Gesthús", "https://www.gardabaer.is/frettir", 2025],
-    ["Reykjavík area", "Garðabær", "21:00", "Sjávargrund", "Sjávargrund", "https://www.gardabaer.is/frettir", 2025],
-    ["Reykjanes", "Vogar", "20:30", "on the field below Skipholt, Vatnsleysuströnd", "á túninu fyrir neðan Skipholt á Vatnsleysuströnd", "https://www.vogar.is/is/stjornsysla/vogar/frettir", 2025],
-    ["West & Westfjords", "Bolungarvík", "20:30", "by the airport", "við flugvöllinn", "https://www.bolungarvik.is/", 2025],
-    ["West & Westfjords", "Snæfellsbær", "18:00", "at Breiðin, with fireworks", "á Breiðinni, með flugeldasýningu", "https://www.snb.is/is/frettir", 2024],
-    ["West & Westfjords", "Reykhólar", "20:30", "at the recycling area", "á flokkunarsvæðinu", "https://www.reykholar.is/", 2025],
-    ["West & Westfjords", "Ísafjörður", "20:30", "at Hauganes", "á Hauganesi", "https://www.isafjardarbaer.is/is/vidburdir/aramotabrennur-i-isafjardarbae", 2025],
-    ["West & Westfjords", "Hnífsdalur", "20:30", "at Árvellir", "á Árvöllum", "https://www.isafjardarbaer.is/is/vidburdir/aramotabrennur-i-isafjardarbae", 2025],
-    ["West & Westfjords", "Flateyri", "20:30", "by the small boat harbour", "við smábátahöfnina", "https://www.isafjardarbaer.is/is/vidburdir/aramotabrennur-i-isafjardarbae", 2025],
-    ["West & Westfjords", "Suðureyri", "20:30", "at Hlaðnes by the lagoon", "á Hlaðnesi við lónið", "https://www.isafjardarbaer.is/is/vidburdir/aramotabrennur-i-isafjardarbae", 2025],
-    ["West & Westfjords", "Búðardalur", "21:00", "with fireworks", "með flugeldasýningu", "https://dalir.is/frettir/", 2025],
-    ["North", "Hofsós", "17:00", "at Móhóll, fireworks at 17:30", "á Móhól, flugeldasýning kl. 17:30", "https://www.skagafjordur.is/is/frettir", 2025],
-    ["North", "Ólafsfjörður", "20:00", "by Ósbrekkusandur, fireworks at 20:30", "við Ósbrekkusand, flugeldasýning kl. 20:30", "https://www.fjallabyggd.is/is/frettir", 2025],
-    ["North", "Blönduós", "20:30", "at Miðholt, with fireworks", "á Miðholti, með flugeldasýningu", "https://www.hunabyggd.is/", 2025],
-    ["North", "Hólar", "20:30", "fireworks at 21:00", "flugeldasýning kl. 21:00", "https://www.skagafjordur.is/is/frettir", 2025],
-    ["North", "Sauðárkrókur", "20:30", "south of the Ársalir nursery, fireworks at 21:15", "sunnan við leikskólann Ársali, flugeldasýning kl. 21:15", "https://www.skagafjordur.is/is/frettir", 2025],
-    ["North", "Siglufjörður", "20:30", "south of Vesturtangi, fireworks at 21:00", "sunnan við Vesturtanga, flugeldasýning kl. 21:00", "https://www.fjallabyggd.is/is/frettir", 2025],
-    ["North", "Þórshöfn", "20:30", "by Syðra-Lón", "við Syðra-Lón", "https://www.langanesbyggd.is/", 2025],
-    ["East", "Reyðarfjörður", "17:00", "at Hrúteyri", "á Hrúteyri", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["East", "Eskifjörður", "17:00", "on the gravel area opposite the village", "á malarsvæði móts við þorpið", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["East", "Norðfjörður", "17:00", "out by the airfield", "utan við flugvöllinn", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["East", "Fáskrúðsfjörður", "17:00", "at Sævarendi", "við Sævarenda", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["East", "Breiðdalsvík", "17:00", "on the gravel area south of the recycling site", "á malarsvæði sunnan við gámavöll", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["East", "Stöðvarfjörður", "20:30", "at Melseyri", "á Melseyri", "https://www.fjardabyggd.is/vidburdir/aramotabrennur-i-fjardabyggd", 2025],
-    ["South", "Vík", "16:30", "at the car park by the beach, fireworks at 17:00", "á bílastæði vestarlega í Víkurfjöru, flugeldasýning kl. 17:00", "https://www.vik.is/", 2025],
-    ["South", "Þorlákshöfn", "17:00", "below the viewpoint by the harbour wall, with fireworks", "fyrir neðan útsýnisskífu við hafnargarðinn, með flugeldasýningu", "https://www.olfus.is/is/mannlif/vidburdir/vidburdadagatal", 2024],
-    ["South", "Flúðir", "17:00", "at the campsite", "á tjaldsvæðinu", "https://www.fludir.is/", 2025],
-    ["South", "Hella", "17:00", "at Gaddstaðaflatir, fireworks at 17:30", "á Gaddstaðaflötum, flugeldasýning kl. 17:30", "https://www.ry.is/is/frettir", 2025],
-    ["South", "Vestmannaeyjar", "17:00", "by Hásteinsvöllur, with fireworks", "við Hásteinsvöll, með flugeldasýningu", "https://www.vestmannaeyjar.is/", 2024],
-    ["South", "Hvolsvöllur", "18:00", "north of Hallgerðartún, fireworks at 18:15", "norðan við Hallgerðartún, flugeldasýning kl. 18:15", "https://www.hvolsvollur.is/", 2025],
-    ["South", "Reykholt", "20:30", "at Vegholt", "við Vegholt", "https://www.blaskogabyggd.is/", 2025],
-    ["South", "Laugarás", "20:30", "by the turn to Höfði", "við afleggjarann að Höfða", "https://www.blaskogabyggd.is/", 2025],
-    ["South", "Laugarvatn", "21:30", "at Traustatún", "við Traustatún", "https://www.blaskogabyggd.is/", 2025]];
+  var USUAL = [["North", "Þórshöfn", "20:30", "by Syðra-Lón", "við Syðra-Lón", "https://www.langanesbyggd.is/", 2025],
+    ["South", "Vestmannaeyjar", "17:00", "by Hásteinsvöllur, with fireworks", "við Hásteinsvöll, með flugeldasýningu", "https://www.vestmannaeyjar.is/", 2024]];
   /* what's open: group, region ("" is everywhere), 1: only when that region is chosen, 2: only when all of Iceland is shown, link, name, 31 December, 1 January.
      Shop hours are from each shop's own page, read on 27 December */
   var GROUPS = [["Shops", "Verslanir"], ["Pharmacies", "Apótek"], ["Pools and buses", "Sund og strætó"]];
@@ -156,10 +162,13 @@
       + row("21:00", say("Skólavörðuholt closes to cars", "Skólavörðuholt lokar fyrir bíla"), say("The hill by Hallgrímskirkja is for people on foot until 01:00.", "Svæðið við Hallgrímskirkju er fyrir gangandi til kl. 01:00."))
       + row("22:30", link("https://www.ruv.is/sjonvarp/dagskra/ruv/2026-12-31", "Áramótaskaupið"), say("The yearly comedy show on RÚV. The streets go quiet while families watch it together.", "Fjölskyldur setjast saman fyrir framan RÚV og göturnar tæmast."))
       + row("00:00", say("Fireworks everywhere", "Flugeldar um allt"), say("There is no single official show. People set off their own, all over the city.", "Það er engin ein opinber sýning. Fólk skýtur upp sjálft um alla borg.")) + "</ol>")
-      + '<h2 id="n-fires">' + say("Bonfires", "Brennur") + '</h2><p class="n-note">' + (WHERE !== CAP ? say("Bonfires can be moved or cancelled because of wind. Check the town's page on the day.", "Brennum getur verið frestað eða aflýst vegna vinds. Athugaðu síðu bæjarins sama dag.") : say("Reykjavík cancels its bonfires if the wind goes over 10 metres per second. The city decides before noon on the day.", "Reykjavík aflýsir brennum ef vindur fer yfir 10 metra á sekúndu. Borgin ákveður það fyrir hádegi sama dag.")) + " " + say("Forecast on 29 December: north wind 8–15 m/s, easing in the evening.", "Spáin 29. desember: norðanátt 8–15 m/s, hægari um kvöldið.") + " " + link("https://www.vedur.is/", say("See the forecast", "Sjá veðurspá")) + "</p>"
+      + '<h2 id="n-fires">' + say("Bonfires", "Brennur") + '</h2><p class="n-note">' + (WHERE !== CAP ? say("Bonfires can be moved or cancelled because of wind. Check the town's page on the day.", "Brennum getur verið frestað eða aflýst vegna vinds. Athugaðu síðu bæjarins sama dag.") : say("Reykjavík cancels its bonfires if the wind goes over 10 metres per second. The city decides before noon on the day.", "Reykjavík aflýsir brennum ef vindur fer yfir 10 metra á sekúndu. Borgin ákveður það fyrir hádegi sama dag.")) + " " + say("Today's forecast: light wind in the Reykjavík area by midnight, but strong wind in the southeast and East Iceland.", "Spáin í dag: hægur vindur á höfuðborgarsvæðinu um áramótin en hvasst á Suðausturlandi og Austfjörðum.") + " " + link("https://www.vedur.is/", say("See the forecast", "Sjá veðurspá")) + "</p>"
       + (!cap ? "" : "<h3>" + say("Reykjavík", "Reykjavík") + "</h3><p>" + say("Nine bonfires are lit at 20:30 and the one in Skerjafjörður at 21:00. Few cars can get close, so walk if you can.", "Kveikt er í níu brennum kl. 20:30 en í Skerjafirði kl. 21:00. Aðgengi fyrir bíla er takmarkað og því best að koma gangandi.") + '</p><ul class="n-fires">' + RVK.map(function (b) { return '<li><b>' + link(map(b[1]), b[0]) + "</b>" + (b[2] ? '<span class="n-big">' + say("Large", "Stór") + "</span>" : "") + "<span>" + esc(say(b[3], b[4])) + "</span></li>"; }).join("") + "</ul>")
-      + (!towns.length ? "" : "<h3>" + say("Confirmed for this year", "Staðfest í ár") + '</h3><ul class="n-list">' + towns.map(function (t) { return row(t[0], link(t[4], t[1]), esc(say(t[2], t[3]))); }).join("") + "</ul>")
-      + (!usual.length ? "" : "<h3>" + say("Not confirmed yet", "Ekki staðfest enn") + "</h3><p>" + say("We hadn't found this year's announcement for these on 29 December. The times and places are from last year, or from 2024 where it says so. Check with the town first.", "Við höfðum ekki fundið tilkynningu um þessar brennur í ár þann 29. desember. Tími og staður eru frá því í fyrra, eða frá 2024 þar sem það er tekið fram. Athugaðu hjá bænum fyrst.") + "</p>" + PLACES.slice(1).map(function (p) {
+      + (!towns.length ? "" : "<h3>" + say("Confirmed for this year", "Staðfest í ár") + "</h3>" + PLACES.slice(1).map(function (p) {
+        var u = towns.filter(function (t) { return t[5] === p[0]; }); if (!u.length) return "";
+        var list = '<ul class="n-list">' + u.map(function (t) { return row(t[0], link(t[4], t[1]), esc(say(t[2], t[3]))); }).join("") + "</ul>";
+        return WHERE ? list : "<details><summary>" + esc(say(p[1], p[2])) + "<span>" + u.length + "</span></summary>" + list + "</details>"; }).join(""))
+      + (!usual.length ? "" : "<h3>" + say("Not confirmed yet", "Ekki staðfest enn") + "</h3><p>" + say("We hadn't found this year's announcement for these on 31 December. The times and places are from last year, or from 2024 where it says so. Check with the town first.", "Við höfðum ekki fundið tilkynningu um þessar brennur í ár þann 31. desember. Tími og staður eru frá því í fyrra, eða frá 2024 þar sem það er tekið fram. Athugaðu hjá bænum fyrst.") + "</p>" + PLACES.slice(1).map(function (p) {
         var u = usual.filter(function (t) { return t[0] === p[0]; }); if (!u.length) return "";
         var list = '<ul class="n-list">' + u.map(function (t) { return row(t[2], link(t[5], t[1]), esc(say(t[3], t[4])) + (t[6] === 2024 ? " (2024)" : "")); }).join("") + "</ul>";
         return WHERE ? list : "<details><summary>" + esc(say(p[1], p[2])) + "<span>" + u.length + "</span></summary>" + list + "</details>"; }).join(""))
@@ -170,7 +179,7 @@
         return "<details" + (i && !WHERE ? "" : " open") + "><summary>" + say(g[0], g[1]) + "<span>" + rows.length + "</span></summary><table><thead><tr><th></th><th>" + say("31 Dec", "31. des.") + "</th><th>" + say("1 Jan", "1. jan.") + "</th></tr></thead><tbody>" + chains(rows, i) + "</tbody></table></details>";
       }).join("") + "</div><p>" + say("Many restaurants need a booking on New Year's Eve, and most other shops close early.", "Víða þarf að panta borð á gamlárskvöld og flestar aðrar verslanir loka snemma.") + "</p>"
       + '<h2 id="n-fw">' + say("Fireworks", "Flugeldar") + "</h2><ul class='n-dots'><li>" + say("Allowed from 28 December to 6 January, but not between 22:00 and 10:00. New Year's night is the exception.", "Leyfðir frá 28. desember til 6. janúar, en ekki milli 22:00 og 10:00. Nýársnótt er undantekning.") + "</li><li>" + say("Wear safety glasses, also when you're only watching.", "Notaðu hlífðargleraugu, líka ef þú ert bara að horfa.") + "</li><li>" + say("At a bonfire, only sparklers and hand-held flares are allowed.", "Við brennu má aðeins nota stjörnuljós og handblys.") + "</li><li>" + say("Anyone under 18 needs an adult with them.", "Yngri en 18 ára þurfa að vera í fylgd með fullorðnum.") + "</li></ul>"
-      + '<p class="n-row"><button type="button" class="n-btn">' + say("Send this to a friend", "Senda á vin") + '</button><span role="status"></span></p><p class="n-src">' + say("Bonfires checked on 29 December 2026, shop hours on 27 December. Things can change, so check the official page before you go. Sources: ", "Brennur yfirfarnar 29. desember 2026, opnunartímar verslana 27. desember. Þetta getur breyst, svo athugaðu opinberu síðuna áður en þú ferð. Heimildir: ") + [link(say(CITY, CITY_IS), say("City of Reykjavík", "Reykjavíkurborg")), link(BUS, "Strætó"), link(POOL, say("Reykjavík pools", "Sundlaugar Reykjavíkur")), link(BONUS, "Bónus"), link(KRONAN, "Krónan"), link(NETTO, "Nettó"), link(HAGKAUP, "Hagkaup"), link(KRAMB, "Krambúðin"), link(KJORB, "Kjörbúðin"), link(LYFJA, "Lyfja"), link(LYFJAVAL, "Lyfjaval"), link(FIRE, "Ísland.is"), link(MOS, "Mosfellsbær"), link(GARDUR, "Suðurnesjabær"), link(EAST, "Múlaþing")].join(", ") + ".</p></div>";
+      + '<p class="n-row"><button type="button" class="n-btn">' + say("Send this to a friend", "Senda á vin") + '</button><span role="status"></span></p><p class="n-src">' + say("Bonfires checked on 31 December 2026, shop hours on 27 December. Things can change, so check the official page before you go. Sources: ", "Brennur yfirfarnar 31. desember 2026, opnunartímar verslana 27. desember. Þetta getur breyst, svo athugaðu opinberu síðuna áður en þú ferð. Heimildir: ") + [link(say(CITY, CITY_IS), say("City of Reykjavík", "Reykjavíkurborg")), link(BUS, "Strætó"), link(POOL, say("Reykjavík pools", "Sundlaugar Reykjavíkur")), link(BONUS, "Bónus"), link(KRONAN, "Krónan"), link(NETTO, "Nettó"), link(HAGKAUP, "Hagkaup"), link(KRAMB, "Krambúðin"), link(KJORB, "Kjörbúðin"), link(LYFJA, "Lyfja"), link(LYFJAVAL, "Lyfjaval"), link(FIRE, "Ísland.is"), link(MOS, "Mosfellsbær"), link(GARDUR, "Suðurnesjabær"), link(EAST, "Múlaþing")].join(", ") + ".</p></div>";
     ["#n-where", "#n-where2"].forEach(function (id) { root.querySelector(id).addEventListener("change", function () {
       var y = this.getBoundingClientRect().top; WHERE = this.value; paint();
       var n = root.querySelector(id); n.focus({ preventScroll: true }); scrollBy({ top: n.getBoundingClientRect().top - y, behavior: "instant" });   /* the page above changes length: keep the choice where it was */
