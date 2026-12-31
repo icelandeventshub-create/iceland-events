@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:00:30.068097+00:00",
+ "generated_at": "2026-12-31T08:07:07.703998+00:00",
  "sports": {
   "Football": [
    {
@@ -487,11 +487,11 @@
      },
      {
       "team": "Keflavík",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 0,
-      "lost": 4,
-      "diff": 11,
+      "lost": 5,
+      "diff": 7,
       "points": 12
      },
      {
@@ -505,21 +505,21 @@
      },
      {
       "team": "Höttur",
-      "played": 10,
-      "won": 4,
+      "played": 11,
+      "won": 5,
       "drawn": 0,
       "lost": 6,
-      "diff": -49,
-      "points": 8
+      "diff": -43,
+      "points": 10
      },
      {
       "team": "Njarðvík",
-      "played": 10,
-      "won": 3,
+      "played": 11,
+      "won": 4,
       "drawn": 0,
       "lost": 7,
-      "diff": -59,
-      "points": 6
+      "diff": -55,
+      "points": 8
      },
      {
       "team": "ÍR",
@@ -541,11 +541,11 @@
      },
      {
       "team": "Sindri",
-      "played": 10,
+      "played": 11,
       "won": 1,
       "drawn": 0,
-      "lost": 9,
-      "diff": -74,
+      "lost": 10,
+      "diff": -80,
       "points": 2
      }
     ]

@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-30T21:00:30.322257+00:00",
- "count": 356,
+ "generated_at": "2026-12-31T08:07:07.998532+00:00",
+ "count": 358,
  "results": [
+  {
+   "id": "kki-6153520",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Keflavík",
+   "away": "Njarðvík",
+   "score_home": 97,
+   "score_away": 101,
+   "title": "Keflavík – Njarðvík",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-30T19:30:00+00:00",
+   "venue": "",
+   "region": "Reykjanes",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153520"
+  },
+  {
+   "id": "kki-6153518",
+   "category": "Basketball",
+   "sport": true,
+   "home": "Höttur",
+   "away": "Sindri",
+   "score_home": 84,
+   "score_away": 78,
+   "title": "Höttur – Sindri",
+   "subtitle": "Bónus deild karla",
+   "start": "2026-12-30T19:30:00+00:00",
+   "venue": "",
+   "region": "East",
+   "national": false,
+   "url": "https://kki.is/motamal/leikir-og-urslit/motayfirlit/Leikur?league_id=190&season_id=132568&game_id=6153518"
+  },
   {
    "id": "kki-6153521",
    "category": "Basketball",
