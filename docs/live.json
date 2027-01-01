@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-31T22:48:59+00:00",
+ "updated": "2027-01-01T03:43:50+00:00",
  "main": {
-  "2026-12-31": {
-   "id": "tix-22690",
-   "title": "ÁRAMÓTIN MEÐ HERRA HNETUSMJÖR Í SJALLANUM",
-   "venue": "Sjallinn",
-   "start": "2026-12-31T23:59",
-   "url": "https://tix.is/en/event/22690/aramotin-med-herra-hnetusmjor-i-sjallanum"
-  },
   "2027-01-01": {
    "id": "bioparadis-film-1118",
    "title": "You Can See Everything",
@@ -49,6 +42,13 @@
    "venue": "Ísafjarðar Bíó",
    "start": "2027-01-06T20:00",
    "url": "https://www.isafjardarbaer.is/is/vidburdir/free-line-up-2027-the-matrix-spolad-til-baka"
+  },
+  "2027-01-07": {
+   "id": "tix-21697",
+   "title": "Vienna Concert - New Year's Concert 2027",
+   "venue": "Harpa",
+   "start": "2027-01-07T19:30",
+   "url": "https://tix.is/en/event/21697/vinartonleikar-sinfoniuhljomsveit-islands"
   }
  },
  "free": [
@@ -64,7 +64,7 @@
  ],
  "tickets": {
   "tix-21466": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-02": "sold",
     "2027-01-03": "sold",
@@ -81,7 +81,7 @@
    }
   },
   "tix-19617": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-02": "few",
     "2027-01-08": "sold",
@@ -96,7 +96,7 @@
    }
   },
   "tix-22189": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-08": "few"
    },
@@ -107,7 +107,7 @@
    }
   },
   "tix-21983": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-08": "sold"
    },
@@ -116,7 +116,7 @@
    }
   },
   "tix-19975": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-08": "few",
     "2027-01-14": "few"
@@ -127,7 +127,7 @@
    }
   },
   "tix-20062": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-09": "few"
    },
@@ -136,7 +136,7 @@
    }
   },
   "tix-19628": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-10": "sold",
     "2027-01-14": "sold",
@@ -157,7 +157,7 @@
    }
   },
   "tix-21597": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-01-10": "few",
     "2027-01-17": "sold"
@@ -168,7 +168,7 @@
    }
   },
   "tix-21786": {
-   "checked": "2026-12-31T22:48",
+   "checked": "2027-01-01T03:43",
    "days": {
     "2027-02-06": "sold",
     "2027-02-27": "sold"
