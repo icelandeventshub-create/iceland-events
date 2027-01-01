@@ -1,9 +1,4 @@
 {
- "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina": {
-  "about": "Ljósmyndasýning Það er áralöng hefð hjá okkur ÁLFkonum að setja upp nýja ljósmyndasýningu í Lystigarðinum í sumarbyrjun. Fyrir hverja sýningu höfum við ákveðið þema til að vinna eftir. Að þessu sinni var ákveðið að helga sýninguna 100 ára afmæli Ljósmyndarafélags Íslands sem er á þessu ári. Stofnfundurinn var haldinn…",
-  "image": "https://www.northiceland.is/static/calendar/images/lg/submit_1782383374.jpg?v=1794137081",
-  "checked": "2026-11-08"
- },
  "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-33": {
   "about": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1793814052.jpg?v=1794141273",
@@ -308,11 +303,6 @@
   "about": "Fimmtudagana 3. desember og 7. janúar bjóðum við börnum upp á lestrarstund á Bókasafni Múlaþings Egilsstöðum. Lesefnið er ætlað börnum á leikskólaaldri en öll eru velkomin. Hlökkum til að sjá ykkur. Sjá viðburð á Facebook: https://fb.me/e/46NrmLcRf...",
   "image": "https://www.mulathing.is/static/calendar/images/lg/submit_1796221416.png?v=1796283830",
   "checked": "2026-12-03"
- },
- "https://www.akranes.is/mannlif/afthreying/vidburdadagatal/vidburdir-i-desember": {
-  "about": "Hér má sjá dagskrá bókasafns Akraness í desember, nánari upplýsingar um viðburði má finna á facebook-síðu bókasafnsins.",
-  "image": "https://www.akranes.is/static/calendar/images/lg/submit_1796379659.png?v=1796480039",
-  "checked": "2026-12-05"
  },
  "https://www.visitakureyri.is/en/whats-on/mak-nykveikt-tungl-kammerkor-nordurlands-undir-stjorn-gudmundar-ola-gunnarssonar-1": {
   "about": "The North Iceland Chamber Choir (Kammerkór Norðurlands), conducted by Guðmundur Óli Gunnarsson, will perform a concert in Hamrar at Hof Cultural House.",
@@ -838,11 +828,6 @@
   "failed": true,
   "checked": "2026-12-30"
  },
- "https://www.icelandeventshub.com/new-year": {
-  "about": "",
-  "image": "",
-  "checked": "2026-12-23"
- },
  "https://grapevine.is/event/camera-insularis/": {
   "about": "Volcanoes, fishmeal factories, black sands, music, geothermal power plants, medieval literature, and pickled ram’s testicles—Iceland is known for many wonders, but until now, experimental cinema has not been counted among them. That is about to change. The National Gallery of Iceland and the National Film Archive of…",
   "image": "https://grapevine.is/wp-content/uploads/2026/12/kh7h11Y05ye_1ic6_Untitleddesign-14-.webp",
@@ -892,11 +877,6 @@
   "image": "https://grapevine.is/wp-content/uploads/2026/08/Gunnlaugur_Blond.4f8133d2.fill-1920x980-c100.format-jpeg_ioAohnE.webp",
   "checked": "2026-12-27"
  },
- "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/aramotabrenna-og-flugeldasyning": {
-  "about": "Kveðjum árið með áramótabrennu og glæsilegri flugeldasýningu á gamlársdag kl. 17:00.",
-  "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/kristian-lovstad-xplrF8WMitE-unsplash.jpg?v=1798544791",
-  "checked": "2026-12-29"
- },
  "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/trollagledin": {
   "about": "Tröllagleðin verður laugardaginn 9. janúar í íþróttamiðstöð Vestmannaeyja í umsjá fimleikafélagsins Ránar",
   "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/trolla.jpg?v=1798545516",
@@ -936,11 +916,6 @@
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1788955037.png?v=1798660287",
   "checked": "2026-12-30"
  },
- "https://www.west.is/is/thjonusta/vidburdir/sjoslys-vid-island": {
-  "about": "Útisýning Faxaflóahafna, Sjóslys við Ísland, hefur fengið góðar viðtökur á Akranesi og hafa margir lagt leið sína út að vitunum á Breiðinni til að skoða hana. Sýningin var formlega opnuð 22. október, á upphafsdegi menningarhátíðarinnar Vökudaga, og er opin öllum til og með 1. janúar 2027.",
-  "image": "https://www.west.is/static/calendar/images/lg/images2299.jpg?v=1798701086",
-  "checked": "2026-12-31"
- },
  "https://www.west.is/is/thjonusta/vidburdir/adventudagskra-i-grundarfjardarbaer-2026": {
   "about": "Ýmislegt verður um að vera í Grundarfirði á aðventunni. Hér má sjá aðventudagskrána eins og hún stendur hverju sinni. Dagskráin er lifandi og verður uppfærð eftir því sem fleiri viðburðir bætast við. Við hvetjum því fólk til að fylgjast með dagskránni og kíkja aftur við eftir því sem líður á...",
   "image": "https://www.west.is/static/calendar/images/lg/submit_1796719803.jpg?v=1798701086",
@@ -959,5 +934,25 @@
  "https://checkout.tix.is/is/buyingflow/tickets/21704/116690/": {
   "failed": true,
   "checked": "2026-12-31"
+ },
+ "https://www.visitakureyri.is/en/whats-on/jolakortid-adfangadagur-arid-1910": {
+  "about": "A window display that invites you to pause for a moment and feel the joy of Christmas.",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796059445.jpg?v=1798789984",
+  "checked": "2027-01-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/13-songskemmtun-saumur-lo-og-thvottaleidbeiningar": {
+  "about": "Artwork and research as vacuums that suck up and help shape shadow material",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1785336371.png?v=1798789984",
+  "checked": "2027-01-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/i-skugga-ataka": {
+  "about": "The works show us how war can both divide and unite",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1785336763.png?v=1798789984",
+  "checked": "2027-01-01"
+ },
+ "https://www.visitakureyri.is/en/whats-on/bradnun": {
+  "about": "What will remain of Iceland’s glaciers in 100 years?",
+  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796036034.jpg?v=1798789984",
+  "checked": "2027-01-01"
  }
 }
