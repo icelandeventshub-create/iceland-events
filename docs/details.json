@@ -379,11 +379,6 @@
   "image": "https://menning.kopavogur.is/wp-content/uploads/2025/01/sogufelag-myndgreining.avif",
   "checked": "2026-12-16"
  },
- "https://www.visitakureyri.is/en/whats-on/nyarsganga-ffa-2": {
-  "about": "Join in Akureyri Touring Clubs (FFA) New Year's Hike",
-  "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1797370717.jpg?v=1797435224",
-  "checked": "2026-12-16"
- },
  "https://mos.is/mannlif/vidburdir/sogustund-einu-sinni-var-morgaes/": {
   "about": "Bókasafn 16:45:00 Í sögustund mánaðarins ætlum við að lesa saman bókina Einu sinni var mörgæs. Bókina skrifaði og teiknaði Magda Brol. Baldvin Ottó…",
   "image": "https://mos.is/wp-content/uploads/2026/12/2027_bokasafn_sogustund_19jan.jpg",
@@ -872,11 +867,6 @@
   "image": "https://web.iceland.mycloudcinema.com/media/stills/1095/1024/705be787-ec1c-45dd-a385-bb53e82d5446.webp",
   "checked": "2026-12-27"
  },
- "https://grapevine.is/event/mini-tour-on-exhibitions-kjarvalsstadir-6/": {
-  "about": "This summer, two exciting exhibitions are on view at Kjarvalsstaðir: Big little City – Reykjavík in View West Gallery, and Kjarval and the 20th Century. During the tours, visitors have the opportunity to pause, look closer, and gain deeper insight into selected works — brief, focused, and enriching.",
-  "image": "https://grapevine.is/wp-content/uploads/2026/08/Gunnlaugur_Blond.4f8133d2.fill-1920x980-c100.format-jpeg_ioAohnE.webp",
-  "checked": "2026-12-27"
- },
  "https://www.vestmannaeyjar.is/menning-mannlif/vidburdir-i-vestmannaeyjum/vidburdir/trollagledin": {
   "about": "Tröllagleðin verður laugardaginn 9. janúar í íþróttamiðstöð Vestmannaeyja í umsjá fimleikafélagsins Ránar",
   "image": "https://www.vestmannaeyjar.is/cdn/transforms/_1200x630_crop_center-center_none/trolla.jpg?v=1798545516",
@@ -953,6 +943,24 @@
  "https://www.visitakureyri.is/en/whats-on/bradnun": {
   "about": "What will remain of Iceland’s glaciers in 100 years?",
   "image": "https://www.visitakureyri.is/static/calendar/images/lg/submit_1796036034.jpg?v=1798789984",
+  "checked": "2027-01-01"
+ },
+ "https://www.isafjardarbaer.is/is/vidburdir/threttandagledi-a-thingeyri-1": {
+  "about": "Þrettándagleðin á Þingeyri verður á sínum stað á þrettándanum þann 6. janúar 2027,",
+  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1798824793.jpg?v=1798832912",
+  "checked": "2027-01-01"
+ },
+ "https://www.isafjardarbaer.is/is/vidburdir/nyars-reddingakaffi-isafjordur-januar-2027": {
+  "about": "Verið velkomin á Reddingakaffi viðburð þar sem við komum saman og gerum við hluti! Hvernig virkar þetta ? Þið komið með hlut, raftæki eða flík sem þarf að lagfæra og við gerum okkar besta til þess að hjálpa ykkur að gera við hann. Viðgerðir, kaffi & góð samvera. Hlökkum til að sjá ykkur!//Welcome to...",
+  "image": "https://www.isafjardarbaer.is/static/calendar/images/lg/submit_1798811619.jpg?v=1798832912",
+  "checked": "2027-01-01"
+ },
+ "https://www.facebook.com/events/1856231955420069": {
+  "failed": true,
+  "checked": "2027-01-01"
+ },
+ "https://checkout.tix.is/en/buyingflow/tickets/11917/130336/": {
+  "failed": true,
   "checked": "2027-01-01"
  }
 }
