@@ -629,16 +629,6 @@
   "image": "https://web.iceland.mycloudcinema.com/media/stills/911/1024/7e57e30d-3e72-4fec-bb69-d94fa7989da6.jpeg",
   "checked": "2026-12-23"
  },
- "https://bioparadis.is/mynd/1025_the-last-boy-scout/": {
-  "about": "Byssubardagar, sprengingar, kolsvartur húmor og Bruce Willis! Eitursvöl 90s-hasarveisla með öllu því sem við viljum sjá á hvíta tjaldinu! Hvílík byrjun á árinu 2027! Föstudagspartísýning á nýársdag 1. janúar kl 21:00! English A private detective's protected female witness is murdered, prompting him and the victim's…",
-  "image": "https://web.iceland.mycloudcinema.com/media/stills/1025/1024/f4f69c7c-bb76-4dc5-9d42-ed52a218c8ae.jpg",
-  "checked": "2026-12-23"
- },
- "https://bioparadis.is/vidburdir/the-lord-of-the-rings-marathon/": {
-  "about": "",
-  "image": "https://bioparadis.is/wp-content/uploads/2021/11/LOTR-Trilogy2-1200x630.jpg",
-  "checked": "2026-12-23"
- },
  "https://bioparadis.is/mynd/151_lotr-the-fellowship-of-the-ring/": {
   "about": "Fyrsti hlutinn í þessum epíska og margverðlaunaða þríleik sem byggður er á meistaraverkum J.R.R. Tolkien. Sagan segir frá magnþrunginni ferð hobbitans Frodo að eldfjallinu hjá Mordor til að eyða hring sem að gæti dregið að sér illsku frá öllum heimshornum. Við ætlum að koma saman á nýju ári, mæta í kósígallanum og…",
   "image": "https://web.iceland.mycloudcinema.com/media/stills/151/1024/ef497e0b-da4f-4938-8602-25012176d5d5.jpg",
@@ -962,5 +952,15 @@
  "https://checkout.tix.is/en/buyingflow/tickets/11917/130336/": {
   "failed": true,
   "checked": "2027-01-01"
+ },
+ "https://grapevine.is/event/the-lord-of-the-rings-new-years-marathon/": {
+  "about": "Join us for the Lord of the Rings Trilogy New Years Marathon on January 2nd 2027 at Bíó Paradís! A cosy Christmas and New Years atmosphere in our café & cinema bar, there will be intermissions during each movie and possible to buy drinks and pizza slices between shows. You can buy a Marathon-Pass for all 3 screenings…",
+  "image": "https://grapevine.is/wp-content/uploads/2026/12/the-lord-of-the-rings-new-years-marathon-1.webp",
+  "checked": "2027-01-02"
+ },
+ "https://bioparadis.is/mynd/1121_gentle-monster---frums-ning-pallbor-/": {
+  "about": "Hvað gerist þegar sannleikurinn um manneskjuna sem þú treystir best umturnar tilveru þinni? Gentle Monster er óvægin og áhrifamikil kvikmynd sem varpar ljósi á kynferðisofbeldi, afneitun og þöggun og vekur upp áleitnar spurningar. Frumsýningarviðburður Gentle Monster í leikstjórn Marie Kreutzer, fimmtudaginn 7. janúar…",
+  "image": "https://web.iceland.mycloudcinema.com/media/stills/1121/1024/933ffa74-46bf-44bb-915c-8142e7ce7633.jpeg",
+  "checked": "2027-01-02"
  }
 }
